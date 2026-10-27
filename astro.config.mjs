@@ -10,8 +10,8 @@ const SITE = 'https://fuentecibeles.com';
 export default defineConfig({
   site: SITE || undefined,
   output: 'server',
-  adapter: cloudflare(),
-  integrations: SITE ? [sitemap()] : [],
+  adapter: cloudflare({ configPath: './wrangler.jsonc' }),
+  integrations: SITE ? [sitemap({filter: page => !new URL(page).pathname.startsWith('/404')})] : [],
   vite: {
     plugins: [tailwindcss()]
   }

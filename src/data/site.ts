@@ -5,6 +5,9 @@ export type Photo = {
   credit: string;
   license: string;
   source: string;
+  date: string;
+  width: number;
+  height: number;
 };
 
 /**
@@ -39,15 +42,15 @@ export const attraction = {
   streetAddress: 'Pl. Villa de Madrid, Roma Nte.',
   postalCode: '06700',
   plusCode: 'CRCM+2F Ciudad de México, CDMX, México',
-  latitude: 19.4197,
-  longitude: -99.1664,
+  latitude: 19.4200098,
+  longitude: -99.1663115,
   rating: 4.6,
-  reviewCount: 22741,
+  reviewCount: 22778,
 
   // Mapas
   mapUrl: 'https://maps.app.goo.gl/Wc3EJ1uiKpjejoFE9',
   mapEmbedSrc:
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52739740.91450794!2d-138.18974899999998!3d19.420009799999992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff378aa470c1%3A0xbd10aad29abc63c3!2sFuente%20de%20Cibeles!5e1!3m2!1sen!2s!4v1788742591749!5m2!1sen!2s',
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d950!2d-99.1663115!3d19.4200098!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1ff378aa470c1%3A0xbd10aad29abc63c3!2sFuente%20de%20Cibeles!5e1!3m2!1sen!2s!4v1788742591749!5m2!1sen!2s',
 
   // Referencias oficiales / autoridades
   govUrl: 'https://mexicocity.cdmx.gob.mx/venues/cibeles/?lang=en',
@@ -65,14 +68,18 @@ export const photos: [Photo, Photo, Photo, Photo] = [
     alt: 'Fuente de Cibeles (réplica de la fuente de Madrid) en la Plaza Villa de Madrid, Roma Norte, Ciudad de México — vista general',
     credit: 'Carlos Valenzuela',
     license: 'CC BY-SA 4.0',
+    date: '2019-10-31',
+    width: 1600, height: 1198,
     source: 'https://commons.wikimedia.org/wiki/File:FuenteDeLasCibelesp4v2.jpg'
   },
   {
     src: '/images/fuente-cibeles-escultura.jpg',
     localName: 'fuente-cibeles-escultura.jpg',
-    alt: 'Detalle de la diosa Cibeles sobre su carro y los leones de la Fuente de Cibeles en Ciudad de México',
+    alt: 'Vista amplia de la Fuente de Cibeles de Ciudad de México con letras CDMX en primer plano',
     credit: 'Carlos Valenzuela',
     license: 'CC BY-SA 4.0',
+    date: '2019-10-31',
+    width: 1600, height: 1134,
     source: 'https://commons.wikimedia.org/wiki/File:FuenteDeLasCibelesP2v2.jpg'
   },
   {
@@ -81,6 +88,8 @@ export const photos: [Photo, Photo, Photo, Photo] = [
     alt: 'Contexto urbano arbolado de la Fuente de Cibeles y su plaza en Roma Norte, Ciudad de México',
     credit: 'Ximena Herand',
     license: 'CC BY-SA 4.0',
+    date: '2015-01-14',
+    width: 1600, height: 1067,
     source: 'https://commons.wikimedia.org/wiki/File:Vista_general_de_la_Fuente_de_los_Cibeles_Ciudad_de_M%C3%A9xico.jpg'
   },
   {
@@ -89,57 +98,19 @@ export const photos: [Photo, Photo, Photo, Photo] = [
     alt: 'Vista frontal de la Fuente de Cibeles (réplica madrileña) en la Ciudad de México',
     credit: 'Luis Mejía Castañeda',
     license: 'CC BY-SA 4.0',
+    date: '2016-09-26',
+    width: 1600, height: 1067,
     source: 'https://commons.wikimedia.org/wiki/File:Fuente_de_los_Cibeles_en_la_CDMX_vista_de_frente.jpg'
   }
 ];
 
 export const faqs = [
-  {
-    q: '¿Dónde está la Fuente de Cibeles?',
-    a: 'Está en la Plaza Villa de Madrid, colonia Roma Norte, alcaldía Cuauhtémoc, código postal 06700, Ciudad de México (CDMX), México. Es una glorieta a nivel de calle, dentro de uno de los barrios más caminables de la capital.'
-  },
-  {
-    q: '¿Cuál es la dirección exacta de la Fuente de Cibeles?',
-    a: 'Plaza Villa de Madrid, Roma Norte, Cuauhtémoc, 06700 Ciudad de México, CDMX. Si usas un navegador o aplicación de mapas, también funciona el código Plus CRCM+2F (Ciudad de México), que sitúa el punto exacto de la glorieta.'
-  },
-  {
-    q: '¿Cómo llegar a la Fuente de Cibeles en Metro?',
-    a: 'La Línea 1 del Metro es la opción más directa. Desde Insurgentes camina hacia el poniente por Avenida Álvaro Obregón hasta Plaza Río de Janeiro o continúa hacia la glorieta; desde Sevilla el acceso natural es por Avenida Oaxaca. En ambos casos el trayecto final es un paseo de unos 10 a 15 minutos por calles de la Roma.'
-  },
-  {
-    q: '¿Cómo llegar a la Fuente de Cibeles en Metrobús?',
-    a: 'Toma el Metrobús que recorre Avenida de los Insurgentes y baja en la estación Durango. Desde ahí caminas hacia el poniente unas cuadras por Durango hasta la Plaza Villa de Madrid.'
-  },
-  {
-    q: '¿Cuánto cuesta visitar la Fuente de Cibeles?',
-    a: 'La visita al espacio público es gratuita. No hay taquilla ni boleto de entrada para contemplar la fuente o recorrer la Plaza Villa de Madrid.'
-  },
-  {
-    q: '¿A qué hora conviene ir?',
-    a: 'La mañana ofrece menos tránsito peatonal y luz suave; la última parte de la tarde suma ambiente de cafés y una luz lateral agradable. El funcionamiento de los chorros puede variar por mantenimiento o eventos.'
-  },
-  {
-    q: '¿Cuánto tiempo se necesita?',
-    a: 'Reserva de 20 a 40 minutos para la fuente y la glorieta. Si combinas el paseo con Roma Norte, cafés, galerías o Paseo de la Reforma, conviene destinar de dos a cuatro horas.'
-  },
-  {
-    q: '¿Cuál es la Fuente de Cibeles original?',
-    a: 'La original es la Fuente de Cibeles de Madrid, concebida por el arquitecto Ventura Rodríguez entre 1777 y 1792, con la diosa y su carro de Francisco Gutiérrez y los leones de Roberto Michel. La escultura que ves en Roma Norte es una réplica de ese conjunto.'
-  },
-  {
-    q: '¿Es la misma fuente que la de Madrid?',
-    a: 'No. La de Ciudad de México es una réplica del conjunto madrileño diseñado por Ventura Rodríguez; se inauguró en 1980 como símbolo de los vínculos entre México y España.'
-  },
-  {
-    q: '¿Qué ver cerca de la Fuente de Cibeles?',
-    a: 'Plaza Río de Janeiro y su réplica del David, el camellón de Álvaro Obregón, las cafeterías y galerías de Roma Norte, el Ángel de la Independencia sobre Paseo de la Reforma y el Parque México, en la vecina Condesa.'
-  },
-  {
-    q: '¿Se pueden tomar fotos de la Fuente de Cibeles?',
-    a: 'Sí: es espacio público y no hay restricción de fotografía para uso personal. Procura hacerlo desde la banqueta o los pasos peatonales, sin detenerte en la calzada, porque la glorieta está rodeada de circulación vehicular.'
-  },
-  {
-    q: '¿Se puede visitar con niñas, niños o movilidad reducida?',
-    a: 'La fuente se observa desde un espacio urbano a nivel de calle. Como la glorieta está rodeada de tránsito, conviene cruzar únicamente por pasos señalizados y mantener atención especial con menores.'
-  }
+ {q:'¿Es la Fuente de Cibeles de Madrid?',a:'No. Esta guía corresponde a la réplica en Plaza Villa de Madrid, Roma Norte, Cuauhtémoc, Ciudad de México. El portal turístico del Gobierno de la Ciudad de México la distingue del original madrileño y fecha su inauguración en 1980.'},
+ {q:'¿Dónde está la Fuente de Cibeles de CDMX?',a:'En Plaza Villa de Madrid, Roma Norte, Cuauhtémoc, 06700 CDMX. El punto de la ficha de Maps revisada el 26 de octubre de 2026 es 19.4200098, -99.1663115; úsalo para identificar el destino y revisa la ruta vigente.'},
+ {q:'¿Está abierta las 24 horas?',a:'Google Maps mostraba 24 horas los siete días al revisarse el 26 de octubre de 2026. Es una ficha de terceros: no garantiza accesos sin restricciones, seguridad nocturna ni que los chorros estén funcionando. Respeta obras, eventos y señalización local.'},
+ {q:'¿Cuánto cuesta visitarla?',a:'No hemos confirmado un tarifario ni una política general vigente de acceso. Se trata de una fuente en una plaza urbana; no confundas un boleto de autobús turístico, consumo o tour con una entrada al monumento. Confirma las condiciones de cualquier servicio por separado.'},
+ {q:'¿Cómo llegar en transporte público?',a:'Traza el recorrido hasta Plaza Villa de Madrid y consulta los avisos vigentes de Metro y Metrobús. Compara la estación o parada y el tramo final según tu punto de partida y movilidad; no se garantiza un tiempo de caminata ni una ruta libre de obras.'},
+ {q:'¿Cuánto tiempo reservar?',a:'Elige una visita breve o un paseo más amplio según tus intereses y el recorrido real. La observación de la fuente no implica que cafés, galerías o otros servicios estén abiertos. Deja margen para traslados y cruces.'},
+ {q:'¿Qué ver alrededor?',a:'El portal turístico oficial describe Plaza Río de Janeiro y el camellón de Álvaro Obregón en la colonia Roma. Puedes considerarlos por separado, comprobando la ruta y condiciones de cada lugar; esta guía no promete un circuito continuo accesible.'},
+ {q:'¿Se pueden tomar fotografías?',a:'Hazlo desde lugares donde esté permitido permanecer y sigue la señalización e instrucciones vigentes. No te detengas en la calzada ni uses un paso peatonal como lugar de posado. No hemos confirmado permisos de sesiones profesionales.'}
 ] as const;

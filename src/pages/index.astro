@@ -7,12 +7,12 @@ export const prerender = true;
 const title = `${attraction.name} CDMX: historia, cómo llegar y mapa`;
 const description =
   `Descubre la ${attraction.name} en Roma Norte, CDMX: historia de la réplica de Madrid, ` +
-  'ubicación exacta y Plus Code, cómo llegar en Metro y Metrobús, fotos y lugares cercanos.';
+  'mapa en Plaza Villa de Madrid, historia, horario publicado por terceros, transporte a verificar y fotografías históricas.';
 const siteUrl = Astro.site ? new URL('/', Astro.site).toString() : undefined;
 const origin = Astro.site ? Astro.site.origin : undefined;
 const heroImageUrl = origin ? new URL(attraction.imagePath, origin).toString() : attraction.imagePath;
 const ogAlt = 'Fuente de Cibeles — réplica madrileña en la Plaza Villa de Madrid, Roma Norte, Ciudad de México';
-const lastUpdated = '2026-09-29';
+const lastUpdated = '2026-10-26';
 
 const orgSchema: Record<string, unknown> = {
   '@context': 'https://schema.org',
@@ -62,8 +62,6 @@ const attractionSchema: Record<string, unknown> = {
     creditText: photo.credit,
     license: 'https://creativecommons.org/licenses/by-sa/4.0/'
   })),
-  isAccessibleForFree: true,
-  publicAccess: true,
   mainEntityOfPage: { '@type': 'WebPage', '@id': `${origin}/#webpage` },
   address: {
     '@type': 'PostalAddress',
@@ -79,23 +77,8 @@ const attractionSchema: Record<string, unknown> = {
     longitude: attraction.longitude
   },
   hasMap: attraction.mapUrl,
-  openingHoursSpecification: [
-    {
-      '@type': 'OpeningHoursSpecification',
-      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-      opens: '00:00',
-      closes: '23:59'
-    }
-  ],
   touristType: ['Fuente monumental', 'Arte público', 'Réplica histórica', 'Atracción urbana'],
-  aggregateRating: {
-    '@type': 'AggregateRating',
-    ratingValue: attraction.rating,
-    reviewCount: attraction.reviewCount,
-    bestRating: 5,
-    worstRating: 1
-  },
-  sameAs: [attraction.mapUrl, attraction.govUrl, attraction.boroughUrl, attraction.wikidataUrl]
+  sameAs: [attraction.mapUrl, attraction.govUrl, attraction.wikidataUrl]
 };
 
 const webpageSchema: Record<string, unknown> = {
@@ -106,7 +89,6 @@ const webpageSchema: Record<string, unknown> = {
   name: title,
   description,
   inLanguage: 'es-MX',
-  datePublished: lastUpdated,
   dateModified: lastUpdated,
   isPartOf: { '@id': `${origin}/#website` },
   about: { '@id': `${origin}/#attraction` },
@@ -141,7 +123,7 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
 <BaseLayout {title} {description} {schema} ogImage={attraction.imagePath} ogImageAlt={ogAlt}>
   <section id="inicio" class="hero">
     <div class="hero-media">
-      <img src={photos[0].src} alt={photos[0].alt} width="1600" height="1200" decoding="async" referrerpolicy="no-referrer" />
+      <img src={photos[0].src} alt={photos[0].alt} width={photos[0].width} height={photos[0].height} decoding="async" referrerpolicy="no-referrer" />
     </div>
     <div class="hero-shade"></div>
     <div class="shell hero-content">
@@ -154,11 +136,11 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
       </div>
       <div class="quick-stats" aria-label="Datos rápidos">
         <div><strong>1980</strong><span>inauguración en CDMX</span></div>
-        <div><strong>Gratis</strong><span>espacio público</span></div>
+        <div><strong>Roma Norte</strong><span>Plaza Villa de Madrid</span></div>
         <div><strong>{attraction.rating} / 5</strong><span>{attraction.reviewCount.toLocaleString('es-MX')} reseñas en Google*</span></div>
       </div>
     </div>
-    <p class="photo-credit hero-credit">Foto: <a href={photos[0].source}>{photos[0].credit}</a> · {photos[0].license}</p>
+    <p class="photo-credit hero-credit">Foto: <a href={photos[0].source}>{photos[0].credit}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">{photos[0].license}</a> · {photos[0].date}</p>
   </section>
 
   <section class="intro-band">
@@ -185,7 +167,7 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
           <p>
             Al visitar la <strong>Fuente de Cibeles</strong> conviene enlazar con otros puntos de interés cercanos de Roma Norte y la Condesa: la
             <strong> Plaza Río de Janeiro</strong>, el corredor de <strong>Álvaro Obregón</strong>, el <strong>Ángel de la Independencia</strong> sobre
-            Paseo de la Reforma y el <strong>Parque México</strong>, todos a 8–20 minutos a pie desde la glorieta.
+            Paseo de la Reforma y el <strong>Parque México</strong>, como opciones separadas cuya ruta y condiciones deben comprobarse.
           </p>
         </div>
       </div>
@@ -203,8 +185,8 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
 
     <div class="history-grid">
       <figure class="image-card image-card--tall">
-        <img src={photos[1].src} alt={photos[1].alt} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-        <figcaption>Foto: <a href={photos[1].source}>{photos[1].credit}</a> · {photos[1].license}</figcaption>
+        <img src={photos[1].src} alt={photos[1].alt} width={photos[1].width} height={photos[1].height} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+        <figcaption>Foto: <a href={photos[1].source}>{photos[1].credit}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">{photos[1].license}</a> · {photos[1].date}</figcaption>
       </figure>
       <div class="timeline">
         <article><span>1777–1792</span><h3>El modelo madrileño</h3><p>El arquitecto Ventura Rodríguez concibió la fuente original. Francisco Gutiérrez realizó a Cibeles y su carro; Roberto Michel talló los leones asociados con Atalanta e Hipómenes.</p></article>
@@ -231,8 +213,8 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
         <p>Para apreciar el conjunto, no te quedes sólo con la vista frontal: rodear la glorieta permite leer la volumetría, el perfil de los leones y la relación de la fuente con las avenidas Oaxaca, Durango, Medellín y El Oro.</p>
       </div>
       <figure class="image-card image-card--wide">
-        <img src={photos[2].src} alt={photos[2].alt} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-        <figcaption>Foto: <a href={photos[2].source}>{photos[2].credit}</a> · {photos[2].license}</figcaption>
+        <img src={photos[2].src} alt={photos[2].alt} width={photos[2].width} height={photos[2].height} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+        <figcaption>Foto: <a href={photos[2].source}>{photos[2].credit}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">{photos[2].license}</a> · {photos[2].date}</figcaption>
       </figure>
     </div>
   </section>
@@ -247,36 +229,36 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
       <article class="practical-card featured">
         <span class="number">01</span>
         <h3>Mejor momento</h3>
-        <p><strong>08:00–10:30</strong> para una plaza más tranquila y luz suave. <strong>17:00–19:00</strong> para ambiente de barrio, terrazas y luz lateral.</p>
+        <p>Elige el horario según la luz, el tiempo disponible y las condiciones reales. Evita asumir que la plaza estará tranquila o que habrá servicios abiertos.</p>
         <small>El agua ornamental puede detenerse por mantenimiento, eventos o ajustes operativos.</small>
       </article>
       <article class="practical-card">
         <span class="number">02</span>
         <h3>Tiempo recomendado</h3>
-        <p>20–40 min para la fuente. Añade 2–4 h si vas a caminar por Roma Norte y enlazar con Reforma o Condesa.</p>
+        <p>Planifica una parada o un paseo por Roma Norte según tus intereses, movilidad y ruta; deja margen para cruces y traslados.</p>
       </article>
       <article class="practical-card">
         <span class="number">03</span>
         <h3>Entrada / costo</h3>
-        <p>Acceso gratuito. No existe boleto de entrada para el espacio público de la plaza.</p>
+        <p>No hemos confirmado una política general vigente de acceso o cargos. Los recorridos turísticos y consumos son servicios independientes; revisa sus condiciones.</p>
       </article>
       <article class="practical-card">
         <span class="number">04</span>
         <h3>Horario</h3>
-        <p>La glorieta es espacio público de acceso exterior continuo; no tiene horario de taquilla. Eventos u obras pueden modificar accesos puntualmente.</p>
+        <p>Google Maps mostraba 24 horas los siete días el 26 de octubre de 2026. Es una ficha de terceros, no una garantía de acceso, seguridad nocturna ni funcionamiento de los chorros.</p>
       </article>
     </div>
 
     <div class="route-block">
       <div>
-        <p class="eyebrow">Ruta sugerida · 90 minutos</p>
+        <p class="eyebrow">Ideas para planificar el paseo</p>
         <h3>Una vuelta que aprovecha el contexto, no sólo la foto.</h3>
       </div>
       <ol class="route-list">
-        <li><span>1</span><div><strong>Llega por Durango</strong><p>Entra caminando desde Insurgentes y deja que la fuente aparezca entre árboles y terrazas.</p></div></li>
-        <li><span>2</span><div><strong>Rodea la glorieta</strong><p>Busca la frontal de Cibeles y luego los perfiles para entender el carro y los dos leones.</p></div></li>
-        <li><span>3</span><div><strong>Sube por Oaxaca</strong><p>Observa la escala del conjunto con el tráfico y las fachadas como marco urbano.</p></div></li>
-        <li><span>4</span><div><strong>Cierra con Roma Norte</strong><p>Continúa hacia Plaza Río de Janeiro o Álvaro Obregón para cafés, arquitectura y galerías.</p></div></li>
+        <li><span>1</span><div><strong>Comprueba tu llegada</strong><p>Consulta un mapa actualizado hasta Plaza Villa de Madrid y revisa cruces, obras y señalización.</p></div></li>
+        <li><span>2</span><div><strong>Observa desde un lugar permitido</strong><p>Busca la frontal de Cibeles y luego los perfiles para entender el carro y los dos leones.</p></div></li>
+        <li><span>3</span><div><strong>Revisa el contexto urbano</strong><p>Observa la escala del conjunto con el tráfico y las fachadas como marco urbano.</p></div></li>
+        <li><span>4</span><div><strong>Cierra con Roma Norte</strong><p>Considera Plaza Río de Janeiro o Álvaro Obregón como paradas independientes y verifica sus condiciones.</p></div></li>
       </ol>
     </div>
   </section>
@@ -284,14 +266,14 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
   <section id="fotos" class="section photo-section">
     <div class="shell photo-layout">
       <figure class="image-card image-card--heroish">
-        <img src={photos[3].src} alt={photos[3].alt} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
-        <figcaption>Foto: <a href={photos[3].source}>{photos[3].credit}</a> · {photos[3].license}</figcaption>
+        <img src={photos[3].src} alt={photos[3].alt} width={photos[3].width} height={photos[3].height} loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+        <figcaption>Foto: <a href={photos[3].source}>{photos[3].credit}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">{photos[3].license}</a> · {photos[3].date}</figcaption>
       </figure>
       <div class="photo-copy">
         <p class="eyebrow">Fotografía</p>
         <h2>Fotos de la Fuente de Cibeles: tres encuadres que cuentan historias distintas.</h2>
         <div class="shot-list">
-          <div><span>A</span><p><strong>Frontal simétrico.</strong> Colócate en un paso peatonal seguro y usa el eje del carro para una composición clásica.</p></div>
+          <div><span>A</span><p><strong>Frontal simétrico.</strong> Busca un lugar permitido en la banqueta, sin ocupar la calzada ni bloquear cruces.</p></div>
           <div><span>B</span><p><strong>Diagonal con arbolado.</strong> Desde Oaxaca o Durango, incluye copas y terrazas para situar la fuente en Roma Norte.</p></div>
           <div><span>C</span><p><strong>Detalle de los leones.</strong> Un encuadre más cerrado funciona mejor cuando hay tránsito o demasiada gente alrededor.</p></div>
         </div>
@@ -302,9 +284,9 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
       {
         photos.map((photo, index) => (
           <figure>
-            <img src={photo.src} alt={photo.alt} width="1600" height="1200" loading={index < 2 ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
+            <img src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} loading={index < 2 ? 'eager' : 'lazy'} decoding="async" referrerpolicy="no-referrer" />
             <figcaption>
-              Foto: <a href={photo.source}>{photo.credit}</a> · {photo.license}
+              Foto: <a href={photo.source}>{photo.credit}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">{photo.license}</a> · {photo.date}
             </figcaption>
           </figure>
         ))
@@ -320,29 +302,16 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
           <h2>Cómo llegar a la Fuente de Cibeles en Metro, Metrobús y a pie.</h2>
         </div>
         <p>
-          La glorieta ocupa la Plaza Villa de Madrid, donde se cruzan las avenidas Oaxaca, Durango, Medellín y El Oro, en el corazón de
-          Roma Norte. Metro Línea 1, Metrobús de Insurgentes (estación Durango), ECOBICI y los circuitos turísticos dejan el punto a una
-          distancia caminable.
+          El destino es Plaza Villa de Madrid, Roma Norte, Cuauhtémoc. Revisa las rutas actuales desde tu origen,
+          el tramo peatonal, cruces y avisos de servicio; una parada próxima no garantiza un recorrido accesible.
         </p>
       </div>
 
       <div class="transport-grid">
-        <article><span>Metro</span><h3>Línea 1</h3><p>Insurgentes y Sevilla son las estaciones útiles para llegar caminando por Roma Norte. Desde Insurgentes, continúa por Álvaro Obregón, Oaxaca o Durango hasta Plaza Villa de Madrid.</p></article>
-        <article><span>Metrobús</span><h3>Corredor Insurgentes</h3><p>La estación Durango (Línea 1 del Metrobús) es la parada práctica si vienes del norte o del sur: baja y continúa al poniente por Durango hasta la plaza.</p></article>
-        <article><span>Bicicleta</span><h3>ECOBICI</h3><p>Hay estaciones de bici pública en el entorno inmediato de Plaza Villa de Madrid. Roma y Condesa tienen una red cómoda para trayectos cortos.</p></article>
-        <article><span>Bus turístico</span><h3>Turibus / Capital Bus</h3><p>Los circuitos turísticos utilizan la glorieta como parada o punto de transferencia, útil si la visita forma parte de un recorrido amplio por CDMX.</p></article>
-      </div>
-
-      <div class="route-block">
-        <div>
-          <p class="eyebrow">Rutas paso a paso</p>
-          <h3>Tres accesos a pie hacia Plaza Villa de Madrid.</h3>
-        </div>
-        <ol class="route-list">
-          <li><span>1</span><div><strong>Metro Insurgentes (Línea 1)</strong><p>Sal hacia el poniente por Álvaro Obregón y baja por Oaxaca o Durango hasta que aparezca la glorieta. Es el acceso con más cafés y galerías en el camino; ≈ 15–20 min a pie.</p></div></li>
-          <li><span>2</span><div><strong>Metro Sevilla (Línea 1)</strong><p>Otra alternativa hacia el sur de la colonia: continúa por Oaxaca o Durango para llegar de frente a la plaza y al conjunto escultórico; ≈ 15–20 min a pie.</p></div></li>
-          <li><span>3</span><div><strong>Metrobús Durango (Insurgentes)</strong><p>Baja en la estación Durango y continúa al poniente por la calle del mismo nombre hasta Plaza Villa de Madrid; ≈ 8–10 min a pie.</p></div></li>
-        </ol>
+        <article><span>Metro</span><h3>Consulta el servicio vigente</h3><p>Compara las estaciones con el destino y los avisos de la red; no se garantiza una caminata de duración fija.</p><a href="https://www.metro.cdmx.gob.mx/">Metro CDMX</a></article>
+        <article><span>Metrobús</span><h3>Revisa parada y dirección</h3><p>Confirma la línea, sentido y tramo final en la información del operador antes de salir.</p><a href="https://www.metrobus.cdmx.gob.mx/">Metrobús CDMX</a></article>
+        <article><span>A pie o bicicleta</span><h3>Evalúa la ruta real</h3><p>Valora movilidad, cruces y circulación. No hemos confirmado disponibilidad de bicicletas, estacionamientos o infraestructura accesible.</p></article>
+        <article><span>Bus turístico</span><h3>Servicio independiente</h3><p>La ficha turística oficial describe paradas de autobuses turísticos en la glorieta. Confirma con el operador recorrido, tarifa y salida; no son entrada ni horario de la fuente.</p></article>
       </div>
 
       <p class="map-note">
@@ -353,7 +322,7 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
 
       <div class="parking-card">
         <div><p class="eyebrow">Estacionamiento</p><h3>Si llegas en auto</h3></div>
-        <div><p>No cuentes con un lugar junto a la fuente. Busca estacionamientos privados sobre Puebla, Durango o Medellín y revisa la señalización vigente de parquímetros y zonas restringidas antes de dejar el vehículo.</p><p class="muted">Tarifas, horarios y disponibilidad cambian; confirma directamente con el estacionamiento el día de tu visita.</p></div>
+        <div><p>No cuentes con un lugar junto a la fuente. No hemos confirmado un estacionamiento concreto. Revisa la señalización vigente de parquímetros y zonas restringidas antes de dejar el vehículo.</p><p class="muted">Tarifas, horarios y disponibilidad cambian; confirma directamente con el estacionamiento el día de tu visita.</p></div>
       </div>
     </div>
   </section>
@@ -380,13 +349,13 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
   <section class="section section--ink">
     <div class="shell">
       <div class="section-heading split-heading on-dark">
-        <div><p class="eyebrow light">Comer alrededor</p><h2>De pizza a mariscos: tres paradas para extender el paseo.</h2></div>
+        <div><p class="eyebrow light">Comer alrededor</p><h2>Comer cerca: qué comprobar antes de elegir.</h2></div>
         <p>Roma Norte cambia rápido: revisa horario y disponibilidad antes de ir, especialmente en fines de semana.</p>
       </div>
       <div class="food-grid">
-        <article><span>Frente a la plaza</span><h3>Cancino Cibeles</h3><p>Pizza, pasta y una ubicación que permite mantener la fuente dentro del paisaje del paseo.</p></article>
-        <article><span>A unos minutos</span><h3>Contramar</h3><p>Un clásico de mariscos de la Roma, muy solicitado; la reserva suele ser conveniente.</p></article>
-        <article><span>Para picar de todo</span><h3>Mercado Roma</h3><p>Formato de mercado gastronómico útil cuando el grupo quiere opciones distintas en un mismo lugar.</p></article>
+        <article><span>Ubicación</span><h3>Confirma el establecimiento</h3><p>Verifica dirección y horario para tu fecha; no se presenta una lista de locales actualmente comprobados.</p></article>
+        <article><span>Condiciones</span><h3>Revisa antes de reservar</h3><p>Consulta menú, precio, necesidades alimentarias y condiciones directamente con el negocio.</p></article>
+        <article><span>Traslados</span><h3>Deja margen</h3><p>Calcula la ruta real y tu movilidad. La cercanía en un mapa no confirma accesibilidad ni disponibilidad.</p></article>
       </div>
     </div>
   </section>
@@ -397,10 +366,10 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
       <h2>Cerca de la Fuente de Cibeles: cuatro extensiones naturales del recorrido.</h2>
     </div>
     <div class="nearby-grid">
-      <article><span>01</span><h3>Plaza Río de Janeiro</h3><p>Otra plaza emblemática de Roma Norte, rodeada de arquitectura histórica y cafés.</p><small>≈ 8–10 min a pie</small></article>
-      <article><span>02</span><h3>Álvaro Obregón</h3><p>Camellón arbolado, fuentes, esculturas y uno de los paseos más característicos de la colonia.</p><small>≈ 10 min a pie</small></article>
-      <article><span>03</span><h3>Ángel de la Independencia</h3><p>Conecta la visita con Paseo de la Reforma y uno de los símbolos urbanos más conocidos del país.</p><small>≈ 15–20 min a pie</small></article>
-      <article><span>04</span><h3>Parque México</h3><p>Arquitectura art déco, áreas verdes y el corazón peatonal de la vecina Condesa.</p><small>≈ 15–20 min a pie</small></article>
+      <article><span>01</span><h3>Plaza Río de Janeiro</h3><p>Otra plaza emblemática de Roma Norte, rodeada de arquitectura histórica y cafés.</p><small>Comprueba la ruta y condiciones actuales.</small></article>
+      <article><span>02</span><h3>Álvaro Obregón</h3><p>Camellón arbolado, fuentes, esculturas y uno de los paseos más característicos de la colonia.</p><small>Comprueba la ruta y condiciones actuales.</small></article>
+      <article><span>03</span><h3>Ángel de la Independencia</h3><p>Conecta la visita con Paseo de la Reforma y uno de los símbolos urbanos más conocidos del país.</p><small>Comprueba la ruta y condiciones actuales.</small></article>
+      <article><span>04</span><h3>Parque México</h3><p>Arquitectura art déco, áreas verdes y el corazón peatonal de la vecina Condesa.</p><small>Comprueba la ruta y condiciones actuales.</small></article>
     </div>
   </section>
 
@@ -408,9 +377,9 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
     <div class="shell stay-grid">
       <div><p class="eyebrow">Dónde alojarse</p><h2>Elige barrio según el ritmo que quieras.</h2></div>
       <div class="stay-options">
-        <article><h3>Roma Norte</h3><p>La mejor opción si quieres caminar a Cibeles, desayunos, restaurantes y galerías. Puede haber ruido nocturno en calles con bares.</p></article>
-        <article><h3>Condesa</h3><p>Más verde y residencial, todavía a distancia caminable; funciona bien para quien prioriza parques y paseos tranquilos.</p></article>
-        <article><h3>Juárez / Zona Rosa</h3><p>Práctica para Reforma y conexiones de transporte. Útil si la Fuente de Cibeles es una parada dentro de una agenda más amplia.</p></article>
+        <article><h3>Roma Norte</h3><p>Puede ser una zona a comparar por la ubicación de Cibeles; verifica la dirección concreta, transporte, ruido y condiciones del alojamiento.</p></article>
+        <article><h3>Condesa</h3><p>Otra zona a considerar: compara el trayecto real desde el alojamiento, sin asumir una distancia cómoda para todos.</p></article>
+        <article><h3>Juárez / Zona Rosa</h3><p>Compara sus conexiones con el conjunto de tu viaje. No hemos verificado establecimientos ni disponibilidad actual.</p></article>
       </div>
     </div>
   </section>
@@ -438,14 +407,14 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
       </li>
       <li>
         <a href={attraction.mapUrl} target="_blank" rel="noopener noreferrer">Google Maps — ficha del lugar</a>
-        <span>Calificación 4.6 / 5 con {attraction.reviewCount.toLocaleString('es-MX')} reseñas y ubicación oficial</span>
+        <span>Calificación 4.6 / 5 con {attraction.reviewCount.toLocaleString('es-MX')} reseñas y punto de una ficha de terceros, revisada el 26 de octubre de 2026</span>
       </li>
     </ul>
     <div class="source-notes">
       <p>
         <strong>Fotografías:</strong> todas las imágenes mostradas en este sitio web permanecen en propiedad de sus fotógrafos originales; la propiedad
         intelectual y los derechos de autor de cada fotografía corresponden a sus autores (Wikimedia Commons, licencia CC BY-SA 4.0). La atribución
-        figura junto a cada imagen y en SOURCES.md.
+        figura junto a cada imagen. Fotografías de 2015, 2016 y 2019; reescaladas y recomprimidas para la web, con posible recorte visual según el diseño.
       </p>
       <p>
         <strong>Actualización:</strong> contenido revisado por última vez el {new Intl.DateTimeFormat('es-MX', { year: 'numeric', month: 'long', day: 'numeric' }).format(new Date(`${lastUpdated}T00:00:00`))}. La calificación de Google Maps puede cambiar con el tiempo.
@@ -466,6 +435,6 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
         </details>
       ))}
     </div>
-    <p class="rating-note">* Calificación y número de reseñas proporcionados en la ficha de Google Maps indicada para este proyecto; pueden cambiar con el tiempo.</p>
+    <p class="rating-note">* Calificación y número de reseñas proporcionados en la ficha de Google Maps indicada para este proyecto; pueden cambiar con el tiempo. Consulta realizada el 26 de octubre de 2026.</p>
   </section>
 </BaseLayout>

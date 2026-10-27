@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "fuente-de-cibeles-cdmx",
-  "main": "@astrojs/cloudflare/entrypoints/server",
+  "name": "fuentecibeles",
+  "main": "src/worker.js",
   "compatibility_date": "2026-09-07",
   "compatibility_flags": [
     "nodejs_compat",
@@ -9,7 +9,8 @@
   ],
   "assets": {
     "binding": "ASSETS",
-    "directory": "./dist"
+    "directory": "./dist",
+    "run_worker_first": true
   },
   "observability": {
     "enabled": true

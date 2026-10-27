@@ -19,3 +19,11 @@
    https://commons.wikimedia.org/wiki/File:Fuente_de_los_Cibeles_en_la_CDMX_vista_de_frente.jpg
 
 El sitio mantiene atribución visible junto a cada fotografía.
+
+## Revisión del 26 de octubre de 2026
+
+La ficha turística del Gobierno de la Ciudad de México distingue la réplica mexicana del original de Madrid, apoya su inauguración en 1980, la restauración de 2011 y la dirección de Plaza Villa de Madrid. No se leyó allí un tarifario vigente ni un horario de acceso universal.
+
+La ficha de Google Maps mostraba 4.6/5 con 22,778 reseñas y 24 horas los siete días al consultar esa fecha. Es información de terceros: no garantiza accesos sin restricciones, seguridad ni funcionamiento de los chorros. No se publica una valoración propia en los datos estructurados.
+
+Las fotografías corresponden a 2019-10-31 (Carlos Valenzuela, dos), 2015-01-14 (Ximena Herand) y 2016-09-26 (Luis MEjía Castañeda). Todas CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/. Los archivos locales son derivados reescalados/recomprimidos; el diseño puede recortarlos visualmente. Las fechas son las declaradas en las páginas de archivo y no describen el estado presente.

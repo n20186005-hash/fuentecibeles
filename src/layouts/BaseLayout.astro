@@ -86,7 +86,7 @@ const year = new Date().getFullYear();
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="site-header">
       <div class="shell header-inner">
-        <a class="logo-link" href="#inicio" aria-label="Ir al inicio"><Logo /></a>
+        <a class="logo-link" href="/#inicio" aria-label="Ir al inicio"><Logo /></a>
         <nav aria-label="Navegación principal">
           <a href="#historia">Historia</a>
           <a href="#visita">Visita</a>
@@ -104,11 +104,11 @@ const year = new Date().getFullYear();
             <Logo compact={true} />
             <p class="footer-formal">{attraction.formalName}</p>
             <p class="footer-tag">
-              Guía turística independiente de la réplica madrileña en Roma Norte, Cuauhtémoc, Ciudad de México.
+              Guía turística educativa independiente, no oficial y sin fines de lucro de la réplica madrileña en Roma Norte, Cuauhtémoc, Ciudad de México.
             </p>
           </div>
           <nav class="footer-nav" aria-label="Enlaces del sitio">
-            <a href="#inicio">Inicio</a>
+            <a href="/#inicio">Inicio</a>
             <a href="#historia">Historia</a>
             <a href="#visita">Cómo visitar</a>
             <a href="#como-llegar">Cómo llegar</a>
@@ -121,17 +121,23 @@ const year = new Date().getFullYear();
             <span>{attraction.streetAddress}</span>
             <span>{attraction.borough}, {attraction.postalCode} {attraction.city}, {attraction.regionShort}, México</span>
             <span>Plus Code: {attraction.plusCode}</span>
-            <span>Calificación Google Maps: {attraction.rating} / 5 ({attraction.reviewCount.toLocaleString('es-MX')} reseñas)</span>
+            <span>Calificación Google Maps: {attraction.rating} / 5 ({attraction.reviewCount.toLocaleString('es-MX')} reseñas; ficha consultada el 26 de octubre de 2026)</span>
             <a class="text-link text-link--light" href={attraction.mapUrl} target="_blank" rel="noopener noreferrer">Abrir en Google Maps →</a>
           </address>
         </div>
         <div class="footer-bottom">
           <p>© {year} {attraction.formalName} — sitio informativo independiente y no oficial. No está afiliado al Gobierno de la Ciudad de México ni a Google.</p>
           <p>
-            Todas las imágenes mostradas en este sitio web permanecen en propiedad de sus fotógrafos originales: la propiedad intelectual y los derechos de autor de cada fotografía corresponden a sus autores (Wikimedia Commons, CC BY-SA 4.0).
+            Cuatro fotografías históricas de Wikimedia Commons, CC BY-SA 4.0, con autores, fechas y enlaces de licencia junto a las imágenes. Se han reescalado y recomprimido; el diseño puede recortarlas visualmente.
           </p>
         </div>
       </div>
+      <section id="privacidad" class="shell privacy-note" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">Privacidad y recursos externos</h2>
+        <p>Este sitio carga Google Analytics al abrir la página para estadísticas de navegación. No ofrece un control de consentimiento propio; no se presenta como un servicio sin seguimiento. Google puede recibir información técnica y usar almacenamiento según el funcionamiento del servicio. <a href="https://policies.google.com/privacy">Privacidad de Google</a>.</p>
+        <p>El mapa incrustado es un recurso de Google independiente. El alojamiento en Cloudflare puede incorporar un beacon de rendimiento, separado de Google Analytics; la presencia de un script no demuestra por sí sola transmisión en una visita. <a href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">Información de Cloudflare</a>.</p>
+        <p>El service worker guarda recursos y páginas visitadas en la caché de este navegador para uso sin conexión. Puedes eliminarlos desde los datos del sitio en el navegador. No ofrecemos cuentas, formularios ni venta de entradas. Información revisada el 26 de octubre de 2026.</p>
+      </section>
     </footer>
   </body>
 </html>
