@@ -6,6 +6,7 @@
 - Wikidata, Fuente de Cibeles (Q129506): https://www.wikidata.org/wiki/Q129506
 - Registry / información territorial de Roma Norte: https://mexicocity.cdmx.gob.mx/venues/colonia-roma/
 - Google Maps, ficha facilitada para el proyecto: https://maps.app.goo.gl/Wc3EJ1uiKpjejoFE9
+- Gobierno de la Ciudad de México, Bazar del Oro: https://mexicocity.cdmx.gob.mx/venues/bazar-del-oro/ (consultado el 25 de noviembre de 2026). Describe accesos desde la glorieta y desde Insurgentes Sur con Monterrey, puestos y horario publicado; comprobar condiciones vigentes antes de visitar.
 
 ## Fotografías reales (Wikimedia Commons, CC BY-SA 4.0)
 
