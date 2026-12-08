@@ -2,6 +2,8 @@ import roma from './nearby-roma.json';
 import condesa from './nearby-condesa.json';
 import reforma from './nearby-reforma.json';
 import centro from './nearby-centro.json';
+import maderoWest from './nearby-madero-west.json';
+import zocalo from './nearby-zocalo.json';
 
 export type Rating = { value: number; count: number; date: string; url: string; platform?: string };
 export type NearbyPlace = {
@@ -35,6 +37,7 @@ export const nearbyGroups: { name: string; places: NearbyPlace[] }[] = [
   { name: 'Roma, Condesa y San Miguel Chapultepec', places: condesa },
   { name: 'Reforma y Chapultepec', places: reforma },
   { name: 'Alameda y Centro Histórico', places: centro },
+  { name: 'Calle Madero y Zócalo', places: [...maderoWest, ...zocalo] },
 ];
 
 export const nearbyPath = (place: NearbyPlace) => `/cerca/${place.slug}/`;

@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "zocalo",
+    "name": "Zócalo de la Ciudad de México",
+    "area": "Centro Histórico",
+    "address": "Plaza de la Constitución s/n, Centro Histórico, Cuauhtémoc, 06000 Ciudad de México",
+    "operator": "Gobierno de la Ciudad de México",
+    "hours": "Plaza pública al aire libre. En días de conciertos, desfiles o ceremonias, sigue los accesos que marque la organización.",
+    "price": "Acceso libre a la plaza. Los edificios que la rodean tienen sus propios horarios y condiciones de visita.",
+    "transit": "Desde Cibeles, toma el Metro en Insurgentes (Línea 1), cambia en Pino Suárez a la Línea 2 y baja en Zócalo/Tenochtitlán. Si hay cierres por un evento, otra llegada es desde Allende por el corredor peatonal de Madero.",
+    "description": "La Plaza de la Constitución, o Zócalo, ocupa la explanada principal del Centro Histórico. Desde su periferia puedes leer de un vistazo la relación entre la Catedral, el Palacio Nacional y las antiguas sedes municipales. La bandera central es la referencia para orientarte al salir del Metro o al llegar por Madero.",
+    "highlights": [
+      "En el lado norte se alza la Catedral Metropolitana. Frente a ella, el espacio abierto de la plaza permite apreciar la escala de sus dos torres.",
+      "El Palacio Nacional ocupa el frente oriente. En el sur, el Antiguo Palacio del Ayuntamiento recuerda el papel de la plaza en la vida municipal.",
+      "Además de ser una parada para ver arquitectura, la explanada acoge ceremonias, ferias y conciertos. Para una visita centrada en los edificios, recorre el perímetro antes de cruzar el centro."
+    ],
+    "route": [
+      "Sal del Metro Zócalo/Tenochtitlán o entra por Madero desde el poniente.",
+      "Identifica la bandera y recorre el perímetro hacia el norte para tener una vista abierta de la Catedral.",
+      "Continúa hacia el noreste por Seminario si también vas a visitar el Templo Mayor."
+    ],
+    "photoTip": "Desde el borde poniente encuadra la bandera y la fachada del Palacio Nacional. Para una toma de la Catedral, aléjate hacia el lado sur hasta que las dos torres quepan en la imagen.",
+    "lodging": "El Centro Histórico es la base más práctica si quieres recorrer la plaza por la mañana y volver cuando se enciendan las fachadas. Roma Norte permite empezar por Cibeles y llegar en Metro con un transbordo.",
+    "faq": [
+      [
+        "¿Zócalo y Plaza de la Constitución son el mismo lugar?",
+        "Sí. Plaza de la Constitución es el nombre de la plaza y Zócalo es su nombre habitual."
+      ],
+      [
+        "¿Hay que comprar boleto para cruzar la plaza?",
+        "El recorrido de la explanada es libre. Los recintos vecinos manejan su propio acceso."
+      ],
+      [
+        "¿En qué estación bajo?",
+        "Zócalo/Tenochtitlán, Línea 2. Allende, en la misma línea, también permite llegar caminando por el centro."
+      ],
+      [
+        "¿Qué pasa si la explanada está ocupada por un evento?",
+        "Usa los accesos señalados y ajusta la vuelta por las calles perimetrales. Durante el montaje o la celebración puede cambiar el paso habitual."
+      ],
+      [
+        "¿Cómo enlazo la visita con el Templo Mayor?",
+        "Cruza hacia el costado noreste de la plaza y busca la entrada de Seminario 8."
+      ]
+    ],
+    "source": "https://mexicocity.cdmx.gob.mx/venues/plaza-de-la-constitucion-the-zocalo/",
+    "imageAlt": "Explanada del Zócalo de la Ciudad de México con la bandera izada y los edificios de la plaza al fondo",
+    "photoLicense": "CC BY-SA 4.0",
+    "image": "/images/nearby/zocalo.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constituci%C3%B3n_de_la_Ciudad_de_M%C3%A9xico_con_bandera_izada.jpg",
+    "photoCredit": "Luisalvaz",
+    "rating": {
+      "value": 4.5,
+      "count": 5701,
+      "date": "8 de diciembre de 2026",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152460-Reviews-Zocalo-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+      "platform": "Tripadvisor"
+    }
+  },
+  {
+    "slug": "catedral-metropolitana",
+    "name": "Catedral Metropolitana de la Ciudad de México",
+    "area": "Centro Histórico",
+    "address": "Plaza de la Constitución s/n, lado norte del Zócalo, Centro Histórico, Cuauhtémoc, 06000 Ciudad de México",
+    "operator": "Arquidiócesis Primada de México y Cabildo Metropolitano",
+    "hours": "Oficina de Turismo todos los días de 10:00 a 17:00. La Sala del Coro se visita de 10:30 a 16:50. Consulta los horarios de misa antes de entrar.",
+    "price": "La Sala del Coro cuesta $30 MXN, el recorrido de criptas $150 MXN y la visita guiada general $250 MXN. El culto se atiende por separado.",
+    "transit": "Llega en Metro Línea 2 a Zócalo/Tenochtitlán y dirígete al costado norte de la plaza. Desde Cibeles, usa Línea 1 en Insurgentes y cambia a Línea 2 en Pino Suárez.",
+    "description": "La Catedral ocupa el borde norte del Zócalo. Empieza por la fachada para entender la escala de sus tres portales y después detente en el coro, donde dos órganos monumentales acompañan una de las perspectivas más largas de la nave.",
+    "highlights": [
+      "El Sistema de Información Cultural sitúa el comienzo de la obra en el siglo XVI y documenta la intervención de Manuel Tolsá en la fachada principal a fines del XVIII.",
+      "Los altares, las capillas y los relieves muestran soluciones de distintas épocas. El recorrido guiado general incluye el Altar de los Reyes, el coro y las criptas.",
+      "Los dos órganos del coro datan del siglo XVIII. Uno fue fabricado en España y el otro en México."
+    ],
+    "route": [
+      "Desde la explanada, mira de frente los portales, las torres y el tramo central de la fachada.",
+      "Entra por el acceso habilitado y camina en silencio por la nave. Si quieres ver las criptas con guía, pregunta en Turismo por la salida de las 13:00.",
+      "Regresa al atrio y continúa hacia Seminario si el siguiente destino es la zona arqueológica."
+    ],
+    "photoTip": "Para abarcar ambas torres, busca distancia en la explanada frente a los portales. Dentro, evita el flash y guarda la cámara durante la misa.",
+    "lodging": "El Centro Histórico facilita volver a una misa o visita guiada a una hora concreta. La zona de Madero conecta la Catedral con la Alameda a pie.",
+    "faq": [
+      [
+        "¿Cuándo atiende la Oficina de Turismo?",
+        "Todos los días de 10:00 a 17:00, según la Catedral."
+      ],
+      [
+        "¿Puedo ver la Sala del Coro?",
+        "La Catedral anuncia un recorrido breve de 10:30 a 16:50 todos los días. El precio publicado es de $30 MXN."
+      ],
+      [
+        "¿Cómo reservo la visita general?",
+        "En la sección Turismo del sitio de la Catedral. La visita publicada sale a las 11:00 de lunes a sábado y dura 90 minutos."
+      ],
+      [
+        "¿Las criptas tienen un recorrido propio?",
+        "Sí. La Catedral anuncia un recorrido guiado diario a las 13:00 para ver una capilla, el coro y las criptas."
+      ],
+      [
+        "¿Dónde consulto las celebraciones?",
+        "Consulta «Fieles» en el sitio de la Catedral. Los horarios cambian entre semana y domingo."
+      ]
+    ],
+    "source": "https://www.catedralmetropolitanacdmx.com/services1-1",
+    "imageAlt": "Fachada y campanarios de la Catedral Metropolitana al norte del Zócalo capitalino",
+    "photoLicense": "CC0 1.0",
+    "image": "/images/nearby/catedral-metropolitana.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_Catedral_CDMX_1.jpg",
+    "photoCredit": "Covadongino",
+    "rating": {
+      "value": 4.6,
+      "count": 5061,
+      "date": "8 de diciembre de 2026",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d169723-Reviews-Catedral_Metropolitana_de_la_Ciudad_de_Mexico-Mexico_City_Central_Mexico_and_Gulf_.html",
+      "platform": "Tripadvisor"
+    }
+  },
+  {
+    "slug": "templo-mayor",
+    "name": "Templo Mayor y su museo de sitio",
+    "area": "Centro Histórico",
+    "address": "Seminario 8, Centro Histórico, Cuauhtémoc, 06060 Ciudad de México",
+    "operator": "Instituto Nacional de Antropología e Historia (INAH)",
+    "hours": "Martes a domingo, 09:00–17:00. Cerrado los lunes.",
+    "price": "El INAH publica $105 MXN para visitantes nacionales y $210 MXN para extranjeros. Domingo gratuito para visitantes mexicanos.",
+    "transit": "Baja en Zócalo/Tenochtitlán (Línea 2) y camina al noreste de la plaza, al costado de la Catedral. Si vienes de Cibeles, cambia de Línea 1 a Línea 2 en Pino Suárez.",
+    "description": "En Seminario 8 se recorren primero los vestigios del centro ceremonial de Tenochtitlan y después el museo que conserva objetos excavados en el mismo lugar. La vista desde los andadores pone juntas las plataformas, los edificios altos del Centro y los niveles donde creció la ciudad.",
+    "highlights": [
+      "El edificio principal tenía santuarios dedicados a Tláloc y a Huitzilopochtli. Busca en la señalización cuál correspondía al norte y cuál al sur.",
+      "El circuito permite distinguir vestigios de distintas etapas constructivas y ver cómo se levantaron estructuras nuevas sobre las anteriores.",
+      "En el museo, dedica tiempo a los monolitos de Coyolxauhqui y Tlaltecuhtli. Reúnen dos de las historias que ayudan a entender las esculturas y depósitos del recinto."
+    ],
+    "route": [
+      "Entra por Seminario 8 y recoge el plano si está disponible. Comienza por los andadores exteriores.",
+      "Detente donde la señalización permite comparar etapas constructivas. Lleva protección solar para el tramo abierto.",
+      "Continúa dentro del museo para ver las piezas y deja la explanada del Zócalo para el final."
+    ],
+    "photoTip": "Desde el andador busca un encuadre con los muros escalonados en primer plano y la Catedral al fondo. El INAH permite fotografías sin flash.",
+    "lodging": "El Centro Histórico permite llegar al abrir y enlazar el museo con la Catedral a pie. Si prefieres alojarte en Roma Norte, calcula el transbordo en Pino Suárez.",
+    "faq": [
+      [
+        "¿Cuál es el horario del Templo Mayor?",
+        "Abre de martes a domingo de 09:00 a 17:00, según Lugares INAH."
+      ],
+      [
+        "¿Qué incluye la visita?",
+        "El circuito reúne la zona arqueológica al aire libre y el museo de sitio. Comienza por los vestigios para ubicar mejor las piezas de las salas."
+      ],
+      [
+        "¿Qué precio publica el INAH?",
+        "$105 MXN para visitantes nacionales y $210 MXN para extranjeros. La ficha del lugar publica las condiciones de descuentos y gratuidad."
+      ],
+      [
+        "¿El domingo es gratis?",
+        "El INAH anuncia entrada gratuita el domingo para visitantes mexicanos. Lleva identificación para acreditar la condición."
+      ],
+      [
+        "¿Puedo tomar fotografías en las salas?",
+        "Sí, sin flash. Sigue las indicaciones del personal para equipos especiales."
+      ]
+    ],
+    "source": "https://lugares.inah.gob.mx/es/node/5573",
+    "imageAlt": "Andadores y vestigios del Templo Mayor con la Catedral Metropolitana al fondo",
+    "photoLicense": "CC BY 4.0",
+    "image": "/images/nearby/templo-mayor.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Vista_de_la_zona_arqueol%C3%B3gica_del_Templo_Mayor_y_Catedral_Metropolitana.jpg",
+    "photoCredit": "Jainojos",
+    "rating": {
+      "value": 4.6,
+      "count": 4484,
+      "date": "8 de diciembre de 2026",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152191-Reviews-Museo_del_Templo_Mayor-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+      "platform": "Tripadvisor"
+    }
+  }
+]

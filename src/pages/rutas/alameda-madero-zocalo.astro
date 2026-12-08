@@ -1,0 +1,36 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+export const prerender = true;
+const title = 'De Alameda Central al Zócalo por Madero: ruta de medio día';
+const description = 'Un paseo a pie por el Centro Histórico de Ciudad de México, desde la Alameda y Bellas Artes hasta el Zócalo, la Catedral y el Templo Mayor.';
+const directions = 'https://www.google.com/maps/dir/?api=1&origin=Alameda+Central+CDMX&destination=Zocalo+CDMX&waypoints=Palacio+de+Bellas+Artes+CDMX%7CCasa+de+los+Azulejos+CDMX%7CPalacio+de+Iturbide+CDMX&travelmode=walking';
+---
+<BaseLayout title={title} description={description}>
+  <article class="section shell walk">
+    <p><a href="/">Fuente de Cibeles</a> / <a href="/cerca/">Lugares cercanos</a></p>
+    <h1>{title}</h1>
+    <p>{description}</p>
+    <p>Reserva de tres a cuatro horas si vas a entrar a un recinto. Para combinar el mirador, un museo y la zona arqueológica, dedica más tiempo al recorrido o reparte las visitas en dos días.</p>
+    <p><a class="text-link" href={directions}>Abrir el recorrido a pie en Google Maps →</a></p>
+    <h2>Recorrido de oeste a este</h2>
+    <ol>
+      <li><strong>Alameda Central y Bellas Artes.</strong> Baja en Metro Hidalgo para cruzar la <a href="/cerca/alameda-central/">Alameda Central</a> de poniente a oriente. Desde el extremo oriental mira la fachada del <a href="/cerca/palacio-de-bellas-artes/">Palacio de Bellas Artes</a> y cruza el Eje Central por el paso peatonal.</li>
+      <li><strong>El comienzo de Madero.</strong> En el cruce queda la <a href="/cerca/torre-latinoamericana/">Torre Latinoamericana</a>. Si hay fila para el mirador y quieres llegar temprano al Templo Mayor, sigue directo a la <a href="/cerca/casa-de-los-azulejos/">Casa de los Azulejos</a>; la fachada se aprecia desde la calle.</li>
+      <li><strong>Palacio de Iturbide.</strong> Sigue por el corredor peatonal hasta el <a href="/cerca/palacio-de-iturbide/">Palacio de Iturbide</a>. Cuenta el patio y la muestra como una parada de interior. Si vas justo de tiempo, observa la portada de cantera y continúa hacia la plaza.</li>
+      <li><strong>Zócalo y Catedral.</strong> Al salir de Madero al <a href="/cerca/zocalo/">Zócalo</a>, gira a la izquierda hacia la <a href="/cerca/catedral-metropolitana/">Catedral Metropolitana</a>. Deja el encuadre general de la plaza para antes de acercarte a la fachada.</li>
+      <li><strong>Templo Mayor.</strong> Bordea la Catedral por el lado de Seminario hasta el <a href="/cerca/templo-mayor/">Templo Mayor</a>. Si entras a la zona arqueológica y al museo, destina la última parte de la mañana a esa visita. La estación Zócalo/Tenochtitlan de la Línea 2 sirve para el regreso.</li>
+    </ol>
+    <h2>Qué deja más tiempo para caminar</h2>
+    <p>Elige un interior principal: el mirador si quieres ubicar el centro desde arriba, el Palacio de Iturbide para una exposición, o el Templo Mayor para ver la excavación y las piezas juntas. Si visitas un lunes, deja el Templo Mayor para otro día y aprovecha la ruta de fachadas y plazas.</p>
+    <p><a href="https://mexicocity.cdmx.gob.mx/venues/avenida-francisco-i-madero/">Ficha turística de la avenida Francisco I. Madero</a></p>
+    <p><a href="/cerca/">Ver todas las guías cercanas a la Fuente de Cibeles</a></p>
+  </article>
+</BaseLayout>
+<style>
+  .walk { max-width: 850px; padding-top: 150px; }
+  h1 { font: 400 clamp(2.6rem, 6vw, 4.4rem)/1.06 var(--serif); margin: 1rem 0; }
+  h2 { margin-top: 2rem; }
+  p, li { margin-bottom: 1rem; }
+  ol { padding-left: 1.4rem; }
+  a { text-underline-offset: 3px; }
+</style>

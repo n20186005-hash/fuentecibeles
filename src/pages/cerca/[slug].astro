@@ -18,6 +18,11 @@ const imageAlt = place.imageAlt ?? `${place.name} en Ciudad de México`;
 const mapUrl = place.mapUrl ?? 'https://www.google.com/maps/search/?api=1&query=' +
   encodeURIComponent(`${place.name}, ${place.address}${place.address.includes('Ciudad de México') ? '' : ', Ciudad de México'}`);
 const rating = place.rating;
+const walkStops = ['alameda-central', 'palacio-de-bellas-artes', 'torre-latinoamericana',
+  'casa-de-los-azulejos', 'palacio-de-iturbide', 'zocalo', 'catedral-metropolitana', 'templo-mayor'];
+const walkPosition = walkStops.indexOf(place.slug);
+const followingStop = walkPosition >= 0 && nearbyGroups.flatMap(group => group.places)
+  .find(other => other.slug === walkStops[walkPosition + 1]);
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'TouristAttraction',
@@ -88,6 +93,8 @@ const schema = {
       </section>
       <section>
         <h2>Más lugares cercanos</h2>
+        {walkPosition >= 0 && <p><a href="/rutas/alameda-madero-zocalo/">Recorre Alameda, Madero y Zócalo en medio día</a></p>}
+        {followingStop && <p>Siguiente parada a pie: <a href={nearbyPath(followingStop)}>{followingStop.name}</a></p>}
         <ul>{nearby.map(other => <li><a href={nearbyPath(other)}>{other.name}</a></li>)}</ul>
         <p><a href="/cerca/">Ver todos los lugares cerca de la Fuente de Cibeles</a></p>
       </section>
