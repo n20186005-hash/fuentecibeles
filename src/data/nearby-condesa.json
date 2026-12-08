@@ -78,7 +78,15 @@
     "visitorNotes": [
       "El foro favorece una visita centrada en arquitectura. Los senderos interiores permiten hacer una pausa a la sombra durante el mismo recorrido.",
       "La amplitud de la explanada permite ver las columnas a distancia. Las actividades en curso determinan cuánto tiempo conviene pasar frente al foro."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.7,
+      "count": 23594,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Parque%20M%C3%A9xico%2C%20Avenida%20M%C3%A9xico%2C%20Hip%C3%B3dromo%2C%20Ciudad%20de%20M%C3%A9xico",
+      "platform": "Google Maps"
+    },
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20M%C3%A9xico%2C%20Avenida%20M%C3%A9xico%2C%20Hip%C3%B3dromo%2C%20Ciudad%20de%20M%C3%A9xico"
   },
   {
     "slug": "parque-espana",
@@ -159,7 +167,15 @@
     "visitorNotes": [
       "El paseo es breve y se puede ajustar a una pausa entre Roma y Condesa. Los senderos bajo la copa de los árboles son la parte más agradable cuando pega el sol.",
       "El puente y la mano abierta cuentan historias distintas. Verlos por separado ayuda a apreciar tanto el diseño del jardín como su memorial."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.5,
+      "count": 29096,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Parque%20Espa%C3%B1a%2C%20Condesa%2C%20Ciudad%20de%20M%C3%A9xico",
+      "platform": "Google Maps"
+    },
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20Espa%C3%B1a%2C%20Condesa%2C%20Ciudad%20de%20M%C3%A9xico"
   },
   {
     "slug": "camellon-alvaro-obregon",
@@ -307,7 +323,15 @@
     "visitorNotes": [
       "El interés gastronómico está en cómo conviven las compras cotidianas y los ingredientes latinoamericanos. Preguntar a los locatarios suele orientar mejor que dar vueltas buscando una marca.",
       "Haz una primera vuelta sin compras voluminosas. Las filas y los puestos de cada pasillo se recorren mejor con las manos libres."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps/place/Medell%C3%ADn+Market/@19.4104231,-99.1633804,17z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff3e68afc2e3:0x2c6d8bbc0a993987!8m2!3d19.4104231!4d-99.1633804!16s%2Fm%2F011jkh_3",
+    "googleRating": {
+      "value": 4.4,
+      "count": 17015,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Medell%C3%ADn+Market/@19.4104231,-99.1633804,17z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff3e68afc2e3:0x2c6d8bbc0a993987!8m2!3d19.4104231!4d-99.1633804!16s%2Fm%2F011jkh_3",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "casa-gilardi",
@@ -388,7 +412,15 @@
     "visitorNotes": [
       "La experiencia depende del recorrido guiado y de la escala doméstica. Reserva tiempo para observar transiciones entre habitaciones y cambios de luz.",
       "La casa sigue habitada. Las pautas del guía permiten recorrer el interior sin interferir con el uso privado del inmueble."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.6,
+      "count": 905,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Casa%20Gilardi%2C%20General%20Antonio%20Le%C3%B3n%2082%2C%20Ciudad%20de%20M%C3%A9xico",
+      "platform": "Google Maps"
+    },
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Casa%20Gilardi%2C%20General%20Antonio%20Le%C3%B3n%2082%2C%20Ciudad%20de%20M%C3%A9xico"
   },
   {
     "slug": "parque-lira",
@@ -462,7 +494,15 @@
     "visitorNotes": [
       "En una primera visita conviene ver el arco desde la avenida y desde dentro del jardín. Cambia la manera en que las molduras enmarcan los árboles.",
       "El paseo funciona bien por sí solo. La Casa de la Bola añade contexto sobre la antigua finca si puedes acomodar su horario."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Parque%20Lira%2C%20Avenida%20Parque%20Lira%2C%20Miguel%20Hidalgo%2C%20Ciudad%20de%20M%C3%A9xico",
+    "googleRating": {
+      "value": 4.4,
+      "count": 5421,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/search/?api=1&query=Parque%20Lira%2C%20Avenida%20Parque%20Lira%2C%20Miguel%20Hidalgo%2C%20Ciudad%20de%20M%C3%A9xico",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "centro-cultural-bella-epoca",
@@ -536,7 +576,15 @@
     "visitorNotes": [
       "Se puede hacer una visita de arquitectura breve desde la fachada y la sala principal, o quedarse con calma a elegir libros.",
       "La cartelera y los horarios de la librería responden a actividades distintas. Conviene organizar la visita alrededor de la función si ese es el motivo del viaje."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps/place/Centro+Cultural+Bella+%C3%89poca/data=!4m2!3m1!1s0x0:0x8038034ac34b0daf",
+    "googleRating": {
+      "value": 4.8,
+      "count": 859,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Centro+Cultural+Bella+%C3%89poca/data=!4m2!3m1!1s0x0:0x8038034ac34b0daf",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "avenida-amsterdam",
@@ -610,6 +658,7 @@
     "visitorNotes": [
       "El antiguo trazado se entiende al completar la vuelta. Incluso medio circuito muestra el contraste entre el camellón y las fachadas que acompañan su curva.",
       "El camino permite agregar Parque México o una parada en el barrio. Los cruces de las calles radiales merecen margen si vas con niños."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.414329066893803%2C-99.16822684831983&dir_action=navigate"
   }
 ]

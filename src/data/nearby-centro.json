@@ -78,7 +78,16 @@
     "visitorNotes": [
       "Usa los pasos peatonales en Hidalgo, Juárez y Eje Central. Las diagonales terminan en salidas diferentes.",
       "El parque se puede recorrer en una visita corta sin entrar a recintos. Si el plan depende de un museo, consulta aparte su día de apertura."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=15792169878685109824",
+    "googleRating": {
+      "value": 4.6,
+      "count": 122880,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=15792169878685109824",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgsIwJyZ3djaw5TbARAE"
+    }
   },
   {
     "slug": "palacio-de-bellas-artes",
@@ -159,7 +168,16 @@
     "visitorNotes": [
       "El museo anuncia apertura de martes a domingo. Una visita exterior se puede incluir en un paseo de lunes sin contar con acceso a las galerías.",
       "Si vas a usar cámara dentro, pregunta en taquilla por el permiso del museo y las reglas particulares de cada sala."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=1718141752200063183",
+    "googleRating": {
+      "value": 4.8,
+      "count": 197480,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=1718141752200063183",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgoIz9Gb7aCahOwXEAQ"
+    }
   },
   {
     "slug": "museo-franz-mayer",
@@ -240,7 +258,16 @@
     "visitorNotes": [
       "El museo tiene guardarropa. Si llevas bultos o paraguas, pregunta al entrar dónde dejarlos.",
       "Hay rampas y elevadores en la mayoría de espacios públicos. Si necesitas una ruta concreta, pide indicaciones al personal al llegar."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=3983865346785513325",
+    "googleRating": {
+      "value": 4.7,
+      "count": 20001,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=3983865346785513325",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgoI7Z6O4c6N4qQ3EAQ"
+    }
   },
   {
     "slug": "museo-de-arte-popular",
@@ -321,7 +348,16 @@
     "visitorNotes": [
       "El acceso se ubica en la esquina de Revillagigedo con Independencia. La vuelta desde avenida Juárez incluye un cruce de avenida antes de llegar al edificio.",
       "Lleva una credencial vigente si visitas con alguna de las exenciones, como estudiante o docente. La entrada libre del domingo se aplica conforme a la ficha pública del museo."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=2135336805215155084",
+    "googleRating": {
+      "value": 4.8,
+      "count": 11716,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=2135336805215155084",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgoIjOeqtaywj9EdEAQ"
+    }
   },
   {
     "slug": "museo-memoria-y-tolerancia",
@@ -402,7 +438,16 @@
     "visitorNotes": [
       "La muestra incluye testimonios y materiales sobre violencia histórica. Ajusta el recorrido y las pausas al ritmo de tu grupo.",
       "Si necesitas silla de ruedas de préstamo o una ruta con elevadores, pide orientación al entrar para elegir el itinerario más cómodo."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=8451174700132933873",
+    "googleRating": {
+      "value": 4.7,
+      "count": 21007,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=8451174700132933873",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgoI8cHEgdHTpqR1EAQ"
+    }
   },
   {
     "slug": "monumento-a-la-revolucion",
@@ -483,7 +528,16 @@
     "visitorNotes": [
       "El paseo por la plaza y el boleto del mirador son actividades distintas. En taquilla, verifica qué niveles trae incluida la entrada elegida.",
       "Si alguien necesita evitar escaleras o tramos estrechos, consulta al operador qué parte del recorrido se adapta al grupo antes de comprar."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=597222136282085191",
+    "googleRating": {
+      "value": 4.7,
+      "count": 81783,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=597222136282085191",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgoIx-7fqObL8KQIEAQ"
+    }
   },
   {
     "slug": "biblioteca-vasconcelos",
@@ -564,7 +618,16 @@
     "visitorNotes": [
       "Habla en voz baja y evita bloquear los pasillos con el móvil. Las salas funcionan todos los días como espacios de lectura.",
       "El reglamento de visitas permite el móvil sin flash, con restricciones en Sala Infantil y para proteger la privacidad. Registra el equipo fotográfico que lo requiera."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=12337640721315742525",
+    "googleRating": {
+      "value": 4.7,
+      "count": 9377,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=12337640721315742525",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgsIvYatg-XbhpyrARAE"
+    }
   },
   {
     "slug": "museo-nacional-de-san-carlos",
@@ -645,6 +708,15 @@
     "visitorNotes": [
       "Usa el número 50 de avenida México-Tenochtitlán para ubicar el acceso. Conserva el nombre completo del museo para distinguirlo de la Antigua Academia de San Carlos.",
       "Consulta qué muestras y salas están abiertas al llegar. La selección de un acervo histórico puede cambiar por préstamos, rotación o montaje."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=16381924640054266445",
+    "googleRating": {
+      "value": 4.7,
+      "count": 5473,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=16381924640054266445",
+      "platform": "Google Maps",
+      "sourceUrl": "https://www.google.com/travel/hotels/entity/CgsIzZSd3aO1kqzjARAE"
+    }
   }
 ]

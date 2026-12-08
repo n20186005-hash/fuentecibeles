@@ -5,7 +5,7 @@ import centro from './nearby-centro.json';
 import maderoWest from './nearby-madero-west.json';
 import zocalo from './nearby-zocalo.json';
 
-export type Rating = { value: number; count: number; date: string; url: string; platform?: string };
+export type Rating = { value: number; count: number; date: string; url: string; platform?: string; sourceUrl?: string };
 export type NearbyPlace = {
   slug: string;
   name: string;
@@ -38,6 +38,7 @@ export type NearbyPlace = {
   imageAlt?: string;
   mapUrl?: string;
   rating?: Rating;
+  googleRating?: Rating;
 };
 
 export const maderoPlaces: NearbyPlace[] = [...maderoWest, ...zocalo];

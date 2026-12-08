@@ -55,7 +55,7 @@
     "source": "https://mexicocity.cdmx.gob.mx/venues/el-angel-independencia/",
     "image": "/images/nearby/angel-de-la-independencia.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/el-angel-independencia/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.427024181029485,-99.16766451029485&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/El+%C3%81ngel+de+la+Independencia/@19.4270206,-99.1675994,18z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff35f5bd1563:0x6c366f0e2de02ff7!8m2!3d19.4269962!4d-99.1676623!16zL20vMDV2bmhn?hl=es&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
     "imageAlt": "Victoria Alada del Ángel de la Independencia con el perfil urbano de Reforma al fondo",
     "photoCredit": "Turismo de la Ciudad de México",
     "rating": {
@@ -79,7 +79,14 @@
     "visitorNotes": [
       "Durante marchas y celebraciones, las vallas pueden cambiar los recorridos peatonales.",
       "Para una primera visita, dedica más tiempo a la base: las figuras se distinguen mejor que los detalles altos."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.7,
+      "count": 165247,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/El+%C3%81ngel+de+la+Independencia/@19.4270206,-99.1675994,18z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff35f5bd1563:0x6c366f0e2de02ff7!8m2!3d19.4269962!4d-99.1676623!16zL20vMDV2bmhn?hl=es&entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "diana-cazadora",
@@ -137,7 +144,7 @@
     "source": "https://mexicocity.cdmx.gob.mx/venues/fountain-diana-huntress-cazadora/",
     "image": "/images/nearby/diana-cazadora.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/fountain-diana-huntress-cazadora/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.4251,-99.1716&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/Fuente+de+la+Diana+Cazadora/@19.425187,-99.171625,17z/data=!4m2!3m1!1s0x85d1ff8385725c39:0x28058c50190cf5be?hl=es",
     "imageAlt": "Fuente de la Diana Cazadora iluminada en su glorieta del Paseo de la Reforma",
     "photoCredit": "Turismo de la Ciudad de México",
     "rating": {
@@ -161,7 +168,14 @@
     "visitorNotes": [
       "La expresión del gesto se aprecia mejor de perfil.",
       "En la misma caminata, la Diana permite comparar la escala de una fuente ornamental con la de la columna del Ángel."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.7,
+      "count": 3545,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Fuente+de+la+Diana+Cazadora/@19.425187,-99.171625,17z/data=!4m2!3m1!1s0x85d1ff8385725c39:0x28058c50190cf5be?hl=es",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "estela-de-luz",
@@ -219,7 +233,7 @@
     "source": "https://centroculturadigital.mx/actividades",
     "image": "/images/nearby/estela-de-luz.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/estela-de-luz-digital-culture-center/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.4231,-99.1758&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/Estela+de+Luz/data=!4m2!3m1!1s0x85d1ff4efbd21347:0x2f3a8ca9ff30986c?hl=es",
     "imageAlt": "Instalación con luz interactiva dentro del Centro de Cultura Digital bajo la Estela de Luz",
     "photoCredit": "Protoplasma Kid / Wikimedia Commons, vía Turismo de la Ciudad de México",
     "rating": {
@@ -243,7 +257,14 @@
     "visitorNotes": [
       "Algunos montajes usan penumbra para destacar la luz y las pantallas.",
       "Si vas solo a ver el monumento, puedes seguir al bosque sin entrar al centro."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.0,
+      "count": 22297,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Estela+de+Luz/data=!4m2!3m1!1s0x85d1ff4efbd21347:0x2f3a8ca9ff30986c?hl=es",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "museo-de-arte-moderno",
@@ -301,7 +322,7 @@
     "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=658",
     "image": "/images/nearby/museo-de-arte-moderno.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/museum-modern-art/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.4230983979681,-99.17935830005341&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/Museo+de+Arte+Moderno/data=!4m2!3m1!1s0x85d1f92b75aa014d:0x75a3b54be4cda224?hl=es",
     "imageAlt": "Escultura alada y escalinata interior del Museo de Arte Moderno de Chapultepec",
     "photoCredit": "Turismo de la Ciudad de México",
     "rating": {
@@ -325,7 +346,14 @@
     "visitorNotes": [
       "El jardín es parte del recorrido del museo; calcula tiempo para ambas áreas.",
       "Los domingos tienen entrada libre. Si quieres ir con calma, contempla una mañana entre semana."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.7,
+      "count": 17918,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Museo+de+Arte+Moderno/data=!4m2!3m1!1s0x85d1f92b75aa014d:0x75a3b54be4cda224?hl=es",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "museo-tamayo",
@@ -383,7 +411,7 @@
     "source": "https://www.museotamayo.org/visita",
     "image": "/images/nearby/museo-tamayo.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/museo-rufino-tamayo/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.42576475862735,-99.18151843269177&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/Museo+Tamayo+Arte+Contempor%C3%A1neo/data=!4m2!3m1!1s0x85d1ff53d2614b4b:0x2cd41906d3e91652?hl=es",
     "imageAlt": "Escultura roja frente a los volúmenes de concreto del Museo Tamayo",
     "photoCredit": "GAED / Wikimedia Commons, vía Turismo de la Ciudad de México",
     "rating": {
@@ -407,7 +435,14 @@
     "visitorNotes": [
       "En una primera visita, dale un momento al exterior antes de elegir sala.",
       "El Metrobús en Gandhi evita el tramo más largo a pie desde el Metro."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.5,
+      "count": 11305,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Museo+Tamayo+Arte+Contempor%C3%A1neo/data=!4m2!3m1!1s0x85d1ff53d2614b4b:0x2cd41906d3e91652?hl=es",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "castillo-de-chapultepec",
@@ -465,7 +500,7 @@
     "source": "https://lugares.inah.gob.mx/es/node/4961",
     "image": "/images/nearby/castillo-de-chapultepec.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/chapultepec-castle/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.420458196692568,-99.18184479761649&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/Museo+Nacional+de+Historia+Castillo+de+Chapultepec/data=!4m2!3m1!1s0x85d1ff508b842711:0x98f8163aa6fa7c96?hl=es",
     "imageAlt": "Jardín del Alcázar y torre del Castillo de Chapultepec",
     "photoCredit": "Turismo de la Ciudad de México",
     "rating": {
@@ -489,7 +524,14 @@
     "visitorNotes": [
       "La subida forma parte del tiempo de visita y el regreso es por el cerro.",
       "El INAH aplica una cuota a la cámara profesional; la fotografía con flash está prohibida."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.8,
+      "count": 90036,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Museo+Nacional+de+Historia+Castillo+de+Chapultepec/data=!4m2!3m1!1s0x85d1ff508b842711:0x98f8163aa6fa7c96?hl=es",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "museo-nacional-de-antropologia",
@@ -547,7 +589,7 @@
     "source": "https://mna.inah.gob.mx/informacion_general.php",
     "image": "/images/nearby/museo-nacional-de-antropologia.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/national-museum-of-anthropology/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.426027381920485,-99.18626571029485&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/Museo+Nacional+de+Antropolog%C3%ADa/data=!4m2!3m1!1s0x85d201b420c8c849:0x84231ae36f6ec524?hl=es",
     "imageAlt": "Fuente del Paraguas en el patio del Museo Nacional de Antropología",
     "photoCredit": "Turismo de la Ciudad de México",
     "rating": {
@@ -571,7 +613,14 @@
     "visitorNotes": [
       "Conviene elegir menos salas para leer sus piezas con tiempo.",
       "Si vas a entrar por el patio varias veces, úsalo también como referencia para reunirte con tu grupo."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.8,
+      "count": 93414,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Museo+Nacional+de+Antropolog%C3%ADa/data=!4m2!3m1!1s0x85d201b420c8c849:0x84231ae36f6ec524?hl=es",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "carcamo-de-dolores",
@@ -629,7 +678,7 @@
     "source": "https://mexicocity.cdmx.gob.mx/venues/carcamo-museum/",
     "image": "/images/nearby/carcamo-de-dolores.webp",
     "photoSource": "https://mexicocity.cdmx.gob.mx/venues/carcamo-museum/",
-    "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=19.412871299679512,-99.19790236321944&dir_action=navigate",
+    "mapUrl": "https://www.google.com/maps/place/Museo+del+C%C3%A1rcamo+de+Dolores/data=!4m2!3m1!1s0x85d201e67d5bc7cf:0x3fe89a64b2dfb817?hl=es",
     "imageAlt": "Fuente de Tláloc y edificio del Cárcamo de Dolores en Chapultepec",
     "photoCredit": "Turismo de la Ciudad de México",
     "rating": {
@@ -653,6 +702,13 @@
     "visitorNotes": [
       "Los dos trabajos de Rivera se aprecian a ritmos diferentes: rodea la fuente y dedica otra pausa al mural.",
       "El edificio y la fuente se entienden mejor juntos que en un encuadre cerrado del rostro de Tláloc."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.7,
+      "count": 2479,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Museo+del+C%C3%A1rcamo+de+Dolores/data=!4m2!3m1!1s0x85d201e67d5bc7cf:0x3fe89a64b2dfb817?hl=es",
+      "platform": "Google Maps"
+    }
   }
 ]

@@ -17,7 +17,11 @@ const title = place.seoTitle ?? `${place.name} en CDMX: qué ver y cómo llegar`
 const imageAlt = place.imageAlt ?? `${place.name} en Ciudad de México`;
 const mapUrl = place.mapUrl ?? 'https://www.google.com/maps/search/?api=1&query=' +
   encodeURIComponent(`${place.name}, ${place.address}${place.address.includes('Ciudad de México') ? '' : ', Ciudad de México'}`);
-const rating = place.rating;
+const rating = place.googleRating ?? place.rating;
+const ratings = [place.googleRating, place.rating].filter(item => item !== undefined);
+const ratingDate = (date: string) => /^\d{4}-\d{2}-\d{2}$/.test(date)
+  ? new Intl.DateTimeFormat('es-MX', { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(date))
+  : date;
 const walkStops = ['alameda-central', 'palacio-de-bellas-artes', 'torre-latinoamericana',
   'casa-de-los-azulejos', 'palacio-de-iturbide', 'zocalo', 'catedral-metropolitana', 'templo-mayor'];
 const walkPosition = walkStops.indexOf(place.slug);
@@ -43,7 +47,7 @@ const schema = {
         <p class="guide-lede">{place.tagline ?? place.description}</p>
         <p>{place.hours}</p>
         {place.ticketsUrl && <p>{place.price} <a class="button button--light" href={place.ticketsUrl}>Comprar boletos oficiales</a></p>}
-        {rating && <p>{rating.value} / 5 · {rating.count.toLocaleString('es-MX')} opiniones</p>}
+        {rating && <p>{rating.value} / 5 · {rating.count.toLocaleString('es-MX')} opiniones en {rating.platform ?? 'Google Maps'}</p>}
         <a class="button button--light" href={mapUrl} aria-label={`Abrir ${place.name} en Google Maps`}>Abrir en Google Maps</a>
       </div>
     </header>
@@ -101,7 +105,7 @@ const schema = {
       </section>
       <section>
         <h2>Opiniones de visitantes</h2>
-        {rating && <p>{rating.value} de 5 · {rating.count.toLocaleString('es-MX')} opiniones · <a href={rating.url}>{rating.platform ?? 'Google Maps'}</a> · {rating.date}</p>}
+        {ratings.map(item => <p>{item.value} de 5 · {item.count.toLocaleString('es-MX')} opiniones · <a href={item.url}>{item.platform ?? 'Google Maps'}</a> · Consulta: {ratingDate(item.date)}{item.sourceUrl && <> · <a href={item.sourceUrl}>Fuente de la cifra</a></>}</p>)}
         <p><a href={mapUrl}>Ver la ficha del lugar y las opiniones en Google Maps</a></p>
       </section>
       <section>

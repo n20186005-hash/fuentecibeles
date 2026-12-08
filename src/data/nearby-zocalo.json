@@ -81,13 +81,20 @@
       "La explanada tiene poco resguardo del sol. Lleva agua y aprovecha los soportales del poniente para hacer una pausa.",
       "Si hay un acto y el centro está cerrado, recorre el borde que siga habilitado. Para volver a Roma Norte, ten a mano la alternativa de Metro Allende."
     ],
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Z%C3%B3calo%20de%20la%20Ciudad%20de%20M%C3%A9xico%2C%20Plaza%20de%20la%20Constituci%C3%B3n%20s%2Fn%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006000%20Ciudad%20de%20M%C3%A9xico",
+    "mapUrl": "https://www.google.com/maps/place/Plaza+de+la+Constituci%C3%B3n/data=!4m7!3m6!1s0x85d1fecd4864aaff:0x4cff0c5cb291360c!8m2!3d19.432642!4d-99.1333215!16zL20vMDViemg0!19sChIJ_6pkSM3-0YURDDaRslwM_0w",
     "visitTime": "25–40 minutos para recorrer el perímetro. Las entradas a la Catedral y al Templo Mayor se planifican por separado.",
     "tagline": "La plaza cívica entre la Catedral y el Palacio Nacional",
     "visitorNotes": [
       "Si hay un acto en la explanada, sigue el circuito peatonal del perímetro.",
       "Para continuar al Templo Mayor, toma el borde norte y rodea la Catedral hacia Seminario."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.7,
+      "count": 326695,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/Plaza+de+la+Constituci%C3%B3n/data=!4m7!3m6!1s0x85d1fecd4864aaff:0x4cff0c5cb291360c!8m2!3d19.432642!4d-99.1333215!16zL20vMDViemg0!19sChIJ_6pkSM3-0YURDDaRslwM_0w",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "catedral-metropolitana",
@@ -171,13 +178,20 @@
       "Para la visita de 90 minutos, comprueba la salida de las 11:00 y reserva desde el apartado Turismo. Si también vas al Templo Mayor, deja ese recorrido para después.",
       "Durante una celebración, deja libres el pasillo central y los accesos a las capillas. Para un grupo o para evitar escaleras, habla con la Oficina de Turismo antes de reservar las criptas."
     ],
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Catedral%20Metropolitana%20de%20la%20Ciudad%20de%20M%C3%A9xico%2C%20Plaza%20de%20la%20Constituci%C3%B3n%20s%2Fn%2C%20lado%20norte%20del%20Z%C3%B3calo%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006000%20Ciudad%20de%20M%C3%A9xico",
+    "mapUrl": "https://www.google.com/maps?cid=10470655760320782119&hl=es",
     "visitTime": "30–45 minutos para la fachada y una visita breve. Reserva 90 minutos si eliges el recorrido completo.",
     "tagline": "Portadas de cantera, órganos monumentales y capillas en el Zócalo",
     "visitorNotes": [
       "Durante las celebraciones, mantén el silencio y deja libres los pasillos.",
       "Si el acceso turístico está pausado por el culto, aprovecha para mirar la fachada desde la plaza."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.8,
+      "count": 24606,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=10470655760320782119&hl=es",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "templo-mayor",
@@ -265,11 +279,18 @@
       "Lleva calzado cómodo y usa los andadores señalizados. Consulta en taquilla el recorrido disponible si prefieres evitar escaleras o tramos con desniveles.",
       "El INAH indica que no se ingresan alimentos ni mascotas; consulta los servicios de guardarropa y audioguía al llegar."
     ],
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Templo%20Mayor%20y%20su%20museo%20de%20sitio%2C%20Seminario%208%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006060%20Ciudad%20de%20M%C3%A9xico",
+    "mapUrl": "https://www.google.com/maps?cid=10128805338444740272&hl=es",
     "tagline": "De los andadores de Tenochtitlan a los monolitos del museo",
     "visitorNotes": [
       "Lleva protección solar para los andadores al aire libre.",
       "Haz las fotos sin flash y sigue la señalización en los pasos junto a los vestigios."
-    ]
+    ],
+    "googleRating": {
+      "value": 4.8,
+      "count": 35426,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=10128805338444740272&hl=es",
+      "platform": "Google Maps"
+    }
   }
 ]

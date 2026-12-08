@@ -233,7 +233,15 @@
     "visitorNotes": [
       "La librería y los actos culturales tienen horarios propios.",
       "Para una actividad, usa el acceso indicado en la convocatoria."
-    ]
+    ],
+    "mapUrl": "https://www.google.com.mx/maps/place/Casa+Universitaria+del+Libro+UNAM/@19.4229766,-99.1606386,17z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff30e02c53ad:0x9ae2d023c5942434!8m2!3d19.4229766!4d-99.1606386!16s%2Fg%2F1tdb4mmx",
+    "googleRating": {
+      "value": 4.7,
+      "count": 718,
+      "url": "https://www.google.com.mx/maps/place/Casa+Universitaria+del+Libro+UNAM/@19.4229766,-99.1606386,17z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff30e02c53ad:0x9ae2d023c5942434!8m2!3d19.4229766!4d-99.1606386!16s%2Fg%2F1tdb4mmx",
+      "date": "8 de diciembre de 2026",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "parroquia-sagrada-familia",
@@ -557,7 +565,15 @@
     "visitorNotes": [
       "Lleva credencial vigente si usarás una tarifa reducida.",
       "Consulta ingredientes en la cafetería si tienes alergias."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps/place/Museo+del+Chocolate/@19.4294473,-99.1572337,17z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff328655bc7d:0x934a678c87e5200a!8m2!3d19.4294473!4d-99.1572337!16s%2Fg%2F1hc49w39y",
+    "googleRating": {
+      "value": 4.5,
+      "count": 8406,
+      "url": "https://www.google.com/maps/place/Museo+del+Chocolate/@19.4294473,-99.1572337,17z/data=!3m1!4b1!4m6!3m5!1s0x85d1ff328655bc7d:0x934a678c87e5200a!8m2!3d19.4294473!4d-99.1572337!16s%2Fg%2F1hc49w39y",
+      "date": "8 de diciembre de 2026",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "museo-de-cera",
@@ -638,6 +654,14 @@
     "visitorNotes": [
       "Pregunta al personal qué salas incluyen sonidos y movimiento.",
       "Deja espacio libre frente a las figuras para que otros visitantes circulen."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Museo%20de%20Cera%20Londres%206%20CDMX",
+    "googleRating": {
+      "value": 4.6,
+      "count": 33975,
+      "url": "https://www.google.com/maps/search/?api=1&query=Museo%20de%20Cera%20Londres%206%20CDMX",
+      "date": "8 de diciembre de 2026",
+      "platform": "Google Maps"
+    }
   }
 ]

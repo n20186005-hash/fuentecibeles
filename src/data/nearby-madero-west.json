@@ -83,7 +83,15 @@
     "visitorNotes": [
       "Guarda el QR del boleto en el celular antes de entrar y tenlo a mano en la fila de registro.",
       "Si el viento arrecia, toma la panorámica desde los pisos con ventanales."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps/place/@19.433941,-99.140638,17z/data=!4m10!3m9!1s0x85d1f92b5aafce31:0x61c3913b34ed5a63!5m2!4m1!1i2!8m2!3d19.433941!4d-99.140638!9m1!1b1",
+    "googleRating": {
+      "value": 4.6,
+      "count": 58755,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps/place/@19.433941,-99.140638,17z/data=!4m10!3m9!1s0x85d1f92b5aafce31:0x61c3913b34ed5a63!5m2!4m1!1i2!8m2!3d19.433941!4d-99.140638!9m1!1b1",
+      "platform": "Google Maps"
+    }
   },
   {
     "slug": "casa-de-los-azulejos",
@@ -166,7 +174,15 @@
     "visitorNotes": [
       "Mantén libre la entrada al restaurante al fotografiar los azulejos.",
       "Si tu prioridad es la fachada, recorre primero Madero y luego gira al Callejón de la Condesa."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=626430939730553911&hl=es",
+    "googleRating": {
+      "value": 4.4,
+      "count": 53370,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=626430939730553911&hl=es",
+      "platform": "Google Maps (restaurante de la Casa de los Azulejos)"
+    }
   },
   {
     "slug": "palacio-de-iturbide",
@@ -249,6 +265,14 @@
     "visitorNotes": [
       "Abre la cartelera de la sede para elegir la exposición que quieres recorrer.",
       "Empieza por la portada antes de entrar al patio y deja paso a quienes cruzan el zaguán."
-    ]
+    ],
+    "mapUrl": "https://www.google.com/maps?cid=1957670624629630260&hl=es",
+    "googleRating": {
+      "value": 4.7,
+      "count": 14000,
+      "date": "2026-12-08",
+      "url": "https://www.google.com/maps?cid=1957670624629630260&hl=es",
+      "platform": "Google Maps"
+    }
   }
 ]
