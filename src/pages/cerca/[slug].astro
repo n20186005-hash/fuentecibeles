@@ -44,7 +44,7 @@ const schema = {
         <p>{place.hours}</p>
         {place.ticketsUrl && <p>{place.price} <a class="button button--light" href={place.ticketsUrl}>Comprar boletos oficiales</a></p>}
         {rating && <p>{rating.value} / 5 · {rating.count.toLocaleString('es-MX')} opiniones</p>}
-        <a class="button button--light" href={mapUrl}>Abrir en Google Maps</a>
+        <a class="button button--light" href={mapUrl} aria-label={`Abrir ${place.name} en Google Maps`}>Abrir en Google Maps</a>
       </div>
     </header>
     <div class="shell guide-body">
@@ -52,6 +52,7 @@ const schema = {
       <section>
         <h2>Sobre {place.name}</h2>
         <p><strong>Administración:</strong> {place.operator} · <a href={place.source}>Información de visita</a></p>
+        {place.about?.map(paragraph => <p>{paragraph}</p>)}
         <figure>
           <img src={place.image} alt={imageAlt} loading="lazy" decoding="async" />
           <figcaption><a href={place.photoSource}>{place.photoAuthor ?? place.photoCredit ?? 'Datos de la fotografía y autoría'}</a>{place.photoLicense && ` · ${place.photoLicense}`}</figcaption>
@@ -73,6 +74,12 @@ const schema = {
         <h3>Cómo organizar el recorrido</h3>
         <ol>{place.route.map(step => <li>{step}</li>)}</ol>
       </section>
+      {place.tips?.length && (
+        <section>
+          <h2>Consejos para la visita</h2>
+          <ul>{place.tips.map(tip => <li>{tip}</li>)}</ul>
+        </section>
+      )}
       <section>
         <h2>Desde dónde fotografiar</h2>
         <p>{place.photoTip}</p>
@@ -110,6 +117,7 @@ const schema = {
   .guide-lede { max-width: 50rem; font-size: 1.16rem; margin-top: 1rem; }
   .guide-body { max-width: 850px; padding-top: 32px; padding-bottom: 70px; }
   section { padding: 26px 0; border-bottom: 1px solid var(--line); }
+  section > p + p { margin-top: .8rem; }
   h2 { font-size: clamp(1.8rem, 4vw, 2.65rem); margin-bottom: 1rem; }
   h3 { margin-top: 1rem; }
   figure { max-width: 700px; margin: 1.5rem 0 0; }

@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { attraction, faqs, photos, SITE_NAME } from '../data/site';
+import { maderoPlaces, nearbyPath } from '../data/nearby';
 
 export const prerender = true;
 
@@ -386,6 +387,13 @@ const schema = [orgSchema, websiteSchema, webpageSchema, attractionSchema, bread
       <article><span>03</span><h3><a href="/cerca/angel-de-la-independencia/">Ángel de la Independencia</a></h3><p>Conecta la visita con Paseo de la Reforma y uno de los símbolos urbanos más conocidos del país.</p><small>Comprueba la ruta y condiciones actuales.</small></article>
       <article><span>04</span><h3><a href="/cerca/parque-mexico/">Parque México</a></h3><p>Arquitectura art déco, áreas verdes y el corazón peatonal de la vecina Condesa.</p><small>Comprueba la ruta y condiciones actuales.</small></article>
     </div>
+    <section class="mt-8" aria-labelledby="centro-historico">
+      <h3 id="centro-historico">Paseo por Madero y el Zócalo</h3>
+      <p><a class="text-link" href="/rutas/alameda-madero-zocalo/">Ruta a pie de medio día desde la Alameda →</a></p>
+      <ul class="nearby-grid mt-4">
+        {maderoPlaces.map(place => <li><a class="text-link" href={nearbyPath(place)}>{place.name}</a></li>)}
+      </ul>
+    </section>
   </section>
 
   <section class="section section--sand">

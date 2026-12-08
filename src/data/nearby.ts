@@ -16,6 +16,8 @@ export type NearbyPlace = {
   price: string;
   transit: string;
   description: string;
+  about?: string[];
+  tips?: string[];
   seoTitle?: string;
   seoDescription?: string;
   ticketsUrl?: string;
@@ -36,12 +38,14 @@ export type NearbyPlace = {
   rating?: Rating;
 };
 
+export const maderoPlaces: NearbyPlace[] = [...maderoWest, ...zocalo];
+
 export const nearbyGroups: { name: string; places: NearbyPlace[] }[] = [
   { name: 'Roma y Juárez', places: roma },
   { name: 'Roma, Condesa y San Miguel Chapultepec', places: condesa },
   { name: 'Reforma y Chapultepec', places: reforma },
   { name: 'Alameda y Centro Histórico', places: centro },
-  { name: 'Calle Madero y Zócalo', places: [...maderoWest, ...zocalo] },
+  { name: 'Calle Madero y Zócalo', places: maderoPlaces },
 ];
 
 export const nearbyPath = (place: NearbyPlace) => `/cerca/${place.slug}/`;

@@ -12,14 +12,17 @@
     "highlights": [
       "En el lado norte se alza la Catedral Metropolitana. Frente a ella, el espacio abierto de la plaza permite apreciar la escala de sus dos torres.",
       "El Palacio Nacional ocupa el frente oriente. En el sur, el Antiguo Palacio del Ayuntamiento recuerda el papel de la plaza en la vida municipal.",
-      "Además de ser una parada para ver arquitectura, la explanada acoge ceremonias, ferias y conciertos. Para una visita centrada en los edificios, recorre el perímetro antes de cruzar el centro."
+      "Además de ser una parada para ver arquitectura, la explanada acoge ceremonias, ferias y conciertos. Para una visita centrada en los edificios, recorre el perímetro antes de cruzar el centro.",
+      "Desde el lado poniente, alterna la vista al Palacio Nacional con la línea de portales y el frente del Monte de Piedad. La anchura de la explanada hace más sencillo comparar los edificios que de cerca."
     ],
     "route": [
       "Sal del Metro Zócalo/Tenochtitlán o entra por Madero desde el poniente.",
+      "Desde Madero, detente primero junto al borde poniente. Localiza el Palacio Nacional al frente y el Ayuntamiento a la derecha antes de cruzar.",
       "Identifica la bandera y recorre el perímetro hacia el norte para tener una vista abierta de la Catedral.",
+      "Si el paso está abierto, sigue el perímetro sur hasta tener una vista de las dos torres con espacio delante. Vuelve hacia el costado norte y toma el atrio si planeas entrar a la Catedral.",
       "Continúa hacia el noreste por Seminario si también vas a visitar el Templo Mayor."
     ],
-    "photoTip": "Desde el borde poniente encuadra la bandera y la fachada del Palacio Nacional. Para una toma de la Catedral, aléjate hacia el lado sur hasta que las dos torres quepan en la imagen.",
+    "photoTip": "Desde el borde poniente encuadra la bandera y la fachada del Palacio Nacional. Para una toma de la Catedral, aléjate hacia el lado sur hasta que las dos torres quepan en la imagen. Si hay vallas o un escenario, encuadra desde una esquina y usa la fachada para que la plaza tenga un punto de referencia claro.",
     "lodging": "El Centro Histórico es la base más práctica si quieres recorrer la plaza por la mañana y volver cuando se enciendan las fachadas. Roma Norte permite empezar por Cibeles y llegar en Metro con un transbordo.",
     "faq": [
       [
@@ -41,6 +44,18 @@
       [
         "¿Cómo enlazo la visita con el Templo Mayor?",
         "Cruza hacia el costado noreste de la plaza y busca la entrada de Seminario 8."
+      ],
+      [
+        "¿Qué significa el nombre «Zócalo»?",
+        "Alude al pedestal de un monumento a la Independencia que quedó inconcluso tras el concurso de 1843."
+      ],
+      [
+        "¿Dónde puedo hacer una pausa a la sombra?",
+        "Busca los soportales y las aceras del costado poniente. En el centro de la explanada predomina el espacio abierto."
+      ],
+      [
+        "¿Cuánto tiempo necesito para ver la plaza y los edificios por fuera?",
+        "Calcula 25–40 minutos para rodearla y detenerte a hacer fotos. Deja tiempo aparte si vas a entrar a la Catedral o al Templo Mayor."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/plaza-de-la-constitucion-the-zocalo/",
@@ -55,7 +70,19 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152460-Reviews-Zocalo-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "about": [
+      "La plaza ocupa el centro de la antigua Tenochtitlan. En el periodo virreinal, sus alrededores conservaron funciones políticas, religiosas y comerciales. Esa superposición se aprecia hoy al pasar del frente del Palacio Nacional a los restos del recinto mexica, a unos pasos al noreste.",
+      "En 1843, un concurso impulsado por Antonio López de Santa Anna eligió un monumento a la Independencia proyectado por Lorenzo de la Hidalga. La obra se quedó en el pedestal, o zócalo, y ese elemento acabó dando a la plaza su nombre popular.",
+      "Las cuatro caras de la explanada cuentan historias diferentes. La Catedral ocupa el norte, el Palacio Nacional el oriente y el Antiguo Palacio del Ayuntamiento el sur. Hacia el poniente, mira los portales y el edificio del Monte de Piedad antes de salir por Madero."
+    ],
+    "tips": [
+      "Deja 25–40 minutos para bordear la plaza y detenerte en las cuatro fachadas. Programa las visitas interiores por separado.",
+      "La explanada tiene poco resguardo del sol. Lleva agua y aprovecha los soportales del poniente para hacer una pausa.",
+      "Si hay un acto y el centro está cerrado, recorre el borde que siga habilitado. Para volver a Roma Norte, ten a mano la alternativa de Metro Allende."
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Z%C3%B3calo%20de%20la%20Ciudad%20de%20M%C3%A9xico%2C%20Plaza%20de%20la%20Constituci%C3%B3n%20s%2Fn%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006000%20Ciudad%20de%20M%C3%A9xico",
+    "visitTime": "25–40 minutos para recorrer el perímetro. Las entradas a la Catedral y al Templo Mayor se planifican por separado."
   },
   {
     "slug": "catedral-metropolitana",
@@ -70,14 +97,17 @@
     "highlights": [
       "El Sistema de Información Cultural sitúa el comienzo de la obra en el siglo XVI y documenta la intervención de Manuel Tolsá en la fachada principal a fines del XVIII.",
       "Los altares, las capillas y los relieves muestran soluciones de distintas épocas. El recorrido guiado general incluye el Altar de los Reyes, el coro y las criptas.",
-      "Los dos órganos del coro datan del siglo XVIII. Uno fue fabricado en España y el otro en México."
+      "Los dos órganos del coro datan del siglo XVIII. Uno fue fabricado en España y el otro en México.",
+      "En el Altar de los Reyes, sigue con la vista los soportes dorados hasta los cuerpos superiores. El retablo de Jerónimo de Balbás es uno de los principales ejemplos del barroco novohispano."
     ],
     "route": [
       "Desde la explanada, mira de frente los portales, las torres y el tramo central de la fachada.",
+      "Acércate a un extremo del atrio para ver en ángulo las torres y la sucesión de columnas de los portales. Al pasar al interior, localiza el coro antes de elegir por cuál lateral avanzar.",
       "Entra por el acceso habilitado y camina en silencio por la nave. Si quieres ver las criptas con guía, pregunta en Turismo por la salida de las 13:00.",
+      "Si reservaste el recorrido del Altar de los Reyes o de las criptas, ve primero al punto de encuentro que te indique Turismo. Los recorridos tienen duraciones y salidas diferentes.",
       "Regresa al atrio y continúa hacia Seminario si el siguiente destino es la zona arqueológica."
     ],
-    "photoTip": "Para abarcar ambas torres, busca distancia en la explanada frente a los portales. Dentro, evita el flash y guarda la cámara durante la misa.",
+    "photoTip": "Para abarcar ambas torres, busca distancia en la explanada frente a los portales. Dentro, evita el flash y guarda la cámara durante la misa. Desde un lateral de la explanada puedes mostrar el relieve de los portales; retrocede al eje de la fachada si prefieres una composición simétrica.",
     "lodging": "El Centro Histórico facilita volver a una misa o visita guiada a una hora concreta. La zona de Madero conecta la Catedral con la Alameda a pie.",
     "faq": [
       [
@@ -99,6 +129,18 @@
       [
         "¿Dónde consulto las celebraciones?",
         "Consulta «Fieles» en el sitio de la Catedral. Los horarios cambian entre semana y domingo."
+      ],
+      [
+        "¿Hay una visita corta si no dispongo de 90 minutos?",
+        "Sí. El recorrido publicado de la Sala del Coro dura unos 15 minutos. Consulta el cupo de la salida con la Oficina de Turismo."
+      ],
+      [
+        "¿Dónde se toma el recorrido del Altar de los Reyes?",
+        "El recorrido publicado parte de la Sala del Coro a las 15:30. Reserva con la Catedral y verifica el punto de encuentro al llegar."
+      ],
+      [
+        "¿Qué hago si hay misa cuando llego?",
+        "Mantén una visita silenciosa por las zonas habilitadas. Si quieres observar las capillas con calma, empieza por la fachada y vuelve tras la celebración."
       ]
     ],
     "source": "https://www.catedralmetropolitanacdmx.com/services1-1",
@@ -113,7 +155,19 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d169723-Reviews-Catedral_Metropolitana_de_la_Ciudad_de_Mexico-Mexico_City_Central_Mexico_and_Gulf_.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "about": [
+      "La construcción comenzó en el siglo XVI y se prolongó durante unos doscientos años. En la fachada principal, donde intervino Manuel Tolsá a fines del siglo XVIII, la composición de portales y torres reúne etapas que se distinguen mejor al observar el conjunto desde la plaza.",
+      "En el interior, busca el contraste entre la piedra de las naves y la talla dorada del Retablo de los Reyes. Jerónimo de Balbás dio al retablo una marcada verticalidad con estípites, soportes ornamentados que se estrechan hacia abajo. Mira cómo separan las figuras y las pinturas sin perder la unidad del conjunto.",
+      "La Catedral sigue siendo sede litúrgica de la Arquidiócesis Primada de México. Las misas y los recorridos culturales comparten el mismo edificio, y la Oficina de Turismo es el punto práctico para saber por dónde continuar cuando hay una celebración."
+    ],
+    "tips": [
+      "Si solo dispones de media hora, empieza en la explanada y dedica el resto a la nave o al recorrido breve del coro si hay cupo.",
+      "Para la visita de 90 minutos, comprueba la salida de las 11:00 y reserva desde el apartado Turismo. Si también vas al Templo Mayor, deja ese recorrido para después.",
+      "Durante una celebración, deja libres el pasillo central y los accesos a las capillas. Para un grupo o para evitar escaleras, habla con la Oficina de Turismo antes de reservar las criptas."
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Catedral%20Metropolitana%20de%20la%20Ciudad%20de%20M%C3%A9xico%2C%20Plaza%20de%20la%20Constituci%C3%B3n%20s%2Fn%2C%20lado%20norte%20del%20Z%C3%B3calo%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006000%20Ciudad%20de%20M%C3%A9xico",
+    "visitTime": "30–45 minutos para la fachada y una visita breve. Reserva 90 minutos si eliges el recorrido completo."
   },
   {
     "slug": "templo-mayor",
@@ -128,14 +182,17 @@
     "highlights": [
       "El edificio principal tenía santuarios dedicados a Tláloc y a Huitzilopochtli. Busca en la señalización cuál correspondía al norte y cuál al sur.",
       "El circuito permite distinguir vestigios de distintas etapas constructivas y ver cómo se levantaron estructuras nuevas sobre las anteriores.",
-      "En el museo, dedica tiempo a los monolitos de Coyolxauhqui y Tlaltecuhtli. Reúnen dos de las historias que ayudan a entender las esculturas y depósitos del recinto."
+      "En el museo, dedica tiempo a los monolitos de Coyolxauhqui y Tlaltecuhtli. Reúnen dos de las historias que ayudan a entender las esculturas y depósitos del recinto.",
+      "El contraste entre los niveles de las etapas mexicas y las fachadas del Centro Histórico ayuda a situar la excavación. Busca vistas donde los vestigios sigan dominando el primer plano."
     ],
     "route": [
       "Entra por Seminario 8 y recoge el plano si está disponible. Comienza por los andadores exteriores.",
+      "En los primeros andadores, localiza el norte y el sur para relacionar las dos escalinatas con los santuarios. Lee una cartela de etapa constructiva antes de seguir y compárala con el siguiente nivel visible.",
       "Detente donde la señalización permite comparar etapas constructivas. Lleva protección solar para el tramo abierto.",
+      "En el museo, detente primero ante Tlaltecuhtli y luego localiza la pieza de Coyolxauhqui en el plano. Deja la última parte de la visita para volver a los paneles que expliquen la procedencia de ambas esculturas.",
       "Continúa dentro del museo para ver las piezas y deja la explanada del Zócalo para el final."
     ],
-    "photoTip": "Desde el andador busca un encuadre con los muros escalonados en primer plano y la Catedral al fondo. El INAH permite fotografías sin flash.",
+    "photoTip": "Desde el andador busca un encuadre con los muros escalonados en primer plano y la Catedral al fondo. El INAH permite fotografías sin flash. Fotografía la relación entre los niveles del sitio y los edificios del fondo desde el andador, sin apoyarte en los muros ni sacar la cámara sobre los vestigios.",
     "lodging": "El Centro Histórico permite llegar al abrir y enlazar el museo con la Catedral a pie. Si prefieres alojarte en Roma Norte, calcula el transbordo en Pino Suárez.",
     "faq": [
       [
@@ -157,6 +214,18 @@
       [
         "¿Puedo tomar fotografías en las salas?",
         "Sí, sin flash. Sigue las indicaciones del personal para equipos especiales."
+      ],
+      [
+        "¿Cuánto tiempo conviene reservar para vestigios y museo?",
+        "De 90 a 120 minutos para ver ambos. Llega con margen suficiente antes del cierre de las 17:00."
+      ],
+      [
+        "¿Se puede comprar la entrada por adelantado?",
+        "Sí. La ficha del Templo Mayor enlaza a la venta oficial del INAH. Revisa la categoría de visitante y lleva la identificación que corresponda."
+      ],
+      [
+        "¿Hay sombra en los andadores?",
+        "El tramo arqueológico se hace al aire libre. Lleva protección solar y reserva para después la parte en salas interiores."
       ]
     ],
     "source": "https://lugares.inah.gob.mx/es/node/5573",
@@ -175,6 +244,17 @@
     "seoTitle": "Templo Mayor en CDMX: boletos, precio y horarios",
     "seoDescription": "Planea tu visita a la zona arqueológica y al Museo del Templo Mayor. Consulta precios del INAH, compra de boletos y acceso desde el Metro Zócalo.",
     "ticketsUrl": "https://ventadeboletosenlinea.inah.gob.mx/v2/",
-    "visitTime": "Reserva 90–120 min para los andadores de la zona arqueológica y el museo de sitio. Empieza por los vestigios y termina en las salas."
+    "visitTime": "Reserva 90–120 min para los andadores de la zona arqueológica y el museo de sitio. Empieza por los vestigios y termina en las salas.",
+    "about": [
+      "El Templo Mayor presidía el recinto sagrado de México-Tenochtitlan. En el cuerpo principal, el santuario norte estaba dedicado a Tláloc, asociado a la lluvia y al cultivo, y el sur a Huitzilopochtli. Las ampliaciones rodearon construcciones anteriores. Ese crecimiento explica las plataformas y escalones que hoy se distinguen en distintos niveles.",
+      "En febrero de 1978, una cuadrilla de la Compañía de Luz y Fuerza encontró la escultura de Coyolxauhqui al trabajar en la esquina de Guatemala y Argentina. El hallazgo dio paso al Proyecto Templo Mayor del INAH. El museo de sitio abrió en 1987 y reúne piezas de excavaciones del recinto ceremonial.",
+      "Antes de entrar al museo, ubica en el plano el sector de la Casa de las Águilas y la posición de la escultura de Coyolxauhqui al pie del lado sur del templo. En las salas, el monolito de Tlaltecuhtli permite comparar la escultura ceremonial con la arquitectura que acabas de recorrer."
+    ],
+    "tips": [
+      "Llega al inicio de la mañana si quieres recorrer los andadores antes del sol del mediodía. Reserva otros 45–60 minutos para salas y lectura de cartelas.",
+      "Lleva calzado cómodo y usa los andadores señalizados. Consulta en taquilla el recorrido disponible si prefieres evitar escaleras o tramos con desniveles.",
+      "El INAH indica que no se ingresan alimentos ni mascotas; consulta los servicios de guardarropa y audioguía al llegar."
+    ],
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Templo%20Mayor%20y%20su%20museo%20de%20sitio%2C%20Seminario%208%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006060%20Ciudad%20de%20M%C3%A9xico"
   }
 ]
