@@ -16,6 +16,10 @@ export type NearbyPlace = {
   price: string;
   transit: string;
   description: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  ticketsUrl?: string;
+  visitTime?: string;
   highlights: string[];
   route: string[];
   photoTip: string;

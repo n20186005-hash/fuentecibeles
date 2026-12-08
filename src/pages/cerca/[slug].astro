@@ -13,7 +13,7 @@ interface Props {
   nearby: NearbyPlace[];
 }
 const { place, nearby } = Astro.props;
-const title = `${place.name} en CDMX: qué ver y cómo llegar`;
+const title = place.seoTitle ?? `${place.name} en CDMX: qué ver y cómo llegar`;
 const imageAlt = place.imageAlt ?? `${place.name} en Ciudad de México`;
 const mapUrl = place.mapUrl ?? 'https://www.google.com/maps/search/?api=1&query=' +
   encodeURIComponent(`${place.name}, ${place.address}${place.address.includes('Ciudad de México') ? '' : ', Ciudad de México'}`);
@@ -34,7 +34,7 @@ const schema = {
   address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Ciudad de México', addressCountry: 'MX' },
 };
 ---
-<BaseLayout title={title} description={place.description} schema={schema} ogImage={place.image} ogImageAlt={imageAlt}>
+<BaseLayout title={title} description={place.seoDescription ?? place.description} schema={schema} ogImage={place.image} ogImageAlt={imageAlt}>
   <article>
     <header class="guide-hero">
       <div class="shell">
@@ -42,6 +42,7 @@ const schema = {
         <h1>{place.name}</h1>
         <p class="guide-lede">{place.description}</p>
         <p>{place.hours}</p>
+        {place.ticketsUrl && <p>{place.price} <a class="button button--light" href={place.ticketsUrl}>Comprar boletos oficiales</a></p>}
         {rating && <p>{rating.value} / 5 · {rating.count.toLocaleString('es-MX')} opiniones</p>}
         <a class="button button--light" href={mapUrl}>Abrir en Google Maps</a>
       </div>
@@ -63,6 +64,7 @@ const schema = {
           <dt>Horario</dt><dd>{place.hours}</dd>
           <dt>Entrada</dt><dd>{place.price}</dd>
           <dt>Transporte</dt><dd>{place.transit}</dd>
+          {place.visitTime && <><dt>Tiempo de visita estimado</dt><dd>{place.visitTime}</dd></>}
         </dl>
       </section>
       <section>

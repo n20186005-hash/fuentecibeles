@@ -123,7 +123,7 @@
     "operator": "Instituto Nacional de Antropología e Historia (INAH)",
     "hours": "Martes a domingo, 09:00–17:00. Cerrado los lunes.",
     "price": "El INAH publica $105 MXN para visitantes nacionales y $210 MXN para extranjeros. Domingo gratuito para visitantes mexicanos.",
-    "transit": "Baja en Zócalo/Tenochtitlán (Línea 2) y camina al noreste de la plaza, al costado de la Catedral. Si vienes de Cibeles, cambia de Línea 1 a Línea 2 en Pino Suárez.",
+    "transit": "Metro Zócalo/Tenochtitlan, Línea 2: calcula 3–6 min a pie desde la plaza. Bordea el costado oriental de la Catedral y sigue por Seminario hasta el número 8. Si vienes desde Cibeles, toma la Línea 1 en Insurgentes y cambia a Línea 2 en Pino Suárez.",
     "description": "En Seminario 8 se recorren primero los vestigios del centro ceremonial de Tenochtitlan y después el museo que conserva objetos excavados en el mismo lugar. La vista desde los andadores pone juntas las plataformas, los edificios altos del Centro y los niveles donde creció la ciudad.",
     "highlights": [
       "El edificio principal tenía santuarios dedicados a Tláloc y a Huitzilopochtli. Busca en la señalización cuál correspondía al norte y cuál al sur.",
@@ -171,6 +171,10 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152191-Reviews-Museo_del_Templo_Mayor-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "seoTitle": "Templo Mayor en CDMX: boletos, precio y horarios",
+    "seoDescription": "Planea tu visita a la zona arqueológica y al Museo del Templo Mayor. Consulta precios del INAH, compra de boletos y acceso desde el Metro Zócalo.",
+    "ticketsUrl": "https://ventadeboletosenlinea.inah.gob.mx/v2/",
+    "visitTime": "Reserva 90–120 min para los andadores de la zona arqueológica y el museo de sitio. Empieza por los vestigios y termina en las salas."
   }
 ]

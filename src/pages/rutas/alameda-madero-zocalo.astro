@@ -1,9 +1,9 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 export const prerender = true;
-const title = 'De Alameda Central al Zócalo por Madero: ruta de medio día';
-const description = 'Un paseo a pie por el Centro Histórico de Ciudad de México, desde la Alameda y Bellas Artes hasta el Zócalo, la Catedral y el Templo Mayor.';
-const directions = 'https://www.google.com/maps/dir/?api=1&origin=Alameda+Central+CDMX&destination=Zocalo+CDMX&waypoints=Palacio+de+Bellas+Artes+CDMX%7CCasa+de+los+Azulejos+CDMX%7CPalacio+de+Iturbide+CDMX&travelmode=walking';
+const title = 'Ruta a pie de Alameda Central al Zócalo por Madero | CDMX';
+const description = 'Recorre Alameda Central, Madero y el Zócalo en medio día. Consulta cuánto se tarda a pie, qué Metro tomar y dónde comprar boletos para el mirador y el Templo Mayor.';
+const directions = 'https://www.google.com/maps/dir/?api=1&origin=Alameda+Central+CDMX&destination=Templo+Mayor+Seminario+8+CDMX&waypoints=Palacio+de+Bellas+Artes+CDMX%7CCasa+de+los+Azulejos+CDMX%7CPalacio+de+Iturbide+CDMX&travelmode=walking';
 ---
 <BaseLayout title={title} description={description}>
   <article class="section shell walk">
@@ -12,6 +12,15 @@ const directions = 'https://www.google.com/maps/dir/?api=1&origin=Alameda+Centra
     <p>{description}</p>
     <p>Reserva de tres a cuatro horas si vas a entrar a un recinto. Para combinar el mirador, un museo y la zona arqueológica, dedica más tiempo al recorrido o reparte las visitas en dos días.</p>
     <p><a class="text-link" href={directions}>Abrir el recorrido a pie en Google Maps →</a></p>
+    <h2>Tiempo a pie y transporte</h2>
+    <p>Desde el extremo poniente de la Alameda hasta Seminario 8, calcula entre 20 y 30 minutos de caminata, sin contar paradas, filas ni visitas. Como referencia, reserva 6–9 min hasta Bellas Artes, 10–15 min de Bellas Artes al Zócalo por Madero y 4–6 min de la plaza al Templo Mayor pasando por la Catedral.</p>
+    <p>Empieza en Metro Hidalgo (líneas 2 y 3) y vuelve desde Zócalo/Tenochtitlan (Línea 2). Si quieres empezar en el extremo oriental de la Alameda, baja en Bellas Artes (líneas 2 y 8). Desde Fuente de Cibeles, toma la Línea 1 en Insurgentes y transborda en Balderas a Línea 3 rumbo a Hidalgo.</p>
+    <h2>Horarios, precios y boletos</h2>
+    <p>El paseo por las calles y plazas es gratuito. Para un interior, elige una de estas dos visitas principales y reserva tiempo para la fila:</p>
+    <ul>
+      <li><strong>Mirador Torre Latinoamericana:</strong> diario de 09:00 a 22:00. Entrada general de $220 MXN para adultos y $170 MXN para niños de 4 a 11 años. <a href="https://www.miradortorrelatino.com/boletos">Comprar en el sitio del mirador</a>.</li>
+      <li><strong>Templo Mayor:</strong> martes a domingo de 09:00 a 17:00. El INAH publica $105 MXN para visitantes nacionales y $210 MXN para extranjeros. <a href="https://lugares.inah.gob.mx/es/node/5573">Consultar tarifas y condiciones del INAH</a> o <a href="https://ventadeboletosenlinea.inah.gob.mx/v2/">abrir el portal oficial de boletos</a>.</li>
+    </ul>
     <h2>Recorrido de oeste a este</h2>
     <ol>
       <li><strong>Alameda Central y Bellas Artes.</strong> Baja en Metro Hidalgo para cruzar la <a href="/cerca/alameda-central/">Alameda Central</a> de poniente a oriente. Desde el extremo oriental mira la fachada del <a href="/cerca/palacio-de-bellas-artes/">Palacio de Bellas Artes</a> y cruza el Eje Central por el paso peatonal.</li>

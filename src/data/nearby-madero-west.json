@@ -7,7 +7,7 @@
     "operator": "Miralto, S.A. de C.V. (Mirador Torre Latino)",
     "hours": "Mirador abierto todos los días de 9:00 a 22:00.",
     "price": "Boleto general del mirador: $220 MXN para adultos y $170 MXN para niños de 4 a 11 años. Hay paquetes con exposiciones adicionales.",
-    "transit": "Desde Metro Bellas Artes, atraviesa la explanada y cruza Eje Central por el paso de avenida Juárez. La entrada queda al comienzo de la calle peatonal Francisco I. Madero.",
+    "transit": "Metro Bellas Artes, líneas 2 y 8: calcula 5–8 min a pie hasta el acceso del mirador. Sal hacia el Palacio de Bellas Artes, cruza Eje Central por el paso peatonal de avenida Juárez y busca el número 2 en la esquina con Madero. Desde la Alameda Central, calcula 8–12 min según tu punto de partida.",
     "description": "La esquina de Madero y Eje Central cambia de escala al pie de esta torre de 1956. El mirador permite orientarse por la cúpula de Bellas Artes, la franja arbolada de la Alameda y la cuadrícula del Centro Histórico. Deja tiempo para comparar la vista a través de los ventanales con la terraza al aire libre del piso 44.",
     "highlights": [
       "El edificio, inaugurado en 1956, fue un referente para la construcción en el subsuelo lacustre de la capital.",
@@ -55,7 +55,11 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d184497-Reviews-Mirador_Torre_Latino-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
-    }
+    },
+    "seoTitle": "Mirador Torre Latinoamericana: boletos, precio y horario",
+    "seoDescription": "Sube al Mirador Torre Latino en CDMX. Consulta horarios, boletos desde $170 MXN para niños, entrada de adulto y cómo llegar desde Metro Bellas Artes.",
+    "ticketsUrl": "https://www.miradortorrelatino.com/boletos",
+    "visitTime": "Reserva 45–75 min para subir, recorrer el museo de sitio y visitar la terraza. Añade margen para la fila del ascensor."
   },
   {
     "slug": "casa-de-los-azulejos",
