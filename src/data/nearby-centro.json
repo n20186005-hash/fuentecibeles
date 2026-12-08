@@ -17,9 +17,10 @@
     "route": [
       "Entra por la esquina de Hidalgo si vienes desde Reforma.",
       "Cruza el jardín por el eje central y toma un sendero diagonal para ver las fuentes desde otro ángulo.",
-      "Sal por Bellas Artes para seguir hacia Madero, o cruza avenida Juárez por un paso peatonal para continuar a Plaza Juárez."
+      "Sal por Bellas Artes para seguir hacia Madero, o cruza avenida Juárez por un paso peatonal para continuar a Plaza Juárez.",
+      "Antes de dejar el parque, vuelve la vista desde la salida oriental para seguir uno de los ejes del jardín de regreso hacia Hidalgo."
     ],
-    "photoTip": "Desde un sendero lateral, encuadra una fuente entre troncos o alinea la cúpula de Bellas Artes al fondo del paseo oriental.",
+    "photoTip": "Desde un sendero lateral, encuadra una fuente entre troncos o alinea la cúpula de Bellas Artes al fondo del paseo oriental. Para dar profundidad, coloca el borde de la fuente al frente y deja el paseo despejado al fondo. Si usas la cúpula como referencia, sitúala al extremo del camino, entre dos alineaciones de árboles.",
     "lodging": "El tramo de avenida Juárez entre Hidalgo y Bellas Artes permite volver caminando al hotel entre dos visitas distintas.",
     "faq": [
       [
@@ -41,6 +42,14 @@
       [
         "¿Qué parada cubierta queda cerca?",
         "El Museo Franz Mayer está en avenida Hidalgo y el Museo de Arte Popular, en Revillagigedo. Elige según el extremo en que termines."
+      ],
+      [
+        "¿Qué recorrido queda a la sombra?",
+        "Alterna las diagonales entre jardines con los senderos arbolados. En las glorietas de las fuentes hay claros más expuestos."
+      ],
+      [
+        "¿Dónde puedo continuar a Madero?",
+        "Sal por el costado de Bellas Artes y cruza Eje Central por el paso peatonal para entrar al corredor de Francisco I. Madero."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/alameda-central/",
@@ -54,7 +63,22 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d183961-Reviews-Alameda_Central-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "tagline": "Fuentes, diagonales y sombra entre Hidalgo y Bellas Artes.",
+    "visitTime": "Calcula 30–45 min para un cruce con pausas en dos fuentes. Una vuelta por los senderos laterales lleva alrededor de una hora.",
+    "about": [
+      "El paseo nació en 1592 por iniciativa del virrey Luis de Velasco II en un terreno que había servido de mercado al poniente de Tenochtitlan. Su nombre remite a los álamos plantados en el lugar. Con los siglos el parque se amplió hacia el poniente y cambió su distribución de jardines, fuentes y esculturas.",
+      "Las fuentes mitológicas que hoy organizan la caminata reflejan varias etapas de transformación. El eje central pasa por la Fuente de las Américas. Las diagonales llevan a otros conjuntos, entre ellos las fuentes de Neptuno y las Danáides. La rehabilitación de 2012 renovó el pavimento y la vegetación sin borrar el dibujo de los paseos."
+    ],
+    "tips": [
+      "Empieza en Hidalgo para reservar la vista de la cúpula de Bellas Artes para el final.",
+      "Si hace calor, alterna el eje principal con los senderos de sombra y elige un banco fuera de la circulación de los cruces.",
+      "Para sumar un museo, decide antes de cruzar el parque si vas hacia avenida Hidalgo, donde está Franz Mayer, o hacia avenida Juárez, donde está Plaza Juárez."
+    ],
+    "visitorNotes": [
+      "Usa los pasos peatonales en Hidalgo, Juárez y Eje Central. Las diagonales terminan en salidas diferentes.",
+      "El parque se puede recorrer en una visita corta sin entrar a recintos. Si el plan depende de un museo, consulta aparte su día de apertura."
+    ]
   },
   {
     "slug": "palacio-de-bellas-artes",
@@ -74,9 +98,10 @@
     "route": [
       "Cruza la explanada por el frente sobre avenida Juárez para ver el edificio entero.",
       "Entra por el acceso indicado para el museo y recorre primero los niveles de murales.",
-      "Al salir, elige los jardines de la Alameda o cruza Eje Central hacia la calle peatonal de Madero."
+      "Al salir, elige los jardines de la Alameda o cruza Eje Central hacia la calle peatonal de Madero.",
+      "Después de ver los murales, detente en el vestíbulo para comparar la geometría interior con la ornamentación de mármol que viste desde la explanada."
     ],
-    "photoTip": "Desde la explanada, da unos pasos hacia el lado de Eje Central hasta que el frente de mármol y la cúpula se distingan en planos separados.",
+    "photoTip": "Desde la explanada, da unos pasos hacia el lado de Eje Central hasta que el frente de mármol y la cúpula se distingan en planos separados. Si quieres que aparezca el edificio completo, aléjate por el borde de la explanada y conserva espacio sobre el remate de la cúpula. Para ver la talla de mármol, enmarca un solo arco desde cerca.",
     "lodging": "Una estancia cerca de Bellas Artes o avenida Juárez deja a mano la visita diurna y una función nocturna.",
     "faq": [
       [
@@ -98,6 +123,14 @@
       [
         "¿Dónde retomar el recorrido hacia el Zócalo?",
         "Desde la explanada, usa el cruce señalizado de Eje Central para entrar en la peatonal Madero."
+      ],
+      [
+        "¿Qué obras murales conviene elegir en una primera visita?",
+        "Empieza por El hombre controlador del universo, de Diego Rivera, y La katharsis, de José Clemente Orozco. Usa el plano del museo para ubicar ambos murales."
+      ],
+      [
+        "¿Puedo ver el Palacio y la Torre Latino el mismo día?",
+        "Sí. La entrada del mirador queda al otro lado de Eje Central, en la esquina con Madero. Usa el cruce señalizado al salir de la explanada."
       ]
     ],
     "source": "https://inba.gob.mx/recinto/67/museo-del-palacio-de-bellas-artes",
@@ -111,7 +144,22 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d153969-Reviews-Palacio_de_Bellas_Artes-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "tagline": "Murales mexicanos y arquitectura monumental al borde de la Alameda.",
+    "visitTime": "Reserva 60–90 min para fachada y murales. Agrega margen si quieres ver también una exposición temporal o asistir a una función.",
+    "about": [
+      "Adamo Boari dirigió el proyecto original y Federico Mariscal retomó las obras hasta concluir el Palacio en 1934. La envolvente de mármol y las curvas ornamentales del exterior conservan el sello del primer proyecto. Los acabados geométricos del interior muestran otra etapa del diseño.",
+      "La colección mural se despliega en los niveles del museo y reúne obras realizadas entre 1928 y 1963. Entre ellas están El hombre controlador del universo de Diego Rivera y La katharsis de José Clemente Orozco. Ver ambas en un recorrido permite comparar cómo cada artista usa la perspectiva y los grupos de figuras para representar conflictos colectivos."
+    ],
+    "tips": [
+      "Para una visita corta, prioriza los murales sobre la exposición temporal y mira cada obra desde lejos antes de acercarte a sus detalles.",
+      "Si tienes entradas para una función, revisa el acceso y la hora que indica tu boleto. Planea la visita de museo como una parada con su propia taquilla.",
+      "Elige la salida según el resto del día. La Alameda queda al poniente y Madero empieza al otro lado de Eje Central."
+    ],
+    "visitorNotes": [
+      "El museo anuncia apertura de martes a domingo. Una visita exterior se puede incluir en un paseo de lunes sin contar con acceso a las galerías.",
+      "Si vas a usar cámara dentro, pregunta en taquilla por el permiso del museo y las reglas particulares de cada sala."
+    ]
   },
   {
     "slug": "museo-franz-mayer",
@@ -131,9 +179,10 @@
     "route": [
       "Identifica la entrada de avenida Hidalgo desde la plaza.",
       "Empieza en la colección y elige después una exposición temporal según el tiempo y el boleto.",
-      "Reserva unos minutos para el patio antes de salir hacia la Alameda."
+      "Reserva unos minutos para el patio antes de salir hacia la Alameda.",
+      "Al salir, observa cómo la fachada del museo comparte la Plaza de la Santa Veracruz con el templo antes de cruzar a la Alameda."
     ],
-    "photoTip": "En el patio, busca una esquina desde la que se vean dos lados del corredor y consulta las indicaciones del personal antes de fotografiar salas.",
+    "photoTip": "En el patio, busca una esquina desde la que se vean dos lados del corredor y consulta las indicaciones del personal antes de fotografiar salas. En vez de centrar toda la fachada, toma desde la plaza una foto en ángulo que incluya el acceso y su relación con el edificio vecino. En el patio, usa la repetición de arcos para guiar la vista hacia el fondo.",
     "lodging": "Hidalgo y avenida Juárez funcionan bien si el Franz Mayer es parte de un recorrido con la Alameda y Bellas Artes.",
     "faq": [
       [
@@ -155,6 +204,14 @@
       [
         "¿Qué ver si el tiempo es corto?",
         "Prioriza la colección de artes decorativas y el patio. Añade una temporal solo si el horario alcanza."
+      ],
+      [
+        "¿Dónde guardo una mochila grande?",
+        "El museo cuenta con guardarropa. Pregunta al personal de acceso antes de pasar a las salas."
+      ],
+      [
+        "¿Qué conviene si solo puedo pagar una entrada?",
+        "Compra la entrada regular si te interesa ante todo la colección de artes decorativas. Si vienes por una temporal, identifica en la taquilla qué modalidad la incluye."
       ]
     ],
     "source": "https://franzmayer.org.mx/informacion-general/",
@@ -168,7 +225,22 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152634-Reviews-Franz_Mayer_Museum_Museo_Franz_Mayer-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "tagline": "Artes decorativas en el claustro del antiguo Hospital de San Juan de Dios.",
+    "visitTime": "Calcula 75–90 min para el claustro y la colección. Agrega 30–45 min por una muestra temporal que quieras recorrer con calma.",
+    "about": [
+      "Antes de ser museo, el terreno albergó una alhóndiga para almacenar harina y luego un hospital que quedó a cargo de la orden de San Juan de Dios en 1604. Durante esa etapa el conjunto tomó su forma hospitalaria y conventual, con un claustro vinculado a la iglesia contigua.",
+      "El Fideicomiso Cultural Franz Mayer recibió el inmueble para su recuperación en 1981 y el museo abrió en 1986. Las piezas de artes decorativas se entienden junto a la arquitectura: los arcos y corredores históricos ofrecen un cambio de escala entre objetos pequeños, mobiliario y salas de exposición."
+    ],
+    "tips": [
+      "Mira la agenda antes de elegir día. El martes gratuito aplica a exposiciones regulares y conviene identificar por separado las muestras especiales que te interesan.",
+      "Si quieres ver la colección en detalle, elige dos familias de objetos, como plata y mobiliario, y observa cómo cambian los materiales y usos entre vitrinas.",
+      "Entra por avenida Hidalgo y deja tiempo para el patio. Es una pausa cómoda entre la colección y una muestra temporal."
+    ],
+    "visitorNotes": [
+      "El museo tiene guardarropa. Si llevas bultos o paraguas, pregunta al entrar dónde dejarlos.",
+      "Hay rampas y elevadores en la mayoría de espacios públicos. Si necesitas una ruta concreta, pide indicaciones al personal al llegar."
+    ]
   },
   {
     "slug": "museo-de-arte-popular",
@@ -188,9 +260,10 @@
     "route": [
       "Entra por Revillagigedo y consulta el plano de las salas en recepción.",
       "Escoge dos materiales que quieras seguir por las salas permanentes y deja una pausa en el patio.",
-      "Termina en la tienda y continúa a pie por avenida Independencia hacia el entorno de la Alameda."
+      "Termina en la tienda y continúa a pie por avenida Independencia hacia el entorno de la Alameda.",
+      "Regresa al patio al final y mira hacia el domo para reconocer la relación entre las galerías originales y los elementos agregados para el museo."
     ],
-    "photoTip": "En la esquina exterior, da un paso atrás para incluir el acceso y sus relieves art déco en el mismo encuadre.",
+    "photoTip": "En la esquina exterior, da un paso atrás para incluir el acceso y sus relieves art déco en el mismo encuadre. Si está permitido fotografiar en el interior, enmarca los corredores desde un costado del patio para incluir el domo y varios niveles sin detenerte en una puerta.",
     "lodging": "La zona de avenida Juárez y Bucareli deja a pie tanto el museo como el acceso occidental a la Alameda.",
     "faq": [
       [
@@ -212,6 +285,14 @@
       [
         "¿Hay tienda?",
         "Sí. La tienda está especializada en arte popular y reúne piezas de distintas tradiciones y materiales."
+      ],
+      [
+        "¿Se puede asistir a un taller en la misma visita?",
+        "Consulta el calendario del recinto y reserva tiempo aparte. El museo programa talleres de arte popular, algunos dirigidos a público infantil."
+      ],
+      [
+        "¿Cómo organizar la visita si solo tengo una hora?",
+        "Escoge dos salas relacionadas, deja unos minutos para el patio y pasa a la tienda únicamente si te queda tiempo."
       ]
     ],
     "source": "https://sic.cultura.gob.mx/ficha.php?estado_id=9&table=museo&table_id=1092",
@@ -225,7 +306,22 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d1150578-Reviews-Museo_de_Arte_Popular-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "tagline": "Técnicas artesanales de todo México en un edificio art déco de 1928.",
+    "visitTime": "Calcula 75–100 min para recorrer dos o tres salas, visitar el patio y hacer una parada en la tienda.",
+    "about": [
+      "El museo abrió en 2006 en un inmueble art déco de 1928. La adaptación conservó la forma del edificio e introdujo un domo de vidrio y elevadores panorámicos en torno al patio. Empieza por la esquina de Revillagigedo e Independencia para reconocer la geometría de la fachada antes de ver la intervención interior.",
+      "La colección reúne técnicas y materiales de las 32 entidades de México. La lectura por temas permite relacionar la alfarería, los textiles, las fibras vegetales o el papel con la vida diaria, las celebraciones y las creencias de las comunidades que produjeron las piezas. Las exposiciones temporales amplían esa mirada con trabajos y autores específicos."
+    ],
+    "tips": [
+      "Para seguir un recorrido con niños, escoge un material, como papel o barro, y busquen tres formas de usarlo en salas distintas.",
+      "Si quieres un taller, consulta la programación del museo antes de llegar y reserva tiempo aparte de las salas.",
+      "En la tienda, pregunta por la técnica y la procedencia de las piezas que te interesen. Así puedes relacionarlas con los objetos que acabas de ver en la exposición."
+    ],
+    "visitorNotes": [
+      "El acceso se ubica en la esquina de Revillagigedo con Independencia. La vuelta desde avenida Juárez incluye un cruce de avenida antes de llegar al edificio.",
+      "Lleva una credencial vigente si visitas con alguna de las exenciones, como estudiante o docente. La entrada libre del domingo se aplica conforme a la ficha pública del museo."
+    ]
   },
   {
     "slug": "museo-memoria-y-tolerancia",
@@ -245,9 +341,10 @@
     "route": [
       "Localiza en la taquilla la entrada para la exposición permanente o la temporal.",
       "Sigue la secuencia de Memoria y Tolerancia y deja pausas para los materiales más densos.",
-      "Sal hacia la Alameda por el cruce de avenida Juárez, o vuelve hacia Metro Juárez sin cruzar el parque."
+      "Sal hacia la Alameda por el cruce de avenida Juárez, o vuelve hacia Metro Juárez sin cruzar el parque.",
+      "Al volver al vestíbulo, observa el cubo del atrio desde el punto de circulación que indique el personal y relaciona su posición con los dos bloques que acabas de recorrer."
     ],
-    "photoTip": "Desde el borde de Plaza Juárez, encuadra la fachada de vidrio con la explanada, dejando libre la entrada de visitantes.",
+    "photoTip": "Desde el borde de Plaza Juárez, encuadra la fachada de vidrio con la explanada, dejando libre la entrada de visitantes. Pon un extremo de la explanada en primer plano para mostrar cómo cambia la escala entre la calle y la fachada. En el interior, consulta antes dónde se permite usar la cámara.",
     "lodging": "Alojarse cerca de avenida Juárez facilita programar este museo a primera hora y dejar el resto de la tarde para la Alameda.",
     "faq": [
       [
@@ -269,6 +366,14 @@
       [
         "¿La temporal está incluida en la entrada sencilla?",
         "El museo ofrece opciones separadas para las muestras y publica también una modalidad de acceso total."
+      ],
+      [
+        "¿Hay una alternativa educativa para grupos más jóvenes?",
+        "El Centro Educativo publica actividades propias. Revisa su calendario y la edad indicada para la actividad elegida antes de reservar."
+      ],
+      [
+        "¿Qué hago si llego cerca del cierre?",
+        "Comprueba primero la hora de cierre de taquilla, que es anterior a la del museo. Si queda poco tiempo para la permanente, conviene volver en una franja más amplia."
       ]
     ],
     "source": "https://myt.org.mx/myt",
@@ -282,7 +387,22 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d1951130-Reviews-Museo_Memoria_y_Tolerancia-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "tagline": "Memoria histórica y derechos humanos frente a la Alameda.",
+    "visitTime": "Reserva unas 2 horas para la muestra permanente y deja margen antes del cierre de taquilla.",
+    "about": [
+      "El museo abrió en 2010 con dos ejes de exposición. El primero, Memoria, sitúa el genocidio y la violencia colectiva en su contexto histórico. El segundo, Tolerancia, se centra en la discriminación, los derechos humanos y las decisiones cotidianas ante la exclusión.",
+      "La arquitectura del interior hace visible esa relación. En el atrio, el cubo diseñado por Jan Hendrix se sitúa entre los espacios de Memoria y Tolerancia. El museo lo concibió como un memorial dedicado a niñas y niños víctimas de genocidios. Se entiende mejor desde el vestíbulo de gran altura, donde su posición marca un punto de encuentro entre los dos recorridos."
+    ],
+    "tips": [
+      "Elige una entrada con suficiente margen antes del cierre de taquilla. Empieza por la permanente si es la primera visita.",
+      "Consulta la oferta del Centro Educativo si viajas con un grupo joven. La permanente se dirige a visitantes a partir de 15 años.",
+      "Deja una pausa al terminar. Desde Plaza Juárez puedes cruzar a la Alameda o continuar hacia Metro Juárez sin recorrer otra exposición de inmediato."
+    ],
+    "visitorNotes": [
+      "La muestra incluye testimonios y materiales sobre violencia histórica. Ajusta el recorrido y las pausas al ritmo de tu grupo.",
+      "Si necesitas silla de ruedas de préstamo o una ruta con elevadores, pide orientación al entrar para elegir el itinerario más cómodo."
+    ]
   },
   {
     "slug": "monumento-a-la-revolucion",
@@ -302,9 +422,10 @@
     "route": [
       "Acércate desde avenida de la República para ver los pilares de frente.",
       "Revisa las condiciones del recorrido en la taquilla y sube al mirador si forma parte de tu plan.",
-      "Completa una vuelta por la explanada antes de seguir hacia San Carlos o regresar a Reforma."
+      "Completa una vuelta por la explanada antes de seguir hacia San Carlos o regresar a Reforma.",
+      "Antes de seguir hacia el Centro, sal por avenida de la República y encuentra el eje que enlaza la plaza con Paseo de la Reforma."
     ],
-    "photoTip": "Para una toma simétrica, alinea la cúpula con el paseo central desde el extremo de la plaza más cercano a Reforma.",
+    "photoTip": "Para una toma simétrica, alinea la cúpula con el paseo central desde el extremo de la plaza más cercano a Reforma. Desde uno de los lados, usa el borde de un pilar para encuadrar el arco y la cúpula en planos separados. Si subes al mirador, busca la avenida de la República para orientar la panorámica.",
     "lodging": "Tabacalera permite combinar una subida al mirador con una tarde en San Carlos. El tramo de Reforma cercano a avenida de la República da continuidad hacia Cibeles.",
     "faq": [
       [
@@ -326,6 +447,14 @@
       [
         "¿Qué edificio puedo combinar con la visita?",
         "El Museo Nacional de San Carlos está en Tabacalera, sobre avenida México-Tenochtitlán."
+      ],
+      [
+        "¿La visita al mirador incluye el Museo Nacional de la Revolución?",
+        "El museo y el mirador son dos experiencias del conjunto. Consulta el acceso y boleto de cada una conforme al recorrido que quieras hacer."
+      ],
+      [
+        "¿Cuál es un buen recorrido exterior si no voy a subir?",
+        "Llega desde Paseo de la Reforma por avenida de la República, cruza la plaza hacia un costado y vuelve por la cara opuesta del monumento."
       ]
     ],
     "source": "https://www.mrm.mx/prepare-su-visita",
@@ -339,7 +468,22 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d558912-Reviews-Monumento_y_Museo_de_la_Revolucion-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/licenses/by/2.0/"
+    "photoLicense": "https://creativecommons.org/licenses/by/2.0/",
+    "tagline": "La historia de un palacio inconcluso, desde la plaza hasta el mirador.",
+    "visitTime": "Calcula 60 min para la experiencia interior y agrega 20–30 min para ver la explanada y la cúpula desde sus distintos ejes.",
+    "about": [
+      "El proyecto del Palacio Legislativo Federal preveía una sede para ambas cámaras del Congreso. La obra quedó suspendida en 1912 después del estallido de la Revolución. La estructura metálica que permaneció en pie pertenecía al centro del edificio que había proyectado el arquitecto Émile Bénard.",
+      "Carlos Obregón Santacilia impulsó la reconversión de la estructura en monumento entre 1933 y 1938. Los cuatro apoyos y la cúpula conservan la escala del proyecto original, pero su función pasó a ser conmemorativa. Plaza de la República da distancia para ver la composición de conjunto antes de entrar al mirador."
+    ],
+    "tips": [
+      "Si solo quieres ver el edificio, rodea la explanada mediante dos ejes en lugar de quedarte en la vista frontal.",
+      "Planea la subida con margen para la última entrada. El operador corta el acceso media hora antes del cierre anunciado.",
+      "Si vas a combinarlo con el Museo Nacional de San Carlos, visita primero las galerías y deja el exterior del monumento para después."
+    ],
+    "visitorNotes": [
+      "El paseo por la plaza y el boleto del mirador son actividades distintas. En taquilla, verifica qué niveles trae incluida la entrada elegida.",
+      "Si alguien necesita evitar escaleras o tramos estrechos, consulta al operador qué parte del recorrido se adapta al grupo antes de comprar."
+    ]
   },
   {
     "slug": "biblioteca-vasconcelos",
@@ -359,9 +503,10 @@
     "route": [
       "Entra por el lado de Mosqueta y ubica el módulo de atención.",
       "Mira la nave desde el nivel de entrada y continúa por las zonas de circulación permitidas.",
-      "Si vas a usar una colección concreta, consulta el catálogo y pide orientación antes de subir."
+      "Si vas a usar una colección concreta, consulta el catálogo y pide orientación antes de subir.",
+      "Si te queda tiempo y el acceso está abierto, recorre el espacio verde del recinto antes de volver a la parada de Buenavista."
     ],
-    "photoTip": "Desde el eje central, inclina ligeramente el encuadre hacia arriba para incluir los puentes y Matrix Móvil. Usa el móvil sin flash y evita retratar a lectores.",
+    "photoTip": "Desde el eje central, inclina ligeramente el encuadre hacia arriba para incluir los puentes y Matrix Móvil. Usa el móvil sin flash y evita retratar a lectores. Cambia a un encuadre vertical para incluir el techo y las estanterías. Para una toma de detalle, busca la estructura de un puente desde una zona donde no interfieras con el tránsito.",
     "lodging": "Buenavista es práctico si llegas en tren o quieres enlazar con Santa María la Ribera. Para un itinerario centrado en Cibeles, conserva tu base en Roma y llega por Metrobús.",
     "faq": [
       [
@@ -383,6 +528,14 @@
       [
         "¿Qué hago si vengo a consultar un libro?",
         "Usa el catálogo del recinto y acude al módulo de atención para ubicar la signatura y la sala correspondiente."
+      ],
+      [
+        "¿Se necesita credencial para leer en el recinto?",
+        "La biblioteca ofrece consulta en sala. Pregunta en el módulo qué registro corresponde si quieres préstamo a domicilio o servicios que requieren credencial."
+      ],
+      [
+        "¿Hay visitas guiadas individuales sin cita?",
+        "El programa publicado de recorridos guiados funciona con grupos de 15 a 30 personas y solicitud previa. Si vas por tu cuenta, sigue los espacios abiertos de consulta."
       ]
     ],
     "source": "https://dgb.cultura.gob.mx/directorio/ficha.php?idbiblio=7468",
@@ -396,7 +549,22 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d2040195-Reviews-Biblioteca_Vasconcelos-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/publicdomain/zero/1.0/"
+    "photoLicense": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "tagline": "Estanterías suspendidas, salas de lectura y un jardín en Buenavista.",
+    "visitTime": "Calcula 45–60 min para explorar la nave y hacer una pausa de lectura. Una visita guiada reservada dura alrededor de 90 min.",
+    "about": [
+      "La Biblioteca Vasconcelos abrió en mayo de 2006 junto a la antigua estación ferroviaria de Buenavista. El edificio reúne tres cuerpos alineados de seis niveles, construidos con acero, concreto, vidrio y otros materiales. Las colecciones abiertas en estanterías colgantes forman parte del carácter arquitectónico del conjunto.",
+      "Matrix Móvil, la pieza de Gabriel Orozco que ocupa el vacío central, parte del esqueleto de una ballena gris intervenido por el artista. La nave, los puentes de circulación y el jardín exterior permiten ver cómo el recinto combina infraestructura de consulta, espacio público y arte contemporáneo."
+    ],
+    "tips": [
+      "Si vas por arquitectura, mira primero la nave desde la planta de acceso y después cambia de altura mediante las zonas públicas de circulación.",
+      "Si buscas un libro específico, consulta el catálogo y anota la signatura. El módulo de orientación puede indicarte el pasillo y nivel correctos.",
+      "Si llegas en grupo y quieres un recorrido guiado, solicita la visita con al menos diez días de anticipación y espera la confirmación del recinto."
+    ],
+    "visitorNotes": [
+      "Habla en voz baja y evita bloquear los pasillos con el móvil. Las salas funcionan todos los días como espacios de lectura.",
+      "El reglamento de visitas permite el móvil sin flash, con restricciones en Sala Infantil y para proteger la privacidad. Registra el equipo fotográfico que lo requiera."
+    ]
   },
   {
     "slug": "museo-nacional-de-san-carlos",
@@ -416,9 +584,10 @@
     "route": [
       "Busca el número 50 de avenida México-Tenochtitlán y observa la fachada desde la acera.",
       "Comienza por el patio y pide el plano de las exposiciones abiertas en la entrada.",
-      "Sigue hacia Plaza de la República si quieres continuar con arquitectura de otra época."
+      "Sigue hacia Plaza de la República si quieres continuar con arquitectura de otra época.",
+      "Antes de salir, vuelve al patio desde otro nivel si está abierto. La luz y la perspectiva cambian según la posición respecto de la fachada."
     ],
-    "photoTip": "Desde el acceso al patio, encuadra una parte de la curva y la repetición de las columnas. Atiende las indicaciones de fotografía al pasar a las salas.",
+    "photoTip": "Desde el acceso al patio, encuadra una parte de la curva y la repetición de las columnas. Atiende las indicaciones de fotografía al pasar a las salas. Para una segunda toma, deja que la balaustrada marque la curva en primer plano y conserva dos arcos completos detrás. Si prefieres el exterior, encuadra el acceso principal desde la banqueta sin invadir la calzada.",
     "lodging": "Tabacalera permite visitar este museo y el monumento en la misma salida. Cerca de Hidalgo quedas entre San Carlos y las galerías de la Alameda.",
     "faq": [
       [
@@ -440,6 +609,14 @@
       [
         "¿Con qué otro lugar se combina a pie?",
         "Plaza de la República queda en el mismo barrio. Puedes cerrar el paseo mirando el Monumento a la Revolución desde la explanada."
+      ],
+      [
+        "¿El Museo Nacional y la Antigua Academia de San Carlos están en el mismo lugar?",
+        "El museo ocupa el antiguo palacio del conde de Buenavista, en avenida México-Tenochtitlán 50. La Antigua Academia está en otra sede del Centro Histórico."
+      ],
+      [
+        "¿Qué días puedo combinar el museo con el mirador del Monumento a la Revolución?",
+        "El museo abre de martes a domingo y el mirador publica horarios diarios. Confirma por separado las franjas de ambos para tu fecha."
       ]
     ],
     "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=804",
@@ -453,6 +630,21 @@
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152635-Reviews-Museo_Nacional_de_San_Carlos-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
     },
-    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/"
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "tagline": "Un palacio neoclásico y pintura europea en Tabacalera.",
+    "visitTime": "Calcula 60–90 min para el patio y la colección en exhibición. Agrega tiempo si hay una temporal que quieras recorrer.",
+    "about": [
+      "La sede data de fines del siglo XVIII y se construyó como residencia del conde de Buenavista. La atribución tradicional señala al arquitecto Manuel Tolsá. Su patio oval, las columnatas y las balaustradas forman un recorrido de luz y curvas que distingue al edificio dentro de Tabacalera.",
+      "En el siglo XX el palacio pasó por usos industriales, de oficinas y educativos. Abrió como Museo de San Carlos en 1968 y obtuvo su carácter nacional en 1994. Parte del acervo procede de la Antigua Academia de San Carlos y permite comparar la pintura europea de distintas escuelas y épocas según las piezas exhibidas."
+    ],
+    "tips": [
+      "Empieza por el patio oval antes de concentrarte en las salas. Mirar la curva desde dos extremos ayuda a reconocer su planta.",
+      "Si tienes poco tiempo, elige una época o escuela europea y compara dos o tres obras antes de seguir a la exposición temporal.",
+      "Para un recorrido por Tabacalera con dos paradas, deja el Monumento a la Revolución para después del museo y continúa a pie hacia Plaza de la República."
+    ],
+    "visitorNotes": [
+      "Usa el número 50 de avenida México-Tenochtitlán para ubicar el acceso. Conserva el nombre completo del museo para distinguirlo de la Antigua Academia de San Carlos.",
+      "Consulta qué muestras y salas están abiertas al llegar. La selección de un acervo histórico puede cambiar por préstamos, rotación o montaje."
+    ]
   }
 ]

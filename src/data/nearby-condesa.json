@@ -17,9 +17,10 @@
     "route": [
       "Entra desde avenida México y busca la plaza abierta del Foro Lindbergh.",
       "Recorre la plaza hasta la Fuente de los Cántaros y gira a los senderos arbolados.",
-      "Sal hacia avenida México para continuar a Ámsterdam o al vecino Parque España."
+      "Sal hacia avenida México para continuar a Ámsterdam o al vecino Parque España.",
+      "Antes de salir, mira el foro desde un extremo de las pérgolas para distinguir el espacio del escenario de la plaza central."
     ],
-    "photoTip": "Desde el borde de la explanada del Foro Lindbergh puedes incluir las columnas, las pérgolas y parte del suelo en un mismo encuadre.",
+    "photoTip": "Desde el borde de la explanada del Foro Lindbergh puedes incluir las columnas, las pérgolas y parte del suelo en un mismo encuadre. Haz después una toma lateral desde la pérgola para mostrar el ritmo de los soportes. Mantén libre el paso de quienes atraviesan la plaza.",
     "lodging": "Hipódromo es la base más directa para volver caminando tras un paseo. Busca una habitación interior si priorizas el silencio cerca de avenidas con restaurantes.",
     "faq": [
       [
@@ -41,6 +42,14 @@
       [
         "¿Cuánto tiempo reservo?",
         "Calcula entre treinta y cuarenta y cinco minutos para el foro y una vuelta por el arbolado."
+      ],
+      [
+        "¿Qué puedo ver en una visita de quince minutos?",
+        "Dirígete al Foro Lindbergh, cruza la explanada hasta la Fuente de los Cántaros y regresa al acceso de avenida México."
+      ],
+      [
+        "¿Dónde encuentro sombra si hay sol en el foro?",
+        "Al salir de la explanada, toma los andadores interiores entre el arbolado."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/parque-mexico/",
@@ -54,7 +63,22 @@
       "date": "2026-12-08",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d2587949-Reviews-Mexico_Park-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Un foro art déco entre los jardines del Hipódromo.",
+    "visitTime": "30 a 45 minutos; una hora con una vuelta por avenida México.",
+    "about": [
+      "José Luis Cuevas trazó el parque como parte del nuevo Hipódromo en 1925. Al inaugurarse en 1927 llevaba el nombre del general José de San Martín. Avenida México conserva el nombre que hoy se usa para identificar el jardín, y su recorrido exterior permite apreciar el parque como parte del barrio.",
+      "El anfiteatro de Leonardo Noriega Stávoli reúne columnas monumentales, pérgolas y una explanada que forman un recinto al aire libre. Frente al foro, la Fuente de los Cántaros, de José María Fernández Urbina, coloca una figura de formas redondeadas en contraste con la geometría de los soportes y las marquesinas."
+    ],
+    "tips": [
+      "Reserva el principio del paseo para el foro si quieres ver la composición completa antes de que la explanada se llene de actividades.",
+      "Usa los andadores pavimentados para enlazar la explanada y el arbolado; si vienes con carriola, evita cortar camino por las áreas ajardinadas.",
+      "Si llegas desde Parque España por Sonora, deja la vuelta por avenida México para el final y decide allí si continúas por Ámsterdam."
+    ],
+    "visitorNotes": [
+      "El foro favorece una visita centrada en arquitectura. Los senderos interiores permiten hacer una pausa a la sombra durante el mismo recorrido.",
+      "La amplitud de la explanada permite ver las columnas a distancia. Las actividades en curso determinan cuánto tiempo conviene pasar frente al foro."
+    ]
   },
   {
     "slug": "parque-espana",
@@ -74,9 +98,10 @@
     "route": [
       "Llega por Durango y cruza hacia el parque por el paso señalizado.",
       "Recorre el andador hasta el puente y vuelve por el lado del monumento.",
-      "Termina junto a avenida Sonora si vas a combinar la visita con Parque México."
+      "Termina junto a avenida Sonora si vas a combinar la visita con Parque México.",
+      "Si tienes tiempo, sigue el andador perimetral por el lado de Nuevo León para volver al punto de entrada con una vista distinta del arbolado."
     ],
-    "photoTip": "Desde un andador lateral, encuadra el puente del estanque con ramas por encima para conservar la escala del jardín.",
+    "photoTip": "Desde un andador lateral, encuadra el puente del estanque con ramas por encima para conservar la escala del jardín. Para mostrar la forma de la mano, prueba una toma oblicua que deje aire entre el contorno del monumento y los troncos.",
     "lodging": "Condesa es práctica para volver caminando desde ambos parques. Si tu itinerario incluye Cibeles y Reforma, el extremo occidental de Roma Norte también queda bien conectado.",
     "faq": [
       [
@@ -98,6 +123,14 @@
       [
         "¿Qué salida tomo hacia Hipódromo?",
         "El lado de avenida Sonora facilita el enlace hacia avenida México."
+      ],
+      [
+        "¿Se puede hacer una vuelta corta sin cruzar calles?",
+        "Sí. Entra al parque y enlaza el monumento y el estanque por sus andadores interiores."
+      ],
+      [
+        "¿Por dónde regreso hacia Chapultepec?",
+        "Orienta el regreso por avenida Veracruz. La ruta hacia Parque México sale por el lado de Sonora."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/parque-espana/",
@@ -111,7 +144,22 @@
       "date": "2026-12-08",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d7790450-Reviews-Parque_Espana-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Andadores, un puente rústico y memoria del exilio español.",
+    "visitTime": "20 a 30 minutos para el puente, el monumento y la vuelta al parque.",
+    "about": [
+      "Antes de convertirse en jardín, el sitio marcaba el acceso al Hipódromo de la Condesa. José Luis Cuevas proyectó el parque y el presidente municipal Herminio Pérez Abreu plantó un ahuehuete en la inauguración del 21 de septiembre de 1921.",
+      "El monumento a Lázaro Cárdenas representa una mano abierta que evoca la llegada a México de los exiliados españoles. El puente del estanque recurre al cemento con acabado rústico y comparte ese lenguaje de jardinería con elementos del vecino Parque México."
+    ],
+    "tips": [
+      "Toma el puente y el monumento como dos paradas distintas; el recorrido cabe en una vuelta corta sin cruzar las avenidas que rodean el parque.",
+      "Para caminar con niños, deja la salida por Sonora para el final, cuando todos estén listos para cruzar hacia Hipódromo.",
+      "Si quieres continuar hacia el Bosque de Chapultepec, vuelve a la banqueta de avenida Veracruz y sigue por esa calle."
+    ],
+    "visitorNotes": [
+      "El paseo es breve y se puede ajustar a una pausa entre Roma y Condesa. Los senderos bajo la copa de los árboles son la parte más agradable cuando pega el sol.",
+      "El puente y la mano abierta cuentan historias distintas. Verlos por separado ayuda a apreciar tanto el diseño del jardín como su memorial."
+    ]
   },
   {
     "slug": "camellon-alvaro-obregon",
@@ -131,9 +179,10 @@
     "route": [
       "Empieza en la esquina de Oaxaca y Álvaro Obregón y avanza al oriente por el camellón.",
       "Cruza Insurgentes en el semáforo y retoma el andador en la siguiente cuadra.",
-      "Continúa hasta avenida Cuauhtémoc o regresa alternando camellón y banquetas."
+      "Continúa hasta avenida Cuauhtémoc o regresa alternando camellón y banquetas.",
+      "Durante el tramo oriental, haz una pausa en el entorno del cruce con Orizaba para observar las fachadas desde la banqueta, antes de seguir hacia Cuauhtémoc."
     ],
-    "photoTip": "Junto al cruce de Insurgentes, fotografía la perspectiva del camellón desde un tramo peatonal y deja que las hileras de árboles guíen el encuadre.",
+    "photoTip": "Junto al cruce de Insurgentes, fotografía la perspectiva del camellón desde un tramo peatonal y deja que las hileras de árboles guíen el encuadre. Para fotografiar la cantera desde cerca, sitúate junto al costado del andador y encuadra el relieve sin apoyarte en el borde de la fuente.",
     "lodging": "Busca alojamiento en las calles laterales de Roma Norte si quieres salir a comer y caminar sin estar directamente sobre la avenida.",
     "faq": [
       [
@@ -155,13 +204,36 @@
       [
         "¿Dónde conviene cruzar Insurgentes?",
         "En los pasos semaforizados. El tráfico interrumpe el camellón a esa altura."
+      ],
+      [
+        "¿Qué nombre aparece en referencias históricas de la avenida?",
+        "Avenida Jalisco. Hoy el tramo del paseo se identifica como Álvaro Obregón, en Roma Norte."
+      ],
+      [
+        "¿Hay una alternativa si me cuesta caminar sobre adoquín?",
+        "Avanza por las banquetas de la avenida y entra al camellón sólo en los tramos que te resulten cómodos."
       ]
     ],
     "source": "https://cuauhtemoc.cdmx.gob.mx/wp-content/uploads/2021/09/Roma-norte_baja.pdf#page=61",
     "photoAuthor": "ProtoplasmaKid",
     "imageAlt": "Camellón Álvaro Obregón en el cruce con avenida Insurgentes",
     "image": "/images/nearby/camellon-alvaro-obregon.jpg",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_%C3%81lvaro_Obreg%C3%B3n_e_Insurgentes%2C_colonia_Roma.jpg"
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_%C3%81lvaro_Obreg%C3%B3n_e_Insurgentes%2C_colonia_Roma.jpg",
+    "tagline": "Fuentes de cantera y fachadas de Roma Norte entre Oaxaca y Cuauhtémoc.",
+    "visitTime": "30 a 45 minutos de ida con pausas para mirar fuentes y fachadas.",
+    "about": [
+      "La actual avenida Álvaro Obregón se llamó avenida Jalisco. El cruce con Insurgentes conserva una referencia fácil de reconocer en el recorrido: la fuente con una reproducción escultórica de la Venus de Milo, situada en el camellón.",
+      "El adoquín y las fuentes de cantera distinguen este andador. El ancho del eje permite alternar dos formas de observar la Roma: desde el centro se aprecian las fachadas de ambos lados; desde las banquetas se distinguen mejor las entradas, balcones y detalles a nivel de la calle."
+    ],
+    "tips": [
+      "Divide el paseo en dos tramos, de Oaxaca a Insurgentes y de Insurgentes a Cuauhtémoc. Así puedes acortarlo sin perder el tramo de las fuentes.",
+      "Después de lluvia, elige las banquetas laterales si necesitas evitar adoquines mojados o charcos en el andador.",
+      "Cuando te detengas a mirar una fuente, haz espacio a un lado del camino para que las personas que usan el camellón puedan pasar."
+    ],
+    "visitorNotes": [
+      "Insurgentes es el punto más práctico para acortar la ruta en transporte público. El paseo vuelve a ganar ritmo de barrio una vez atravesada la avenida.",
+      "Desde la banqueta de enfrente se lee la fachada completa de varios edificios; desde el camellón se aprecia mejor la secuencia de fuentes."
+    ]
   },
   {
     "slug": "mercado-medellin",
@@ -181,9 +253,10 @@
     "route": [
       "Entra en Campeche, junto al cruce con Medellín, y haz una primera vuelta para orientarte.",
       "Revisa los puestos de productos secos y frescos antes de elegir qué llevar.",
-      "Para comer, pregunta por el menú del día y deja la compra de perecederos para el final."
+      "Para comer, pregunta por el menú del día y deja la compra de perecederos para el final.",
+      "Sal por Campeche y, si sigues rumbo a Condesa, vuelve a cruzar Insurgentes por un paso semaforizado antes de continuar hacia Parque México."
     ],
-    "photoTip": "Pide permiso en el puesto y encuadra de lado las verduras de temporada y las banderas. Mantén libre el eje del pasillo.",
+    "photoTip": "Pide permiso en el puesto y encuadra de lado las verduras de temporada y las banderas. Mantén libre el eje del pasillo. Una toma cerrada de los letreros y los productos identifica mejor el puesto; evita sacar de frente a otros clientes sin preguntarles.",
     "lodging": "Roma Sur facilita una visita por la mañana. Desde Hipódromo puedes combinar el mercado con Parque México en un mismo paseo.",
     "faq": [
       [
@@ -205,13 +278,36 @@
       [
         "¿Qué estación sirve para llegar?",
         "El Metrobús Campeche y el Metro Chilpancingo son opciones para continuar a pie."
+      ],
+      [
+        "¿Es mejor comprar lo fresco al llegar o al salir?",
+        "Deja las compras frescas para el final, sobre todo si todavía piensas comer allí."
+      ],
+      [
+        "¿Cómo encuentro un ingrediente de otro país?",
+        "Pregunta en abarrotes por el país, la marca o el platillo en que se usa. Así es más fácil que te indiquen el pasillo correcto."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/mercado-medellin/",
     "photoAuthor": "Karinadejesus",
     "imageAlt": "Puesto de verduras con banderas de México y Colombia en Mercado Medellín",
     "image": "/images/nearby/mercado-medellin.jpg",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Puesto_de_verduras_en_el_Mercado_Medell%C3%ADn.jpg"
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Puesto_de_verduras_en_el_Mercado_Medell%C3%ADn.jpg",
+    "tagline": "Un mercado de Roma Sur con ingredientes del Caribe y Sudamérica.",
+    "visitTime": "30 a 45 minutos para recorrerlo; una hora o más si te quedas a comer.",
+    "about": [
+      "El nombre oficial, Mercado Melchor Ocampo, convive con el nombre que tomó de la calle Medellín. Tras el sismo de 1985, el entorno recibió comerciantes de Cuba, Colombia, Perú y Venezuela. Con ellos, el mercado adquirió un lugar en la vida de comunidades que buscaban ingredientes de sus cocinas.",
+      "El recorrido cambia según lo que busques. En un pasillo puedes encontrar frutas y verduras para la comida de diario y, en otro, harinas para arepas, café colombiano y bebidas del Caribe. Los espacios donde se preparan alimentos completan la oferta de los puestos de abarrotes."
+    ],
+    "tips": [
+      "Si buscas un producto concreto, pregunta por marca, país o presentación. Un mismo ingrediente puede venderse fresco, seco o envasado.",
+      "Lleva una bolsa reutilizable y deja para el final las compras frescas. Si vas a seguir caminando por Roma, lo seco y envasado es más práctico de transportar.",
+      "Si buscas almorzar, revisa primero qué comedores están sirviendo y deja el resto de la vuelta para después."
+    ],
+    "visitorNotes": [
+      "El interés gastronómico está en cómo conviven las compras cotidianas y los ingredientes latinoamericanos. Preguntar a los locatarios suele orientar mejor que dar vueltas buscando una marca.",
+      "Haz una primera vuelta sin compras voluminosas. Las filas y los puestos de cada pasillo se recorren mejor con las manos libres."
+    ]
   },
   {
     "slug": "casa-gilardi",
@@ -231,9 +327,10 @@
     "route": [
       "Reserva por el sitio de Casa Gilardi y guarda la confirmación antes de salir.",
       "Llega unos minutos antes a General Antonio León 82 con el importe exacto en efectivo.",
-      "Durante el recorrido, fíjate primero en cómo cambia la luz entre el corredor y la estancia; después recorre las calles del barrio hasta una galería o un café."
+      "Durante el recorrido, fíjate primero en cómo cambia la luz entre el corredor y la estancia; después recorre las calles del barrio hasta una galería o un café.",
+      "Cuando el guía dé acceso al área de la alberca, observa desde el comedor cómo el plano vertical y su reflejo componen una sola figura en el agua."
     ],
-    "photoTip": "Desde la banqueta de General Antonio León, encuadra la fachada junto a los edificios vecinos. Dentro, sigue las indicaciones del guía sobre fotografía.",
+    "photoTip": "Desde la banqueta de General Antonio León, encuadra la fachada junto a los edificios vecinos. Dentro, sigue las indicaciones del guía sobre fotografía. Si el guía permite una toma interior, deja espacio para el reflejo en el agua y conserva el nivel horizontal del borde de la alberca.",
     "lodging": "San Miguel Chapultepec es la base más cercana para visitar arquitectura y galerías. Condesa ofrece más opciones para unir la visita con Parque México y Cibeles.",
     "faq": [
       [
@@ -255,6 +352,14 @@
       [
         "¿Puedo llevar comida o bebida?",
         "No se permite entrar con bebidas ni alimentos."
+      ],
+      [
+        "¿Puedo tomar fotos dentro de la casa?",
+        "Consulta durante la visita las reglas del recinto para cada espacio y tipo de fotografía."
+      ],
+      [
+        "¿La escalera tiene alternativa con elevador?",
+        "No. Casa Gilardi indica que la residencia tiene varios niveles y carece de elevador y de acceso adaptado."
       ]
     ],
     "source": "https://casagilardi.mx/",
@@ -268,7 +373,22 @@
       "date": "2026-12-08",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d12526387-Reviews-Casa_Gilardi-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Una residencia de Luis Barragán donde la luz conduce hacia la alberca.",
+    "visitTime": "Aproximadamente 1 hora de visita guiada.",
+    "about": [
+      "Francisco Gilardi encargó la casa a Luis Barragán en 1975. La forma alargada del terreno llevó a colocar la vivienda junto a la calle, la alberca hacia el fondo y un patio entre ambos volúmenes. El diseño conservó la jacaranda que ya crecía en el terreno.",
+      "Un corredor angosto enlaza los dos cuerpos de la casa. La luz que pasa por las ventanas laterales domina el amarillo del corredor; en el comedor, el agua incorpora al interior los reflejos de los muros y de la luz superior. La secuencia explica el paso de una zona doméstica a otra sin perder escala de vivienda."
+    ],
+    "tips": [
+      "Reserva en la página de Casa Gilardi y guarda la hora de acceso y el número de personas antes de salir.",
+      "Deja quince minutos de margen para llegar desde Juanacatlán o Chapultepec. La parada puede seguir con un paseo corto por San Miguel Chapultepec.",
+      "En el patio, mira cómo la jacaranda queda entre la vivienda y el volumen de la alberca. Esa relación ayuda a entender el plano completo."
+    ],
+    "visitorNotes": [
+      "La experiencia depende del recorrido guiado y de la escala doméstica. Reserva tiempo para observar transiciones entre habitaciones y cambios de luz.",
+      "La casa sigue habitada. Las pautas del guía permiten recorrer el interior sin interferir con el uso privado del inmueble."
+    ]
   },
   {
     "slug": "parque-lira",
@@ -288,9 +408,10 @@
     "route": [
       "Localiza el arco sobre avenida Parque Lira y mira su relación con el antiguo conjunto.",
       "Entra al jardín, recorre los andadores y busca el entorno de la Casa Amarilla.",
-      "Si vas a visitar la Casa de la Bola, separa tiempo para su entrada y horario."
+      "Si vas a visitar la Casa de la Bola, separa tiempo para su entrada y horario.",
+      "Al volver al arco, mira hacia la avenida a través de la bóveda. Termina por el mismo acceso para retomar la ruta hacia Tacubaya."
     ],
-    "photoTip": "Fotografía el arco desde el eje del andador para mostrar su proporción con los árboles a los lados.",
+    "photoTip": "Fotografía el arco desde el eje del andador para mostrar su proporción con los árboles a los lados. Desde dentro del acceso, eleva ligeramente el encuadre para incluir los casetones de la bóveda sin colocarte en medio del paso.",
     "lodging": "San Miguel Chapultepec queda bien situado para combinar Parque Lira y Casa Gilardi. Para tener el Metro cerca, compara el acceso exacto desde tu alojamiento.",
     "faq": [
       [
@@ -312,13 +433,36 @@
       [
         "¿Qué Metro queda cerca?",
         "Metro Tacubaya queda al sur. Desde allí sube por avenida Parque Lira."
+      ],
+      [
+        "¿Por qué se llama Parque Lira?",
+        "El nombre recuerda a Vicente Lira Mora, uno de los propietarios del conjunto antes de la expropiación de los años treinta."
+      ],
+      [
+        "¿Qué veo si no alcanzo a entrar a la Casa de la Bola?",
+        "El arco y los senderos del Parque Lira permiten apreciar la entrada y el entorno de la antigua propiedad."
       ]
     ],
     "source": "https://mexicocity.pre.cdmx.gob.mx/venues/parque-lira/",
     "photoAuthor": "Avecus",
     "imageAlt": "Acceso histórico de Parque Lira en Ciudad de México",
     "image": "/images/nearby/parque-lira.jpg",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_Lira_en_CDMX_Ciudad_de_M%C3%A9xico_01.jpg"
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_Lira_en_CDMX_Ciudad_de_M%C3%A9xico_01.jpg",
+    "tagline": "Un arco neoclásico y la historia de una antigua propiedad de Tacubaya.",
+    "visitTime": "25 a 40 minutos sin incluir un museo.",
+    "about": [
+      "La historia del conjunto pasa por la Casa Amarilla, vinculada en el siglo XVIII al virrey Agustín de Ahumada y Villalón, marqués de las Amarillas. Más tarde, la propiedad del conde de la Cortina incluía los jardines y la actual Casa de la Bola.",
+      "El arco que enmarca el acceso es obra del arquitecto Francesco Saverio Cavallari. El nombre del parque llegó después, por el propietario Vicente Lira Mora. La expropiación de la propiedad en la década de 1930, durante el gobierno de Lázaro Cárdenas, marca el paso de la finca privada al espacio público."
+    ],
+    "tips": [
+      "Ubica el arco antes de entrar para poder regresar por la misma salida, especialmente si vas hacia Metro Tacubaya.",
+      "Revisa por separado el horario de Casa de la Bola si piensas completar el paseo con sus interiores. La vuelta por el parque se organiza de manera independiente.",
+      "Desde el arco, recorre los andadores a tu ritmo. Deja margen para el cruce con tránsito de avenida Parque Lira al llegar o salir."
+    ],
+    "visitorNotes": [
+      "En una primera visita conviene ver el arco desde la avenida y desde dentro del jardín. Cambia la manera en que las molduras enmarcan los árboles.",
+      "El paseo funciona bien por sí solo. La Casa de la Bola añade contexto sobre la antigua finca si puedes acomodar su horario."
+    ]
   },
   {
     "slug": "centro-cultural-bella-epoca",
@@ -338,9 +482,10 @@
     "route": [
       "Detente frente a la entrada y mira el remate y la altura de la fachada.",
       "Recorre la sala principal y toma la sección infantil o de literatura como segunda parada.",
-      "Consulta la cartelera del cine si vas a quedarte para una función; su programación tiene su propio horario."
+      "Consulta la cartelera del cine si vas a quedarte para una función; su programación tiene su propio horario.",
+      "Al salir, vuelve a la esquina de Benjamín Hill para comparar el volumen de la antigua sala con la altura de los edificios contiguos."
     ],
-    "photoTip": "En la esquina de Tamaulipas y Benjamín Hill, toma una perspectiva que conserve el borde de la marquesina y el perfil del antiguo cine.",
+    "photoTip": "En la esquina de Tamaulipas y Benjamín Hill, toma una perspectiva que conserve el borde de la marquesina y el perfil del antiguo cine. Da un paso atrás sólo donde la banqueta sea ancha. Para la sala interior, pregunta al personal antes de fotografiar.",
     "lodging": "Hipódromo y Condesa permiten regresar caminando después de una función. Si llegas desde otro barrio, compara la ruta de vuelta por Metro Patriotismo.",
     "faq": [
       [
@@ -362,13 +507,36 @@
       [
         "¿Es una buena visita con niños?",
         "La sección de lectura infantil permite hacer una parada breve bajo techo durante el paseo por Condesa."
+      ],
+      [
+        "¿Puedo usarlo como parada bajo techo en un día de lluvia?",
+        "Sí, durante el horario de la librería. La sala principal y la sección infantil permiten hacer una pausa bajo techo."
+      ],
+      [
+        "¿Qué detalle del edificio reconozco desde la calle?",
+        "La marquesina y el remate de la fachada recuerdan su etapa como cine. El techo de Jan Hendrix se aprecia adentro."
       ]
     ],
     "source": "https://www.fondodeculturaeconomica.com/LibreriasEstado/9",
     "photoAuthor": "Cristofor Ferrandis",
     "imageAlt": "Fachada del Centro Cultural Bella Época en avenida Tamaulipas",
     "image": "/images/nearby/centro-cultural-bella-epoca.jpg",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_del_Centro_Cultural_Bella_%C3%89poca.jpg"
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_del_Centro_Cultural_Bella_%C3%89poca.jpg",
+    "tagline": "Del Cine Lido a la Librería Rosario Castellanos.",
+    "visitTime": "30 a 45 minutos para la librería; agrega la duración de la función si vas al cine.",
+    "about": [
+      "El Cine Lido de Charles Lee abrió en 1942 y recibió el nombre de Bella Época en la década de 1970. La fachada sobre Tamaulipas conserva parte del lenguaje art déco de esa primera etapa, especialmente en el perfil de la esquina y del antiguo acceso al cine.",
+      "La adaptación de Teodoro González de León conservó la escala del recinto y la destinó a librería, sala de proyecciones y áreas culturales. El techo de vidrio iluminado de Jan Hendrix da unidad a la sala principal, mientras que el nombre de la librería honra a la escritora, ensayista y diplomática Rosario Castellanos."
+    ],
+    "tips": [
+      "Entra por Tamaulipas y mira hacia el techo desde la sala principal antes de elegir una sección de libros.",
+      "Deja margen si vas a una proyección: la visita a la librería y el ingreso a la sala de cine son momentos distintos.",
+      "Si vienes con niños, ubica primero la sección infantil y decide después cuánto tiempo dedicar a las otras áreas."
+    ],
+    "visitorNotes": [
+      "Se puede hacer una visita de arquitectura breve desde la fachada y la sala principal, o quedarse con calma a elegir libros.",
+      "La cartelera y los horarios de la librería responden a actividades distintas. Conviene organizar la visita alrededor de la función si ese es el motivo del viaje."
+    ]
   },
   {
     "slug": "avenida-amsterdam",
@@ -388,9 +556,10 @@
     "route": [
       "Empieza en la glorieta Popocatépetl y sigue el camellón por el lado oriental del óvalo.",
       "Camina hasta las glorietas de Iztaccíhuatl y Citlaltépetl, usando los cruces marcados.",
-      "Completa la vuelta por el lado contrario o toma un enlace a avenida México para visitar el parque."
+      "Completa la vuelta por el lado contrario o toma un enlace a avenida México para visitar el parque.",
+      "En el regreso hacia Popocatépetl, mira hacia atrás desde el camellón para buscar la curva larga entre dos cruces consecutivos."
     ],
-    "photoTip": "Desde una recta corta del camellón, coloca la curva y el arbolado en el mismo cuadro. Evita posar en la zona de giro de las glorietas.",
+    "photoTip": "Desde una recta corta del camellón, coloca la curva y el arbolado en el mismo cuadro. Evita posar en la zona de giro de las glorietas. Una toma al nivel de los ojos deja ver cómo se alinean árboles, fachadas y curva. Procura dejar libre el andador mientras encuadras.",
     "lodging": "Hipódromo permite volver al circuito por distintas calles. Las habitaciones interiores son una opción si tu alojamiento queda encima de restaurantes.",
     "faq": [
       [
@@ -412,12 +581,35 @@
       [
         "¿La avenida es exclusivamente peatonal?",
         "No. Camina por el camellón o las banquetas y usa los pasos señalizados para los cruces."
+      ],
+      [
+        "¿Cuántas glorietas sirven para orientarse?",
+        "Tres: Popocatépetl al norte e Iztaccíhuatl y Citlaltépetl al sur."
+      ],
+      [
+        "¿Puedo enlazar el circuito con una parada corta en Parque México?",
+        "Sí. Sal del óvalo por una de las calles radiales hacia avenida México y retoma el camellón al terminar."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/avenida-amsterdam/",
     "photoAuthor": "Estef93",
     "imageAlt": "Camellón arbolado de avenida Ámsterdam, Hipódromo",
     "image": "/images/nearby/avenida-amsterdam.jpg",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Avenida_%C3%81msterdam_en_la_Colonia_Condesa_en_la_Ciudad_de_M%C3%A9xico.jpg"
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Avenida_%C3%81msterdam_en_la_Colonia_Condesa_en_la_Ciudad_de_M%C3%A9xico.jpg",
+    "tagline": "El óvalo del antiguo hipódromo convertido en paseo de barrio.",
+    "visitTime": "35 a 55 minutos para la vuelta con pausas en las glorietas.",
+    "about": [
+      "La avenida conserva el trazo de la pista hípica que antecedió al nuevo barrio. El proyecto urbano de José Luis Cuevas aprovechó la forma ovalada para organizar un paseo continuo, al que desembocan las calles radiales del Hipódromo.",
+      "Las glorietas de Popocatépetl, Iztaccíhuatl y Citlaltépetl ayudan a leer la sucesión de curvas. Desde el camellón se aprecia cómo cambia el frente de la calle: aparecen balcones, entradas de edificios y comercios de escala vecinal, con fachadas de distintas etapas del siglo XX."
+    ],
+    "tips": [
+      "Empieza en Popocatépetl y mantén un mismo sentido de marcha para que la curva de la avenida te sirva de orientación.",
+      "En cada glorieta, espera a cruzar por el paso peatonal. El camellón central se interrumpe donde entran otras calles al óvalo.",
+      "Para una vuelta más corta, toma una calle radial hacia avenida México al llegar a una de las glorietas del sur."
+    ],
+    "visitorNotes": [
+      "El antiguo trazado se entiende al completar la vuelta. Incluso medio circuito muestra el contraste entre el camellón y las fachadas que acompañan su curva.",
+      "El camino permite agregar Parque México o una parada en el barrio. Los cruces de las calles radiales merecen margen si vas con niños."
+    ]
   }
 ]

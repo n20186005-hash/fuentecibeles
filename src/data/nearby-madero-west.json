@@ -78,6 +78,11 @@
       "Si compras el boleto por internet, guarda el QR antes de entrar al edificio y busca la fila de registro en taquilla. Mantén el brazalete visible durante el recorrido.",
       "Elige la hora según la vista que buscas. Con luz de día se distinguen mejor las calles y edificios de referencia. Para ver encenderse las luces, llega antes del atardecer y deja margen para la fila.",
       "Lleva una capa ligera si piensas permanecer en la terraza. Si prefieres evitar el viento, los pisos 42 y 43 ofrecen una panorámica desde el interior."
+    ],
+    "tagline": "Del Eje Central a la terraza del piso 44",
+    "visitorNotes": [
+      "Guarda el QR del boleto en el celular antes de entrar y tenlo a mano en la fila de registro.",
+      "Si el viento arrecia, toma la panorámica desde los pisos con ventanales."
     ]
   },
   {
@@ -156,7 +161,12 @@
       "Para ver los murales, pregunta al personal qué tramos están abiertos al público al llegar. El inmueble funciona como tienda y restaurante, y el paso interior comparte espacio con su operación.",
       "Aprovecha el Callejón de la Condesa para enlazar Madero con 5 de Mayo a pie. Si vas en coche, usa como referencia una vía perimetral y completa a pie el tramo peatonal."
     ],
-    "visitTime": "Calcula 15–20 min para observar la fachada desde Madero y el callejón. Si vas a comer, deja margen para la fila del restaurante."
+    "visitTime": "Calcula 15–20 min para observar la fachada desde Madero y el callejón. Si vas a comer, deja margen para la fila del restaurante.",
+    "tagline": "Talavera, balcones y un patio histórico al inicio de Madero",
+    "visitorNotes": [
+      "Mantén libre la entrada al restaurante al fotografiar los azulejos.",
+      "Si tu prioridad es la fachada, recorre primero Madero y luego gira al Callejón de la Condesa."
+    ]
   },
   {
     "slug": "palacio-de-iturbide",
@@ -234,6 +244,11 @@
       "Si buscas la visita guiada, anota el horario antes de salir y pregunta por el punto de reunión al llegar al patio. Para un paseo corto, recorre por tu cuenta la muestra abierta.",
       "Si vas a combinar este palacio con el Mirador Torre Latino, programa primero la exposición, que cierra antes, y deja la subida al mirador para después."
     ],
-    "visitTime": "Dedica 15 min a la portada y el patio, o reserva 45–60 min para recorrer una exposición temporal."
+    "visitTime": "Dedica 15 min a la portada y el patio, o reserva 45–60 min para recorrer una exposición temporal.",
+    "tagline": "Un patio barroco y exposiciones de arte en pleno Madero",
+    "visitorNotes": [
+      "Abre la cartelera de la sede para elegir la exposición que quieres recorrer.",
+      "Empieza por la portada antes de entrar al patio y deja paso a quienes cruzan el zaguán."
+    ]
   }
 ]

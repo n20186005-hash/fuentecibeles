@@ -40,7 +40,7 @@ const schema = {
       <div class="shell">
         <p class="eyebrow light">{place.area} · Ciudad de México</p>
         <h1>{place.name}</h1>
-        <p class="guide-lede">{place.description}</p>
+        <p class="guide-lede">{place.tagline ?? place.description}</p>
         <p>{place.hours}</p>
         {place.ticketsUrl && <p>{place.price} <a class="button button--light" href={place.ticketsUrl}>Comprar boletos oficiales</a></p>}
         {rating && <p>{rating.value} / 5 · {rating.count.toLocaleString('es-MX')} opiniones</p>}
@@ -50,9 +50,16 @@ const schema = {
     <div class="shell guide-body">
       <nav aria-label="Ruta de navegación"><a href="/">Fuente de Cibeles</a> / <a href="/cerca/">Lugares cercanos</a> / {place.name}</nav>
       <section>
+        <h2>Explora {place.name}</h2>
+        <p>{place.description}</p>
+        {Boolean(place.tips?.length) && <><h3>Consejos para la visita</h3>
+          <ul>{place.tips?.map(tip => <li>{tip}</li>)}</ul></>}
+        <h3>Lo que distingue al lugar</h3>
+        <ul>{place.highlights.map(item => <li>{item}</li>)}</ul>
+      </section>
+      <section>
         <h2>Sobre {place.name}</h2>
         <p><strong>Administración:</strong> {place.operator} · <a href={place.source}>Información de visita</a></p>
-        {place.about?.map(paragraph => <p>{paragraph}</p>)}
         <figure>
           <img src={place.image} alt={imageAlt} loading="lazy" decoding="async" />
           <figcaption><a href={place.photoSource}>{place.photoAuthor ?? place.photoCredit ?? 'Datos de la fotografía y autoría'}</a>{place.photoLicense && ` · ${place.photoLicense}`}</figcaption>
@@ -60,26 +67,32 @@ const schema = {
       </section>
       <section>
         <h2>Datos para la visita</h2>
-        <dl>
-          <dt>Dirección</dt><dd>{place.address}</dd>
-          <dt>Horario</dt><dd>{place.hours}</dd>
-          <dt>Entrada</dt><dd>{place.price}</dd>
-          <dt>Transporte</dt><dd>{place.transit}</dd>
-          {place.visitTime && <><dt>Tiempo de visita estimado</dt><dd>{place.visitTime}</dd></>}
-        </dl>
+        <table>
+          <tbody>
+            <tr><th scope="row">Dirección</th><td>{place.address}</td></tr>
+            <tr><th scope="row">Zona</th><td>{place.area}</td></tr>
+            <tr><th scope="row">Horario</th><td>{place.hours}</td></tr>
+            <tr><th scope="row">Entrada</th><td>{place.price}</td></tr>
+            {place.visitTime && <tr><th scope="row">Tiempo de visita estimado</th><td>{place.visitTime}</td></tr>}
+          </tbody>
+        </table>
+        <h3>Horario de apertura</h3>
+        <p>{place.hours}</p>
+        <h3>Boletos y precios</h3>
+        <p>{place.price} {place.ticketsUrl && <a href={place.ticketsUrl}>Comprar boletos oficiales</a>}</p>
+        <h3>Transporte</h3>
+        <p>{place.transit}</p>
       </section>
+      {Boolean(place.about?.length) && <section>
+        <h2>Historia, arquitectura y experiencia</h2>
+        {place.about?.map(paragraph => <p>{paragraph}</p>)}
+      </section>}
       <section>
-        <h2>Qué ver</h2>
-        <ul>{place.highlights.map(item => <li>{item}</li>)}</ul>
-        <h3>Cómo organizar el recorrido</h3>
+        <h2>Cómo organizar el recorrido</h2>
         <ol>{place.route.map(step => <li>{step}</li>)}</ol>
+        {Boolean(place.visitorNotes?.length) && <><h3>Antes de ir</h3>
+          <ul>{place.visitorNotes?.map(note => <li>{note}</li>)}</ul></>}
       </section>
-      {place.tips?.length && (
-        <section>
-          <h2>Consejos para la visita</h2>
-          <ul>{place.tips.map(tip => <li>{tip}</li>)}</ul>
-        </section>
-      )}
       <section>
         <h2>Desde dónde fotografiar</h2>
         <p>{place.photoTip}</p>
@@ -123,8 +136,11 @@ const schema = {
   figure { max-width: 700px; margin: 1.5rem 0 0; }
   img { display: block; width: 100%; height: auto; }
   figcaption { font-size: .85rem; margin-top: .6rem; overflow-wrap: anywhere; }
-  dt { font-weight: 700; }
-  dd { margin: 0 0 .75rem; }
+  table { width: 100%; border-collapse: collapse; overflow-wrap: anywhere; }
+  th, td { border-bottom: 1px solid var(--line); padding: .65rem .5rem; text-align: left; vertical-align: top; }
+  th { width: 30%; }
+  ol { list-style: decimal; padding-left: 1.5rem; }
+  section ul { list-style: disc; padding-left: 1.5rem; }
   li, details { padding: .35rem 0; }
   summary { cursor: pointer; }
   a { text-underline-offset: 3px; }

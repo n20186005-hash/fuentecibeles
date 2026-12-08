@@ -17,9 +17,10 @@
     "route": [
       "Llega por Florencia y observa la columna desde la esquina de Reforma.",
       "Si el acceso peatonal está habilitado, acércate al pedestal por los cruces señalizados para distinguir las alegorías.",
-      "Regresa a la banqueta de Reforma y sigue hacia la Diana Cazadora si quieres continuar el paseo."
+      "Regresa a la banqueta de Reforma y sigue hacia la Diana Cazadora si quieres continuar el paseo.",
+      "Si tienes tiempo, compara el pedestal desde el lado opuesto de Reforma usando los cruces habilitados."
     ],
-    "photoTip": "Desde la esquina de Florencia, encuadra el pedestal y la Victoria en vertical. Usa el zoom para aislar la corona y mantente en la banqueta.",
+    "photoTip": "Desde la esquina de Florencia, encuadra el pedestal y la Victoria en vertical. Usa el zoom para aislar la corona y mantente en la banqueta. Para aislar la Victoria, busca desde la misma esquina un fondo de cielo despejado.",
     "lodging": "La colonia Juárez permite enlazar a pie Cibeles y el Ángel. Busca una calle secundaria si prefieres descansar lejos del tránsito de Reforma.",
     "faq": [
       [
@@ -41,6 +42,14 @@
       [
         "¿Con qué otra glorieta puedo enlazar?",
         "Continúa hacia Chapultepec por Reforma para llegar a la Diana Cazadora."
+      ],
+      [
+        "¿Qué elementos se ven sin acceder al pedestal?",
+        "La columna, la figura dorada y las siluetas del conjunto escultórico se distinguen desde las esquinas de Reforma."
+      ],
+      [
+        "¿Cómo vuelvo a Cibeles desde el Ángel?",
+        "Toma Florencia hacia la colonia Juárez y usa el mapa para seguir desde allí hasta Plaza Villa de Madrid."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/el-angel-independencia/",
@@ -55,7 +64,22 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d155983-Reviews-El_Angel_de_la_Independencia-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
-    }
+    },
+    "tagline": "La Victoria Alada sobre el eje de Reforma",
+    "visitTime": "20 a 30 minutos",
+    "about": [
+      "La primera piedra se colocó en 1902. La inauguración de 1910 incorporó la columna de Antonio Rivas Mercado a las celebraciones del centenario de la Independencia.",
+      "Enrique Alciati realizó la Victoria Alada. La pieza cayó en el sismo de 1957 y se restauró; la cabeza original se conserva en el Archivo Histórico de la Ciudad de México."
+    ],
+    "tips": [
+      "Empieza en Florencia para ver la alineación de la colonia Juárez con la glorieta.",
+      "Si el cruce está cerrado, recorre las esquinas sin buscar atajos entre carriles.",
+      "Usa el Metrobús para regresar si un desfile interrumpe tu itinerario peatonal; revisa antes los avisos de la línea."
+    ],
+    "visitorNotes": [
+      "Durante marchas y celebraciones, las vallas pueden cambiar los recorridos peatonales.",
+      "Para una primera visita, dedica más tiempo a la base: las figuras se distinguen mejor que los detalles altos."
+    ]
   },
   {
     "slug": "diana-cazadora",
@@ -75,9 +99,10 @@
     "route": [
       "Llega al cruce de Sevilla con Reforma y localiza la figura desde la esquina.",
       "Observa el gesto de la arquera desde un lateral, siempre desde la banqueta.",
-      "Sigue por Reforma hacia la Estela de Luz para continuar a la Primera Sección del bosque."
+      "Sigue por Reforma hacia la Estela de Luz para continuar a la Primera Sección del bosque.",
+      "Antes de continuar, compara la figura con el perfil de los edificios desde otra esquina habilitada."
     ],
-    "photoTip": "Busca un fondo claro en un lateral de la glorieta para perfilar el arco y la figura. Utiliza una lente larga desde la banqueta.",
+    "photoTip": "Busca un fondo claro en un lateral de la glorieta para perfilar el arco y la figura. Utiliza una lente larga desde la banqueta. Para fotografiar la fuente completa, deja espacio debajo del pedestal y no cortes el extremo del arco.",
     "lodging": "La colonia Cuauhtémoc ofrece una base para recorrer las glorietas. Si también vas a cenar en Roma Norte, considera alojarte cerca de Sevilla.",
     "faq": [
       [
@@ -99,6 +124,14 @@
       [
         "¿Qué veo si sigo hacia el bosque?",
         "La Estela de Luz sobre el acceso a Chapultepec y, más adelante, los museos del corredor de Reforma."
+      ],
+      [
+        "¿Se ve el arco desde la esquina?",
+        "Sí. Desde un ángulo lateral se distingue mejor su separación respecto al cuerpo."
+      ],
+      [
+        "¿Puedo incluirla en un recorrido desde Cibeles?",
+        "Sí. Sigue Sevilla hacia Reforma y continúa hacia la Estela de Luz después de la parada."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/fountain-diana-huntress-cazadora/",
@@ -113,7 +146,22 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d7598334-Reviews-Fuente_de_la_Diana_Cazadora_Diana_the_Huntress_Fountain-Mexico_City_Central_Mexic.html"
-    }
+    },
+    "tagline": "Una arquera de bronce entre las torres de Reforma",
+    "visitTime": "15 a 25 minutos",
+    "about": [
+      "La escultura se fundió en un taller de la calle Obrero Mundial en 1942. Olaguíbel imprimió el movimiento de una flecha a punto de salir en la tensión de ambos brazos.",
+      "La obra sufrió daños con el sismo de 1957. En 1967 se retiró la prenda de bronce que se le había añadido, y una nueva fundición a partir del molde permitió conservar la figura en Reforma."
+    ],
+    "tips": [
+      "Antes de cruzar Sevilla, levanta la vista para ubicar la figura entre los edificios.",
+      "Planea la parada por la escultura y su pedestal; el paseo no depende de que funcionen los chorros.",
+      "Consulta el sentido de marcha del Metrobús antes de elegir plataforma."
+    ],
+    "visitorNotes": [
+      "La expresión del gesto se aprecia mejor de perfil.",
+      "En la misma caminata, la Diana permite comparar la escala de una fuente ornamental con la de la columna del Ángel."
+    ]
   },
   {
     "slug": "estela-de-luz",
@@ -133,9 +181,10 @@
     "route": [
       "Llega por Reforma y detente en la explanada para ver la torre completa.",
       "Localiza la entrada del Centro de Cultura Digital bajo el monumento y revisa las actividades de ese día.",
-      "Al salir, continúa al Bosque de Chapultepec o vuelve hacia la Diana por Reforma."
+      "Al salir, continúa al Bosque de Chapultepec o vuelve hacia la Diana por Reforma.",
+      "Si hay una función en tu horario, vuelve a la explanada al terminar para retomar la ruta de Reforma."
     ],
-    "photoTip": "Desde el extremo de la explanada, encuadra los dos planos de la torre y deja espacio alrededor de la punta. Al anochecer, apoya la cámara cuando la iluminación esté encendida.",
+    "photoTip": "Desde el extremo de la explanada, encuadra los dos planos de la torre y deja espacio alrededor de la punta. Al anochecer, apoya la cámara cuando la iluminación esté encendida. Si disparas desde la explanada, desplázate unos pasos de lado para evitar que la torre se confunda con un edificio del fondo.",
     "lodging": "Busca alojamiento en Juárez si vas a combinar una actividad vespertina del centro con Reforma. San Miguel Chapultepec encaja mejor si tu prioridad es el parque.",
     "faq": [
       [
@@ -157,6 +206,14 @@
       [
         "¿Qué hago después del paseo exterior?",
         "Entra al bosque o toma Reforma hacia la Diana. Si te interesa el arte moderno, sigue hacia el cruce con Gandhi."
+      ],
+      [
+        "¿Qué pasa si una función requiere registro?",
+        "Abre la ficha del evento y sigue ahí las instrucciones antes de desplazarte."
+      ],
+      [
+        "¿Puedo entrar a una exposición y después caminar al bosque?",
+        "Sí. Al salir del centro vuelve a la explanada y sigue la señalización hacia Chapultepec."
       ]
     ],
     "source": "https://centroculturadigital.mx/actividades",
@@ -171,7 +228,22 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d2618919-Reviews-or10-Trail_of_Light-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
-    }
+    },
+    "tagline": "Un monumento en superficie y cultura digital bajo la explanada",
+    "visitTime": "20 minutos al aire libre; añade el tiempo de tu actividad",
+    "about": [
+      "La Estela se construyó para conmemorar el bicentenario de la Independencia. Su perfil es visible desde el tramo de Reforma próximo a la entrada del bosque.",
+      "El Centro de Cultura Digital empezó a funcionar en 2012 en espacios bajo el monumento. Su programación emplea pantallas, sonido y tecnologías interactivas como parte de las obras."
+    ],
+    "tips": [
+      "Elige en la agenda una actividad con fecha y sede antes de bajar a las salas.",
+      "Deja tiempo para encontrar la entrada si llegas justo para una función.",
+      "Si llevas un grupo, fija la explanada como punto de encuentro por encima de las salas."
+    ],
+    "visitorNotes": [
+      "Algunos montajes usan penumbra para destacar la luz y las pantallas.",
+      "Si vas solo a ver el monumento, puedes seguir al bosque sin entrar al centro."
+    ]
   },
   {
     "slug": "museo-de-arte-moderno",
@@ -191,9 +263,10 @@
     "route": [
       "Revisa en la entrada qué salas están abiertas y elige una exposición para empezar.",
       "Sal al jardín y observa una misma escultura desde varios ángulos.",
-      "Reserva la última parte de la visita para la exposición temporal que más te interese."
+      "Reserva la última parte de la visita para la exposición temporal que más te interese.",
+      "Al volver del jardín, mira desde la escalinata cómo la iluminación cenital cambia la percepción del vestíbulo."
     ],
-    "photoTip": "Busca en el jardín el punto donde las curvas del edificio se recortan detrás de las esculturas. Dentro de las salas sigue las indicaciones de fotografía.",
+    "photoTip": "Busca en el jardín el punto donde las curvas del edificio se recortan detrás de las esculturas. Dentro de las salas sigue las indicaciones de fotografía. Incluye un tramo de sendero en el encuadre para mostrar la relación de la escultura con el jardín.",
     "lodging": "San Miguel Chapultepec es práctico para dedicar la mañana al bosque; Juárez sirve si quieres volver a recorrer Reforma hacia la Fuente de Cibeles.",
     "faq": [
       [
@@ -215,6 +288,14 @@
       [
         "¿Puedo combinarlo con el Museo Tamayo?",
         "Sí. Los dos recintos están junto a Reforma y Gandhi; cada museo tiene su propio programa y boleto."
+      ],
+      [
+        "¿Está siempre expuesta una obra determinada?",
+        "No. El museo alterna obras de su acervo con muestras temporales."
+      ],
+      [
+        "¿Cómo enlazo con Cibeles después de la visita?",
+        "Sal a Reforma y vuelve hacia la Diana; desde allí puedes tomar Sevilla en dirección a Roma Norte."
       ]
     ],
     "source": "https://sic.gob.mx/ficha.php?table=museo&table_id=658",
@@ -229,7 +310,22 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152534-Reviews-Museum_of_Modern_Art_Museo_de_Arte_Moderno-Mexico_City_Central_Mexico_and_Gulf_Coa.html"
-    }
+    },
+    "tagline": "Pintura mexicana del siglo XX y escultura entre árboles",
+    "visitTime": "Una hora y media a dos horas",
+    "about": [
+      "Desde su apertura en 1964, el recinto ha reunido obras que permiten seguir los cambios de la pintura mexicana, desde autores asociados con la Escuela Mexicana hasta propuestas de la Generación de la Ruptura.",
+      "Además de las salas de exposición, el recinto integra una galería y un centro de documentación. El jardín extiende el recorrido al exterior con esculturas que se pueden observar desde distintos lados."
+    ],
+    "tips": [
+      "Escoge una sala principal antes de caminar por todo el edificio.",
+      "Intercala el jardín entre dos exposiciones si necesitas una pausa.",
+      "Consulta la cartelera si tu objetivo es una pieza en particular, como Las dos Fridas."
+    ],
+    "visitorNotes": [
+      "El jardín es parte del recorrido del museo; calcula tiempo para ambas áreas.",
+      "Los domingos tienen entrada libre. Si quieres ir con calma, contempla una mañana entre semana."
+    ]
   },
   {
     "slug": "museo-tamayo",
@@ -249,9 +345,10 @@
     "route": [
       "Acércate por Reforma y detente antes de la puerta para mirar los volúmenes escalonados.",
       "Consulta la programación en taquilla y empieza por la exposición principal.",
-      "Recorre las salas restantes o sigue al Museo Nacional de Antropología por Reforma."
+      "Recorre las salas restantes o sigue al Museo Nacional de Antropología por Reforma.",
+      "Antes de irte, vuelve a mirar la fachada desde el camino por el que llegaste."
     ],
-    "photoTip": "Aléjate unos pasos de la entrada para incluir los planos de concreto y el arbolado en el mismo encuadre.",
+    "photoTip": "Aléjate unos pasos de la entrada para incluir los planos de concreto y el arbolado en el mismo encuadre. Encuadra en diagonal para mostrar cómo los planos de concreto se superponen.",
     "lodging": "Polanco y Chapultepec ofrecen opciones si tu itinerario incluye este museo y Antropología. Juárez funciona para un recorrido más largo por Reforma.",
     "faq": [
       [
@@ -273,6 +370,14 @@
       [
         "¿Encontraré siempre las mismas obras?",
         "El montaje cambia con las exposiciones. Consulta la cartelera si te interesa una obra o artista en particular."
+      ],
+      [
+        "¿Hay estacionamiento?",
+        "El museo publica horario y tarifa para auto y moto en su ficha de visita."
+      ],
+      [
+        "¿Cómo sé si mi exposición abre ese día?",
+        "Revisa en la página del museo las fechas y avisos de montaje antes de salir."
       ]
     ],
     "source": "https://www.museotamayo.org/visita",
@@ -287,7 +392,22 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com/Attraction_Review-g150800-d152535-Reviews-Museo_Tamayo-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
-    }
+    },
+    "tagline": "Arte contemporáneo internacional en el bosque",
+    "visitTime": "Una hora y media a dos horas",
+    "about": [
+      "El proyecto del museo nació del interés de Rufino Tamayo y Olga Flores por acercar el arte internacional al público mexicano. Abrió en 1981 y se integró en 1986 a la red de museos del INBAL.",
+      "Teodoro González de León y Abraham Zabludovsky diseñaron el edificio. Desde el exterior pueden leerse los escalonamientos del concreto antes de pasar a las salas."
+    ],
+    "tips": [
+      "Revisa cuándo termina cada muestra antes de escoger fecha.",
+      "Si vas a comparar la arquitectura con la del MAM, deja un margen para observar ambos exteriores.",
+      "Lleva la credencial correspondiente si aprovecharás una exención."
+    ],
+    "visitorNotes": [
+      "En una primera visita, dale un momento al exterior antes de elegir sala.",
+      "El Metrobús en Gandhi evita el tramo más largo a pie desde el Metro."
+    ]
   },
   {
     "slug": "castillo-de-chapultepec",
@@ -307,9 +427,10 @@
     "route": [
       "Comienza temprano y reserva tiempo para subir la pendiente hasta la entrada.",
       "Elige primero las salas históricas o el Alcázar: ambos sectores merecen una pausa propia.",
-      "Termina en las terrazas y el jardín antes de bajar al bosque."
+      "Termina en las terrazas y el jardín antes de bajar al bosque.",
+      "Al terminar, baja por el camino señalizado y guarda tiempo para salir del bosque antes de tu siguiente reserva."
     ],
-    "photoTip": "Desde la terraza, usa la balaustrada como primer plano y busca el eje de Reforma entre los árboles. Dentro del museo, evita el flash.",
+    "photoTip": "Desde la terraza, usa la balaustrada como primer plano y busca el eje de Reforma entre los árboles. Dentro del museo, evita el flash. Para que la vista tenga profundidad, deja la balaustrada baja en el encuadre y conserva parte del bosque alrededor del eje de Reforma.",
     "lodging": "San Miguel Chapultepec es una base adecuada para llegar temprano a la subida. Roma Norte te permite volver a Cibeles después de la visita.",
     "faq": [
       [
@@ -331,6 +452,14 @@
       [
         "¿Dónde compro la entrada?",
         "La ficha del INAH enlaza a la compra de boletos en línea y explica tarifas y exenciones."
+      ],
+      [
+        "¿Puedo pasar con comida?",
+        "El reglamento del INAH indica que no se permite introducir alimentos."
+      ],
+      [
+        "¿Dónde puedo dejar una bolsa?",
+        "El INAH incluye guardarropa entre los servicios del museo; consulta qué objetos admite antes de llevarlos."
       ]
     ],
     "source": "https://lugares.inah.gob.mx/es/node/4961",
@@ -345,7 +474,22 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d183986-Reviews-Chapultepec_Castle-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
-    }
+    },
+    "tagline": "Salas de historia y terrazas sobre el cerro",
+    "visitTime": "Dos a tres horas, incluida la subida",
+    "about": [
+      "El virrey Bernardo de Gálvez ordenó construir una casa de descanso en el cerro a finales del siglo XVIII. El Castillo se adaptó después al Colegio Militar y a las residencias imperial y presidencial.",
+      "El decreto de 1939 dispuso que el edificio albergara el Museo Nacional de Historia. Las antiguas salas del Colegio Militar conservan colecciones históricas y el Alcázar muestra los espacios de las residencias."
+    ],
+    "tips": [
+      "Lleva calzado cómodo para la pendiente entre el bosque y la taquilla.",
+      "Antes de subir, revisa las reglas del INAH sobre alimentos, cámaras y equipaje.",
+      "Si vas con poco tiempo, elige entre dedicarlo al Alcázar o a las salas históricas."
+    ],
+    "visitorNotes": [
+      "La subida forma parte del tiempo de visita y el regreso es por el cerro.",
+      "El INAH aplica una cuota a la cámara profesional; la fotografía con flash está prohibida."
+    ]
   },
   {
     "slug": "museo-nacional-de-antropologia",
@@ -365,9 +509,10 @@
     "route": [
       "Cruza la explanada y haz una primera parada en el patio central.",
       "Consulta el plano y empieza por la sala Mexica si quieres dedicar tiempo a la Piedra del Sol.",
-      "Elige otra región, como la maya, o sube a las salas etnográficas antes de volver al patio."
+      "Elige otra región, como la maya, o sube a las salas etnográficas antes de volver al patio.",
+      "Antes de salir, identifica en el plano una sala que quieras retomar en otra visita."
     ],
-    "photoTip": "Para un encuadre amplio del Paraguas, retrocede hacia un borde del patio y deja visible la escala de la columna. En las salas, fotografía sin flash.",
+    "photoTip": "Para un encuadre amplio del Paraguas, retrocede hacia un borde del patio y deja visible la escala de la columna. En las salas, fotografía sin flash. Si quieres mostrar la caída de agua y el techo en una misma toma, encuadra desde un borde del patio sin bloquear el paso.",
     "lodging": "Polanco reduce los desplazamientos si quieres pasar varias horas en el museo. Una base en Roma o Juárez permite alternar el corredor museístico con un paseo de barrio.",
     "faq": [
       [
@@ -389,6 +534,14 @@
       [
         "¿Cuánto tiempo reservo si quiero empezar por la sala Mexica?",
         "Dedica dos o tres horas si quieres añadir el patio y otra sala. Reserva más tiempo si también visitarás la planta de etnografía."
+      ],
+      [
+        "¿Hay guardarropa?",
+        "Sí. El INAH lo incluye entre sus servicios; revisa en el acceso qué objetos puedes dejar."
+      ],
+      [
+        "¿Puedo hacer fotos con flash?",
+        "No. El INAH prohíbe el flash y publica una cuota para cámara profesional."
       ]
     ],
     "source": "https://mna.inah.gob.mx/informacion_general.php",
@@ -403,7 +556,22 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com/Attraction_Review-g150800-d153711-Reviews-Museo_Nacional_de_Antropologia-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
-    }
+    },
+    "tagline": "La Piedra del Sol y las salas alrededor del Paraguas",
+    "visitTime": "Dos a cuatro horas",
+    "about": [
+      "El proyecto actual se levantó entre 1963 y 1964 bajo la dirección de Pedro Ramírez Vázquez. El patio articula los accesos y permite retomar el recorrido sin regresar por todas las galerías.",
+      "La Piedra del Sol se descubrió en 1790 junto a la Catedral Metropolitana. Hoy la sala Mexica permite verla junto a otras piezas del mismo horizonte cultural."
+    ],
+    "tips": [
+      "Decide antes si das prioridad a las salas arqueológicas o a la planta de etnografía.",
+      "Solicita la visita guiada al llegar si tu horario tiene flexibilidad y hay guía disponible.",
+      "Lleva identificación si vas a usar la tarifa para nacionales o residentes extranjeros."
+    ],
+    "visitorNotes": [
+      "Conviene elegir menos salas para leer sus piezas con tiempo.",
+      "Si vas a entrar por el patio varias veces, úsalo también como referencia para reunirte con tu grupo."
+    ]
   },
   {
     "slug": "carcamo-de-dolores",
@@ -423,9 +591,10 @@
     "route": [
       "Llega a la explanada y recorre su borde para identificar el rostro de Tláloc.",
       "Entra al edificio para ver el mural y su relación con el espacio hidráulico.",
-      "Después continúa por la Segunda Sección hacia el Museo de Historia Natural si quieres ampliar la visita."
+      "Después continúa por la Segunda Sección hacia el Museo de Historia Natural si quieres ampliar la visita.",
+      "Vuelve a la plaza tras el mural y observa la posición del edificio respecto a la fuente."
     ],
-    "photoTip": "Busca un punto lateral que abarque la Fuente de Tláloc y la fachada; desde la parte baja de la plaza verás el conjunto en perspectiva. Sigue las indicaciones para fotos dentro.",
+    "photoTip": "Busca un punto lateral que abarque la Fuente de Tláloc y la fachada; desde la parte baja de la plaza verás el conjunto en perspectiva. Sigue las indicaciones para fotos dentro. Desde un lateral, deja visible parte del relieve de Tláloc en primer plano para mostrar la escala del edificio.",
     "lodging": "Si combinas las dos secciones del bosque en días distintos, San Miguel Chapultepec facilita organizar los traslados a primera hora.",
     "faq": [
       [
@@ -447,6 +616,14 @@
       [
         "¿Con qué museo puedo combinar esta parada?",
         "El Museo de Historia Natural y Cultura Ambiental también está en la Segunda Sección."
+      ],
+      [
+        "¿Qué veo primero si llego desde avenida Rodolfo Neri Vela?",
+        "Comienza en la explanada y localiza la Fuente de Tláloc antes de pasar al interior."
+      ],
+      [
+        "¿Dónde compruebo el acceso si voy en festivo?",
+        "Consulta la ficha turística o la cartelera del Museo de Historia Natural y Cultura Ambiental."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/carcamo-museum/",
@@ -461,6 +638,21 @@
       "date": "2026-12-08",
       "platform": "Tripadvisor",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d10068666-Reviews-Museo_del_Carcamo_de_Dolores-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
-    }
+    },
+    "tagline": "Diego Rivera y el agua del Sistema Lerma",
+    "visitTime": "45 minutos a una hora",
+    "about": [
+      "El recinto de Ricardo Rivas se construyó para conmemorar la culminación de las obras hidráulicas del Sistema Lerma. En 1951 el conjunto empezó a funcionar como parte de la infraestructura de abastecimiento.",
+      "Diego Rivera creó dos obras con miradas distintas sobre el agua. En la plaza representó a Tláloc y en el interior pintó su interpretación del origen de la vida."
+    ],
+    "tips": [
+      "Busca en el mapa la Segunda Sección antes de emprender el traslado.",
+      "Empieza por la plaza para entender cómo se relacionan la fuente y el edificio.",
+      "Deja un margen entre esta visita y una reserva en la Primera Sección del bosque."
+    ],
+    "visitorNotes": [
+      "Los dos trabajos de Rivera se aprecian a ritmos diferentes: rodea la fuente y dedica otra pausa al mural.",
+      "El edificio y la fuente se entienden mejor juntos que en un encuadre cerrado del rostro de Tláloc."
+    ]
   }
 ]

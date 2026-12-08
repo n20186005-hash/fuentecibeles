@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 export const prerender = true;
 const title = 'MODO en Roma Norte: entrada en Colima 145 y cómo llegar';
-const description = 'Localiza el MODO, Museo del Objeto del Objeto, en Colima 145: acceso por la calle, estaciones próximas, exposiciones temporales y qué comprobar antes de ir.';
+const description = 'Localiza el MODO, Museo del Objeto del Objeto, en Colima 145: exposiciones temporales, horario, boletos y cómo llegar desde el Metro o la Fuente de Cibeles.';
 const mapUrl = 'https://www.google.com/maps?cid=1479671835342595690';
 const schema = {
   '@context': 'https://schema.org', '@type': 'WebPage',
@@ -28,15 +28,27 @@ const schema = {
     </header>
     <div class="shell modo-body">
       <p><a href="/">Fuente de Cibeles</a> / <a href="/cerca/">Lugares cercanos</a> / MODO</p>
+      <section aria-labelledby="explora">
+        <h2 id="explora">Explora el MODO</h2>
+        <p>Entra por Colima 145 y dedica la primera vuelta a descubrir cómo la exposición reúne objetos de distintas épocas. Compara un empaque, un anuncio o un utensilio con algo que uses hoy para ver cómo han cambiado los hábitos y el diseño.</p>
+        <h3>Consejos para la visita</h3>
+        <ul><li>Elige la fecha según la exposición que aparece en cartelera y reserva alrededor de una hora para las salas.</li><li>Antes de entrar, observa la casa Art Nouveau desde la banqueta de Colima. Contrasta la fachada de 1906 con los objetos cotidianos que verás dentro.</li></ul>
+      </section>
+      <section aria-labelledby="sobre">
+        <h2 id="sobre">Sobre el Museo del Objeto del Objeto</h2>
+        <p>El MODO gestiona el museo y organiza sus exposiciones temporales. Su sede de Roma Norte conserva una casa de 1906 y reúne objetos que cuentan cómo ha cambiado la vida cotidiana en México.</p>
+      </section>
       <section aria-labelledby="datos">
         <h2 id="datos">Datos para la visita</h2>
-        <dl>
-          <dt>Administración</dt><dd>Museo del Objeto del Objeto (MODO)</dd>
-          <dt>Dirección</dt><dd>Colima 145, Roma Norte, Cuauhtémoc, 06700 Ciudad de México</dd>
-          <dt>Horario</dt><dd>Martes a domingo, 10:00–18:00, según la página de visita del museo.</dd>
-          <dt>Entrada</dt><dd>General: 80 MXN. Estudiantes, maestros, INAPAM y vecinos de la Roma con INE: 40 MXN. Menores de 12 años: entrada gratuita.</dd>
-          <dt>Transporte</dt><dd>Metro Insurgentes (Línea 1) o Metrobús Durango y Álvaro Obregón (Línea 1).</dd>
-        </dl>
+        <table><tbody>
+          <tr><th scope="row">Administración</th><td>Museo del Objeto del Objeto (MODO)</td></tr>
+          <tr><th scope="row">Dirección</th><td>Colima 145, Roma Norte, Cuauhtémoc, 06700 Ciudad de México</td></tr>
+          <tr><th scope="row">Horario</th><td>Martes a domingo, 10:00–18:00</td></tr>
+          <tr><th scope="row">Entrada</th><td>General: 80 MXN. Estudiantes, maestros, INAPAM y vecinos de la Roma con INE: 40 MXN. Menores de 12 años: entrada gratuita.</td></tr>
+          <tr><th scope="row">Transporte</th><td>Metro Insurgentes (Línea 1) o Metrobús Durango y Álvaro Obregón (Línea 1).</td></tr>
+        </tbody></table>
+        <h3>Horario y boletos</h3>
+        <p>El museo abre de martes a domingo de 10:00 a 18:00. Consulta la <a href="https://elmodo.mx/ubicacion/">página del MODO</a> para las tarifas y condiciones de entrada.</p>
       </section>
       <figure class="modo-photo">
         <img src="/images/modo-fachada-2016.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Fachada del MODO en Roma Norte, con una bandera morada del museo, fotografiada en 2016" />
@@ -52,8 +64,8 @@ const schema = {
         <p><a href="https://elmodo.mx/el-museo/">El museo: proyecto, edificio y exposiciones</a>.</p>
       </section>
       <section aria-labelledby="transporte"><h2 id="transporte">Estaciones y último tramo</h2>
-        <p>La página de visita del MODO señala <strong>Insurgentes, Línea 1 del Metro</strong>, y las estaciones <strong>Durango o Álvaro Obregón, Línea 1 del Metrobús</strong>. Son referencias para comparar tu ruta, no una promesa de servicio: comprueba avisos, sentido y salida antes de viajar.</p>
-        <p>Si sales de Cibeles, fija primero Plaza Villa de Madrid como origen y Colima 145 como destino en el mapa. Revisa el itinerario peatonal y los cruces que te propone. Decide si haces primero la plaza o el museo según la exposición y el acceso confirmado; no hay un tiempo de caminata garantizado.</p>
+        <p>La página de visita del MODO señala <strong>Insurgentes, Línea 1 del Metro</strong>, y las estaciones <strong>Durango o Álvaro Obregón, Línea 1 del Metrobús</strong>. Desde el Metrobús, sigue hacia Colima y busca el número 145 en la Roma Norte.</p>
+        <p>Si sales de Cibeles, fija primero Plaza Villa de Madrid como origen y Colima 145 como destino en el mapa. Revisa el itinerario peatonal y los cruces que te propone. Si quieres recorrer las salas con calma, visita el museo antes de volver a la glorieta.</p>
       </section>
       <section aria-labelledby="condiciones"><h2 id="condiciones">Antes de entrar</h2>
         <p>Consulta la <a href="https://elmodo.mx/ubicacion/">página oficial de visita</a> para confirmar apertura, tarifa aplicable y condiciones de la exposición. Consulta también la exposición en cartelera para elegir la fecha de tu visita.</p>
@@ -61,7 +73,13 @@ const schema = {
       </section>
       <section aria-labelledby="plan"><h2 id="plan">Un plan sencillo desde Cibeles</h2>
         <ol><li>Revisa la exposición y las condiciones publicadas por el MODO.</li><li>Compara el traslado desde tu punto de salida hasta Colima 145.</li><li>Al llegar, verifica en la puerta las condiciones para entrar a las salas.</li><li>Si combinas ambas paradas, vuelve a la <a href="/#visita">guía de visita de la Fuente de Cibeles</a> para planear la parte de la plaza.</li></ol>
-        <p>Para explorar el tema antes del viaje, la ficha del MODO en Google Arts &amp; Culture permite consultar piezas y relatos digitales. Esa consulta ayuda a elegir según tus intereses; no confirma qué objetos estarán en exhibición física.</p>
+        <p>Para explorar el tema antes del viaje, la ficha del MODO en Google Arts &amp; Culture permite consultar piezas y relatos digitales. Úsala para elegir temas que te interesen y consulta la cartelera para saber qué se exhibe en las salas.</p>
+      </section>
+      <section aria-labelledby="fotos">
+        <h2 id="fotos">Desde dónde fotografiar</h2>
+        <p>En Colima, busca una vista oblicua desde la banqueta que deje ver la entrada y la altura de la fachada. Dentro de las salas, sigue las indicaciones de la exposición para fotografiar.</p>
+        <h3>Dónde alojarse</h3>
+        <p>Roma Norte te permite ir a pie al museo, a la Plaza Río de Janeiro y a la Fuente de Cibeles. Si llegas de otra zona, elige alojamiento cerca de las líneas que pasan por Insurgentes o Durango.</p>
       </section>
       <section aria-labelledby="opiniones">
         <h2 id="opiniones">Opiniones de visitantes</h2>
@@ -75,6 +93,13 @@ const schema = {
         <details><summary>¿El museo tiene elevador?</summary><p>El edificio histórico carece de elevador para sillas de ruedas. Pregunta al museo por las salas a las que puedes acceder.</p></details>
         <details><summary>¿Los niños pagan boleto?</summary><p>La página del museo anuncia entrada gratuita a menores de 12 años.</p></details>
         <details><summary>¿Dónde puedo mirar piezas desde casa?</summary><p>La ficha del museo en Google Arts &amp; Culture reúne objetos y recorridos digitales.</p></details>
+        <details><summary>¿Hay estacionamiento propio?</summary><p>El museo carece de estacionamiento propio. El Metro Insurgentes y el Metrobús de la Línea 1 son alternativas para el último tramo.</p></details>
+        <details><summary>¿Puedo combinarlo con otra visita a pie?</summary><p>Sí. Después de las salas, camina por Colima hacia <a href="/cerca/plaza-rio-de-janeiro/">Plaza Río de Janeiro</a> o vuelve hacia <a href="/">Fuente de Cibeles</a>.</p></details>
+      </section>
+      <section aria-labelledby="llegada">
+        <h2 id="llegada">Cómo llegar al MODO</h2>
+        <address>Colima 145, Roma Norte, Cuauhtémoc, 06700 Ciudad de México</address>
+        <p><a href={mapUrl}>Ver el MODO en Google Maps</a></p>
       </section>
     </div>
   </article>
@@ -89,8 +114,12 @@ const schema = {
   .modo-photo { max-width: 580px; margin: 2rem auto; }
   .modo-photo img { width: 100%; height: auto; object-fit: contain; }
   .modo-photo figcaption { margin-top: .8rem; font-size: .82rem; line-height: 1.6; overflow-wrap: anywhere; }
-  dt { font-weight: 700; }
-  dd { margin: 0 0 .7rem; }
+  table { width: 100%; border-collapse: collapse; overflow-wrap: anywhere; }
+  th, td { border-bottom: 1px solid var(--line); padding: .65rem .5rem; text-align: left; vertical-align: top; }
+  th { width: 30%; }
+  ul { list-style: disc; padding-left: 1.5rem; }
+  ol { list-style: decimal; padding-left: 1.5rem; }
+  section > p + p { margin-top: .8rem; }
   details { padding: .35rem 0; }
   summary { cursor: pointer; }
   li { padding: .4rem 0; }

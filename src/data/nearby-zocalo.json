@@ -82,7 +82,12 @@
       "Si hay un acto y el centro está cerrado, recorre el borde que siga habilitado. Para volver a Roma Norte, ten a mano la alternativa de Metro Allende."
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Z%C3%B3calo%20de%20la%20Ciudad%20de%20M%C3%A9xico%2C%20Plaza%20de%20la%20Constituci%C3%B3n%20s%2Fn%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006000%20Ciudad%20de%20M%C3%A9xico",
-    "visitTime": "25–40 minutos para recorrer el perímetro. Las entradas a la Catedral y al Templo Mayor se planifican por separado."
+    "visitTime": "25–40 minutos para recorrer el perímetro. Las entradas a la Catedral y al Templo Mayor se planifican por separado.",
+    "tagline": "La plaza cívica entre la Catedral y el Palacio Nacional",
+    "visitorNotes": [
+      "Si hay un acto en la explanada, sigue el circuito peatonal del perímetro.",
+      "Para continuar al Templo Mayor, toma el borde norte y rodea la Catedral hacia Seminario."
+    ]
   },
   {
     "slug": "catedral-metropolitana",
@@ -167,7 +172,12 @@
       "Durante una celebración, deja libres el pasillo central y los accesos a las capillas. Para un grupo o para evitar escaleras, habla con la Oficina de Turismo antes de reservar las criptas."
     ],
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=Catedral%20Metropolitana%20de%20la%20Ciudad%20de%20M%C3%A9xico%2C%20Plaza%20de%20la%20Constituci%C3%B3n%20s%2Fn%2C%20lado%20norte%20del%20Z%C3%B3calo%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006000%20Ciudad%20de%20M%C3%A9xico",
-    "visitTime": "30–45 minutos para la fachada y una visita breve. Reserva 90 minutos si eliges el recorrido completo."
+    "visitTime": "30–45 minutos para la fachada y una visita breve. Reserva 90 minutos si eliges el recorrido completo.",
+    "tagline": "Portadas de cantera, órganos monumentales y capillas en el Zócalo",
+    "visitorNotes": [
+      "Durante las celebraciones, mantén el silencio y deja libres los pasillos.",
+      "Si el acceso turístico está pausado por el culto, aprovecha para mirar la fachada desde la plaza."
+    ]
   },
   {
     "slug": "templo-mayor",
@@ -255,6 +265,11 @@
       "Lleva calzado cómodo y usa los andadores señalizados. Consulta en taquilla el recorrido disponible si prefieres evitar escaleras o tramos con desniveles.",
       "El INAH indica que no se ingresan alimentos ni mascotas; consulta los servicios de guardarropa y audioguía al llegar."
     ],
-    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Templo%20Mayor%20y%20su%20museo%20de%20sitio%2C%20Seminario%208%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006060%20Ciudad%20de%20M%C3%A9xico"
+    "mapUrl": "https://www.google.com/maps/search/?api=1&query=Templo%20Mayor%20y%20su%20museo%20de%20sitio%2C%20Seminario%208%2C%20Centro%20Hist%C3%B3rico%2C%20Cuauht%C3%A9moc%2C%2006060%20Ciudad%20de%20M%C3%A9xico",
+    "tagline": "De los andadores de Tenochtitlan a los monolitos del museo",
+    "visitorNotes": [
+      "Lleva protección solar para los andadores al aire libre.",
+      "Haz las fotos sin flash y sigue la señalización en los pasos junto a los vestigios."
+    ]
   }
 ]

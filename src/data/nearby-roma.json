@@ -16,10 +16,11 @@
     ],
     "route": [
       "Entra por Durango desde la glorieta de Cibeles.",
+      "Rodea el jardín desde Durango hasta Orizaba y observa el remate de la Casa de las Brujas.",
       "Rodea la fuente por los senderos para ver el David de frente y de perfil.",
       "Asómate al perímetro de Orizaba y continúa hacia la Casa Universitaria del Libro si buscas otra parada arquitectónica."
     ],
-    "photoTip": "Desde el sendero, usa las ramas como marco del David. Cambia al borde de Durango para hacer una segunda toma con las fachadas.",
+    "photoTip": "Desde el sendero, usa las ramas como marco del David. Cambia al borde de Durango para hacer una segunda toma con las fachadas. Incluye parte de la arboleda para mostrar la escala del David.",
     "lodging": "Roma Norte permite hacer el circuito a pie. Para sumar museos de Juárez, compara alojamientos entre Orizaba y la estación Insurgentes.",
     "faq": [
       [
@@ -41,6 +42,14 @@
       [
         "¿Cómo continúo a otra plaza?",
         "Camina hacia el sur por Orizaba, cruza Álvaro Obregón y sigue hasta Plaza Luis Cabrera."
+      ],
+      [
+        "¿Qué puedo ver con la fuente apagada?",
+        "Rodea la escultura y recorre las casas del perímetro."
+      ],
+      [
+        "¿Dónde está la Casa de las Brujas?",
+        "Frente al jardín, donde sobresale por su remate angular."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/plaza-rio-de-janeiro/",
@@ -54,7 +63,22 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g3191759-d12415468-Reviews-Plaza_Rio_de_Janeiro-Ciudad_Cuauhtemoc_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "El David y las fachadas de Orizaba",
+    "visitTime": "20–30 minutos",
+    "about": [
+      "El jardín se trazó a comienzos del siglo XX con el nombre de Parque Roma. Después se conoció como Parque Orizaba, por la calle que cruza el barrio de norte a sur.",
+      "La Alcaldía Cuauhtémoc rehabilitó la plaza en 2026 y restauró el David. La altura de su pedestal se distingue mejor al confrontarla con las fachadas del perímetro."
+    ],
+    "tips": [
+      "Empieza por Durango para encontrar el eje de la fuente.",
+      "Busca el remate angular de la Casa de las Brujas.",
+      "Para seguir a CASUL, sal por Orizaba hacia Puebla."
+    ],
+    "visitorNotes": [
+      "Deja libre el paso en torno a la fuente.",
+      "Las fachadas se aprecian desde la calle."
+    ]
   },
   {
     "slug": "casa-lamm",
@@ -73,10 +97,11 @@
     ],
     "route": [
       "Localiza el acceso de Álvaro Obregón 99 y haz una primera lectura de la fachada desde la banqueta.",
+      "Rodea la esquina de Orizaba para distinguir los dos alzados.",
       "Entra a la galería si coincide tu visita con una muestra abierta. Deja espacio en tu recorrido para la sala que más te interese.",
       "Al salir, toma Orizaba hacia Plaza Río de Janeiro o sigue el camellón de Álvaro Obregón."
     ],
-    "photoTip": "Desde la acera busca un encuadre que reúna la fachada completa y parte del arbolado. En las salas, sigue las indicaciones de fotografía de la exposición.",
+    "photoTip": "Desde la acera busca un encuadre que reúna la fachada completa y parte del arbolado. En las salas, sigue las indicaciones de fotografía de la exposición. Desde la acera de Orizaba puedes encuadrar la esquina sin cortar el remate.",
     "lodging": "Busca alojamiento en Roma Norte cerca de Álvaro Obregón si vas a recorrer varias galerías entre semana.",
     "faq": [
       [
@@ -98,6 +123,14 @@
       [
         "¿Con qué parada puedo combinarla?",
         "Plaza Río de Janeiro queda hacia el norte por Orizaba."
+      ],
+      [
+        "¿Qué detalle puedo buscar?",
+        "La ventana veneciana y los remates del pretil."
+      ],
+      [
+        "¿Qué hago si la galería está cerrada?",
+        "Recorre el camellón de Álvaro Obregón y regresa a la hora de apertura."
       ]
     ],
     "source": "https://sic.gob.mx/ficha.php?table=galeria&table_id=144",
@@ -111,7 +144,22 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d3949632-Reviews-Casa_Lamm_Centro_de_Cultura-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Una residencia convertida en galería",
+    "visitTime": "20–35 minutos",
+    "about": [
+      "La casa se construyó en 1911 en la esquina de Álvaro Obregón y Orizaba. Su fachada residencial incorpora referencias europeas, entre ellas una ventana veneciana y columnas de inspiración clásica.",
+      "El centro cultural reutilizó las proporciones de la vivienda para exhibir arte y enseñar. Al entrar, observa la transición entre el frente residencial, el jardín y las salas."
+    ],
+    "tips": [
+      "Consulta la cartelera antes de elegir el día.",
+      "Compara los dos frentes de la esquina.",
+      "Si tienes mesa en el restaurante, ajusta tu llegada al horario propio de la galería."
+    ],
+    "visitorNotes": [
+      "Deja libre el acceso al observar los remates.",
+      "Consigue permiso si quieres fotografiar una pieza."
+    ]
   },
   {
     "slug": "casa-universitaria-del-libro",
@@ -130,10 +178,11 @@
     ],
     "route": [
       "Llega a la esquina de Orizaba y Puebla y observa la entrada antes de cruzar.",
+      "Antes de cruzar la puerta, mira la reja desde los dos frentes.",
       "Entra a la librería o dirígete a la actividad que elegiste en la cartelera.",
       "Regresa por Orizaba hacia Plaza Río de Janeiro para ver otra parte de la arquitectura de la Roma."
     ],
-    "photoTip": "Haz la toma principal de frente al arco de Orizaba. Desde Puebla conseguirás otra perspectiva de la casa de esquina.",
+    "photoTip": "Haz la toma principal de frente al arco de Orizaba. Desde Puebla conseguirás otra perspectiva de la casa de esquina. Enmarca el arco con la reja y espera a que se despeje la entrada.",
     "lodging": "Para volver caminando después de una presentación, compara alojamiento cerca de Orizaba y Puebla o en torno a Insurgentes.",
     "faq": [
       [
@@ -155,13 +204,36 @@
       [
         "¿Qué esquina debo poner en el mapa?",
         "Orizaba 24, esquina Puebla, en Roma Norte."
+      ],
+      [
+        "¿Qué se ve desde la banqueta?",
+        "La reja, la piedra labrada y el arco de ingreso."
+      ],
+      [
+        "¿Qué otra visita queda cerca?",
+        "La iglesia de la Sagrada Familia, en Puebla 144."
       ]
     ],
     "source": "https://casul.unam.mx/contacto/ubicacion/",
     "photoCredit": "Katia Flores Torres",
     "image": "/images/nearby/casa-universitaria-del-libro.webp",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_y_entrada_principal_de_la_Casa_Universitaria_del_Libro_de_la_UNAM.jpg",
-    "photoLicense": "CC BY-SA 4.0"
+    "photoLicense": "CC BY-SA 4.0",
+    "tagline": "Libros y encuentros en una casa de Orizaba",
+    "visitTime": "20–30 minutos, más la duración de la actividad elegida",
+    "about": [
+      "El ingeniero Manuel Gorozpe terminó la casona en 1925. La piedra labrada, la reja de hierro y el arco del ingreso muestran el cuidado con que se construyó la residencia.",
+      "La casa fue sede del Centro Asturiano antes de que se cediera en comodato a la UNAM en 1986. Desde entonces la librería y las actividades literarias comparten la dirección."
+    ],
+    "tips": [
+      "Consulta la cartelera antes de salir.",
+      "Acércate por Puebla para apreciar la esquina.",
+      "Lleva el nombre del autor si buscas un libro concreto."
+    ],
+    "visitorNotes": [
+      "La librería y los actos culturales tienen horarios propios.",
+      "Para una actividad, usa el acceso indicado en la convocatoria."
+    ]
   },
   {
     "slug": "parroquia-sagrada-familia",
@@ -180,10 +252,11 @@
     ],
     "route": [
       "Identifica el acceso en Puebla 144 y observa la fachada desde la banqueta.",
+      "Dedica unos minutos a mirar la torre antes de regresar al acceso de Puebla 144.",
       "Si el templo recibe visitantes, entra en silencio y deja libre el pasillo central durante el culto.",
       "Al salir, sigue Puebla hasta Orizaba para continuar a CASUL o a Plaza Río de Janeiro."
     ],
-    "photoTip": "Desde la acera de enfrente encuadra la fachada completa. En la nave, evita el flash y toma fotos únicamente si la parroquia lo permite.",
+    "photoTip": "Desde la acera de enfrente encuadra la fachada completa. En la nave, evita el flash y toma fotos únicamente si la parroquia lo permite. Desde un extremo de la acera opuesta busca un ángulo que separe la torre de los inmuebles vecinos.",
     "lodging": "Roma Norte y el entorno de Insurgentes son bases prácticas para unir el templo con CASUL y Plaza Río de Janeiro a pie.",
     "faq": [
       [
@@ -205,6 +278,14 @@
       [
         "¿Cuál es la estación de Metro más cercana para orientarme?",
         "Insurgentes, Línea 1. Busca la salida del lado de la Roma y toma la calle Puebla."
+      ],
+      [
+        "¿Qué se ve bien desde Puebla?",
+        "La torre y su reloj."
+      ],
+      [
+        "¿Qué hago si hay una ceremonia privada?",
+        "Aprecia la fachada desde la calle y continúa hasta CASUL o Plaza Río de Janeiro."
       ]
     ],
     "source": "https://padrepro.com.mx/sagrada-familia/",
@@ -218,7 +299,22 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d9597856-Reviews-Parroquia_de_la_Sagrada_Familia-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Una torre jesuita en la calle Puebla",
+    "visitTime": "15–25 minutos fuera de una celebración",
+    "about": [
+      "Pedro Lascuráin y Edward Orrin donaron el terreno. La parroquia sitúa en 1910 el inicio de la obra definitiva y en 1925 la bendición de la torre y el reloj.",
+      "Los rasgos neogóticos y neorrománicos se aprecian al comparar la torre desde la calle y los arcos de la nave. La iglesia también conserva la memoria del jesuita Miguel Agustín Pro."
+    ],
+    "tips": [
+      "Antes de entrar, averigua si hay misa.",
+      "Fíjate en el reloj desde la acera opuesta.",
+      "Pregunta en la oficina si buscas una visita guiada."
+    ],
+    "visitorNotes": [
+      "Deja libre el pasillo central durante el culto.",
+      "Guarda la cámara durante una ceremonia."
+    ]
   },
   {
     "slug": "mercado-roma",
@@ -237,10 +333,11 @@
     ],
     "route": [
       "Entra por Querétaro y revisa los puestos activos de la planta baja.",
+      "Ubica el patio en la primera vuelta y vuelve después al puesto que elegiste.",
       "Elige dónde sentarte o pregunta al puesto dónde puedes consumir lo que compres.",
       "Vuelve a Querétaro y continúa hacia Insurgentes si el siguiente destino es Parque México."
     ],
-    "photoTip": "Desde Querétaro, fotografía el letrero de entrada. Adentro, pide permiso antes de acercar la cámara a un puesto o a la preparación.",
+    "photoTip": "Desde Querétaro, fotografía el letrero de entrada. Adentro, pide permiso antes de acercar la cámara a un puesto o a la preparación. Encuadra la transición de la calle al mercado sin acercar la cámara a los comensales.",
     "lodging": "Roma Norte deja el mercado a mano para comidas. Hipódromo conviene si quieres enlazar el paseo con Parque México y Avenida Ámsterdam.",
     "faq": [
       [
@@ -262,6 +359,14 @@
       [
         "¿Cómo llego desde Metrobús?",
         "Baja en Sonora, Línea 1, y continúa por Querétaro hacia el oriente."
+      ],
+      [
+        "¿Qué hago si tengo poco tiempo?",
+        "Compara dos o tres menús de planta baja y pide antes de recorrer otros niveles."
+      ],
+      [
+        "¿Hay una dirección concreta para encontrarnos?",
+        "Querétaro 225; acuerden verse junto a la entrada."
       ]
     ],
     "source": "https://mr.mercadoroma.com/",
@@ -275,7 +380,22 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d6752206-Reviews-Mercado_Roma-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Puestos, patio y terraza en Querétaro 225",
+    "visitTime": "30–60 minutos para elegir y comer",
+    "about": [
+      "El proyecto Mercadoroma reunió puestos de varios tipos en un mercado gastronómico de la colonia Roma. Su directorio incluye antojitos, bebidas y repostería.",
+      "La planta baja enlaza con el patio y el resto del inmueble incorpora mezzanine, restaurantes y terraza. La distribución permite plantear una comida breve abajo o extender la visita a otras áreas."
+    ],
+    "tips": [
+      "Da una vuelta antes de pedir.",
+      "Si vas en grupo, acuerda un punto de encuentro.",
+      "Si quieres comer arriba, consulta el horario del local elegido."
+    ],
+    "visitorNotes": [
+      "Consulta ingredientes directamente en el puesto.",
+      "Cada cocina lleva su propio servicio."
+    ]
   },
   {
     "slug": "plaza-luis-cabrera",
@@ -294,10 +414,11 @@
     ],
     "route": [
       "Entra por Orizaba y elige uno de los senderos que rodean las jardineras.",
+      "Mira la fuente desde dos senderos para ver cómo las jardineras dividen el espacio.",
       "Detente en el lado de la fuente que quede mejor iluminado y vuelve a salir por el perímetro.",
       "Sube por Orizaba hacia Casa Lamm o cruza Álvaro Obregón para continuar hasta Plaza Río de Janeiro."
     ],
-    "photoTip": "Incluye en primer plano el borde de una jardinera y deja la fuente entre las copas de los árboles.",
+    "photoTip": "Incluye en primer plano el borde de una jardinera y deja la fuente entre las copas de los árboles. Si hay reflejos en el vaso, baja el ángulo e incluye los árboles del fondo.",
     "lodging": "Quédate cerca de Orizaba si vas a seguir el circuito de plazas y galerías. Cerca de Insurgentes tendrás una salida en Metrobús para los recorridos más largos.",
     "faq": [
       [
@@ -319,6 +440,14 @@
       [
         "¿Cómo localizo la plaza en un mapa?",
         "Busca Plaza Luis Cabrera, Orizaba, Roma Norte."
+      ],
+      [
+        "¿En qué lado de Álvaro Obregón queda?",
+        "Al sur, en Orizaba."
+      ],
+      [
+        "¿Conviene visitarla entre dos galerías?",
+        "Sí; es una parada corta para rodear la fuente o sentarte antes de continuar."
       ]
     ],
     "source": "https://mexicocity.cdmx.gob.mx/venues/luis-cabrera/",
@@ -332,7 +461,22 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d20075722-Reviews-Plaza_Luis_Cabrera-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Fuente y senderos arbolados de Orizaba",
+    "visitTime": "15–25 minutos",
+    "about": [
+      "La plaza se llamó brevemente Plaza Ajusco y se trazó como contrapunto de Plaza Río de Janeiro. Orizaba enlaza ambas, con Álvaro Obregón entre ellas.",
+      "El vaso de la fuente y las jardineras dividen las vistas cortas entre los árboles. La plaza también ha alojado obras de gran formato de Javier Marín."
+    ],
+    "tips": [
+      "Empieza por el sendero junto a las jardineras.",
+      "Busca otro ángulo al lado opuesto de la fuente.",
+      "Si sigues al paseo de galerías, sal hacia Orizaba."
+    ],
+    "visitorNotes": [
+      "Deja libre el paso alrededor del vaso.",
+      "Las muestras de las galerías vecinas se programan por separado."
+    ]
   },
   {
     "slug": "museo-del-chocolate",
@@ -351,10 +495,11 @@
     ],
     "route": [
       "Entra por Milán 45 y consulta el siguiente recorrido guiado en recepción.",
+      "Busca primero las herramientas de molienda y después compara los objetos para servir chocolate.",
       "Recorre primero el contenido histórico y deja tiempo para la sección dedicada a las herramientas.",
       "Al terminar, pasa por la chocolatería o continúa hacia el Museo de Cera por las calles de Juárez."
     ],
-    "photoTip": "El punto exterior más reconocible está en la esquina de Milán con Roma. Para las piezas de interior, sigue las indicaciones de cada sala.",
+    "photoTip": "El punto exterior más reconocible está en la esquina de Milán con Roma. Para las piezas de interior, sigue las indicaciones de cada sala. Desde la esquina se distinguen ambos frentes de la casa.",
     "lodging": "Juárez permite compartir la jornada entre MUCHO y otras visitas culturales. Si comienzas por Cibeles, Roma Norte ofrece una base para enlazar ambas zonas a pie.",
     "faq": [
       [
@@ -376,6 +521,14 @@
       [
         "¿Qué dirección debo buscar?",
         "Milán 45, esquina Roma, en la colonia Juárez."
+      ],
+      [
+        "¿Qué orden conviene para museo y chocolatería?",
+        "Recorre primero las salas y deja la bebida o la repostería para el final."
+      ],
+      [
+        "¿Dónde consulto cupo para una visita guiada?",
+        "En recepción; las salidas dependen del aforo."
       ]
     ],
     "source": "https://www.mucho.org.mx/horarios-y-costos.html",
@@ -389,7 +542,22 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d4756132-Reviews-Museo_del_Chocolate-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Del cacao a la taza en la colonia Juárez",
+    "visitTime": "45–75 minutos, con una pausa opcional en la chocolatería",
+    "about": [
+      "El MUCHO abrió en 2012. Las herramientas de molienda y los utensilios de mesa permiten seguir cómo el cacao pasa del grano a la bebida y a otras preparaciones.",
+      "El museo ocupa una casa en la esquina de Milán con Roma. Se reconoce su escala doméstica en el paso de la fachada y el patio a las salas donde se muestran objetos pequeños."
+    ],
+    "tips": [
+      "Pregunta por la siguiente visita guiada en recepción.",
+      "Haz las salas antes de detenerte por una bebida.",
+      "Revisa la cartelera antes de reservar un taller."
+    ],
+    "visitorNotes": [
+      "Lleva credencial vigente si usarás una tarifa reducida.",
+      "Consulta ingredientes en la cafetería si tienes alergias."
+    ]
   },
   {
     "slug": "museo-de-cera",
@@ -408,10 +576,11 @@
     ],
     "route": [
       "Localiza el número 6 en Londres y elige un boleto individual o un paquete en función de lo que quieras visitar.",
+      "Antes de entrar, recorre con la vista el frente de la casona de Londres 6.",
       "Empieza por historia o arte y continúa con las salas de cine y deportes.",
       "Al salir, camina hacia Milán por las calles de Juárez si quieres añadir el Museo del Chocolate."
     ],
-    "photoTip": "Fotografía la casona desde un punto amplio de la acera. Dentro, sigue las indicaciones de cada sala y evita bloquear el recorrido del grupo.",
+    "photoTip": "Fotografía la casona desde un punto amplio de la acera. Dentro, sigue las indicaciones de cada sala y evita bloquear el recorrido del grupo. Deja visible el número del acceso si quieres que la foto sirva como referencia para tu grupo.",
     "lodging": "Juárez es una base útil para este museo y los paseos por Reforma. Desde Roma Norte puedes empezar el día en Cibeles y cruzar hacia Londres.",
     "faq": [
       [
@@ -433,6 +602,14 @@
       [
         "¿Puedo evitar la sala de terror?",
         "Pide orientación al personal antes de entrar en el tramo con sonido y figuras de terror."
+      ],
+      [
+        "¿Qué entrada busco en la boletería?",
+        "Museo de Cera Londres 6. Revisa si seleccionaste un paquete o el boleto individual."
+      ],
+      [
+        "¿Qué museo puedo añadir caminando?",
+        "El Museo del Chocolate, en Milán 45, esquina Roma."
       ]
     ],
     "source": "https://museodecera.com.mx/tienda-boletos/cdmx/londres-6/museo-de-cera/museo-de-cera-cdmx/",
@@ -446,6 +623,21 @@
       "date": "8 de diciembre de 2026",
       "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d153712-Reviews-Museo_De_Cera-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
       "platform": "Tripadvisor"
-    }
+    },
+    "tagline": "Escenas y personajes de cera en Londres 6",
+    "visitTime": "45–75 minutos para Cera",
+    "about": [
+      "El Sistema de Información Cultural registra la fundación del museo en 1979. La colección se dispone en ambientes de historia, arte, deporte y cine.",
+      "La casona de Londres conserva un frente residencial que contrasta con los escenarios interiores. Al pasar de una sala a otra, fíjate en cómo el vestuario y la iluminación cambian la lectura de cada figura."
+    ],
+    "tips": [
+      "Elige el boleto de Cera antes de añadir Ripley.",
+      "Empieza por historia o arte si el grupo prefiere evitar los efectos de terror.",
+      "Lleva credencial para una tarifa reducida cuando corresponda."
+    ],
+    "visitorNotes": [
+      "Pregunta al personal qué salas incluyen sonidos y movimiento.",
+      "Deja espacio libre frente a las figuras para que otros visitantes circulen."
+    ]
   }
 ]
