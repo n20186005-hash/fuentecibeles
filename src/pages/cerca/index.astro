@@ -1,0 +1,39 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { nearbyGroups, nearbyPath } from '../../data/nearby';
+export const prerender = true;
+const title = 'Qué ver cerca de la Fuente de Cibeles en Ciudad de México';
+const description = 'Guías de plazas, parques, museos y monumentos para continuar el paseo desde la Fuente de Cibeles en Roma Norte, Ciudad de México.';
+---
+<BaseLayout title={title} description={description}>
+  <header class="nearby-heading">
+    <div class="shell">
+      <p class="eyebrow light">Roma Norte · Ciudad de México</p>
+      <h1>Qué ver cerca de la Fuente de Cibeles</h1>
+      <p>{description}</p>
+      <a class="button button--light" href="/">Volver a la Fuente de Cibeles</a>
+    </div>
+  </header>
+  <section class="section shell">
+    <div class="section-heading"><h2>Elige tu próxima parada</h2></div>
+    <p><a href="/modo-museo-del-objeto/">MODO · Museo del Objeto del Objeto, Colima 145</a></p>
+    {nearbyGroups.map(({ name, places }) => (
+      <section class="nearby-group">
+        <h3>{name}</h3>
+        <ul class="nearby-grid nearby-list">
+          {places.map(place => (
+            <li><a href={nearbyPath(place)}>{place.name}</a><br /><small>{place.area}</small></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </section>
+</BaseLayout>
+<style>
+  .nearby-heading { background: var(--green); color: white; padding: 154px 0 54px; }
+  h1 { font: 400 clamp(2.65rem, 6vw, 5rem)/1.06 var(--serif); }
+  p { max-width: 54rem; margin: 1rem 0; }
+  .nearby-group { margin-top: 2.4rem; }
+  .nearby-list { list-style: none; padding: 0; }
+  li { border-top: 1px solid var(--line); padding: .8rem 0; }
+</style>

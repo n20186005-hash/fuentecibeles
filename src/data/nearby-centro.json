@@ -1,0 +1,458 @@
+[
+  {
+    "slug": "alameda-central",
+    "name": "Alameda Central",
+    "area": "Centro Histórico",
+    "address": "Av. Juárez s/n, Centro, Cuauhtémoc, Ciudad de México",
+    "operator": "Gobierno de la Ciudad de México, Secretaría de Obras y Servicios (mantenimiento)",
+    "hours": "Parque público al aire libre. Recorre los senderos de día para apreciar sus fuentes y esculturas.",
+    "price": "Entrada libre.",
+    "transit": "Desde el Metro Hidalgo, entra por el extremo poniente. Desde Bellas Artes, encuentra los senderos al costado del Palacio.",
+    "description": "Deja atrás el tránsito de avenida Juárez y entra por uno de los paseos diagonales. La Alameda, creada en 1592, conecta el poniente del Centro Histórico con Bellas Artes y sirve como pausa entre los museos de Hidalgo y Juárez. Las fuentes marcan una serie de pequeñas plazas bajo los árboles.",
+    "highlights": [
+      "El trazado geométrico alterna tramos de sombra con claros alrededor de las fuentes.",
+      "Sobre avenida Juárez, el Hemiciclo separa visualmente los jardines de la avenida.",
+      "Las fuentes de tema mitológico permiten comparar la escultura de Neptuno y las figuras de Las Danáides."
+    ],
+    "route": [
+      "Entra por la esquina de Hidalgo si vienes desde Reforma.",
+      "Cruza el jardín por el eje central y toma un sendero diagonal para ver las fuentes desde otro ángulo.",
+      "Sal por Bellas Artes para seguir hacia Madero, o cruza avenida Juárez por un paso peatonal para continuar a Plaza Juárez."
+    ],
+    "photoTip": "Desde un sendero lateral, encuadra una fuente entre troncos o alinea la cúpula de Bellas Artes al fondo del paseo oriental.",
+    "lodging": "El tramo de avenida Juárez entre Hidalgo y Bellas Artes permite volver caminando al hotel entre dos visitas distintas.",
+    "faq": [
+      [
+        "¿Se necesita boleto?",
+        "El paseo por los jardines es libre. Los museos cercanos tienen accesos y tarifas propios."
+      ],
+      [
+        "¿Qué estación conviene para cruzar el parque?",
+        "Llega por Hidalgo y termina en Bellas Artes para recorrerlo de extremo a extremo."
+      ],
+      [
+        "¿Dónde se encuentra el Hemiciclo a Juárez?",
+        "Sobre el borde sur de la Alameda, frente a Plaza Juárez."
+      ],
+      [
+        "¿Cómo hacer una visita corta con niños?",
+        "Elige el sendero central, haz una pausa frente a una fuente y sal por el mismo lado si el grupo se cansa."
+      ],
+      [
+        "¿Qué parada cubierta queda cerca?",
+        "El Museo Franz Mayer está en avenida Hidalgo y el Museo de Arte Popular, en Revillagigedo. Elige según el extremo en que termines."
+      ]
+    ],
+    "source": "https://mexicocity.cdmx.gob.mx/venues/alameda-central/",
+    "image": "/images/nearby/alameda-central.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fountain_in_Alameda_Central%2C_Mexico_City.jpg",
+    "photoCredit": "Daniel Case",
+    "rating": {
+      "value": 4.3,
+      "count": 689,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d183961-Reviews-Alameda_Central-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "slug": "palacio-de-bellas-artes",
+    "name": "Palacio de Bellas Artes",
+    "area": "Centro Histórico",
+    "address": "Av. Juárez s/n, esq. Eje Central Lázaro Cárdenas, Centro, Cuauhtémoc, 06050 Ciudad de México",
+    "operator": "Instituto Nacional de Bellas Artes y Literatura (INBAL)",
+    "hours": "Museo del Palacio, martes a domingo de 10:00 a 18:00. Las funciones siguen su propia cartelera.",
+    "price": "Museo: $95 MXN de entrada general y entrada libre los domingos. Las funciones tienen boletería independiente.",
+    "transit": "Usa el Metro Bellas Artes para salir junto al Palacio. Si vienes desde Cibeles por el Centro, puedes llegar a Hidalgo y continuar por la Alameda.",
+    "description": "El Palacio se reconoce desde avenida Juárez por la fachada de mármol y las cúpulas escalonadas. Dedica un momento al contraste entre el exterior y el interior antes de subir a los niveles del museo, donde la colección permanente reúne diecisiete murales de siete artistas mexicanos.",
+    "highlights": [
+      "La envolvente iniciada por Adamo Boari y el interior terminado por Federico Mariscal corresponden a distintas etapas del edificio.",
+      "El museo permite ver, en una misma visita, obras murales realizadas entre 1928 y 1963.",
+      "El teatro tiene funciones con hora y entrada propias, de modo que la visita de museo y la salida nocturna se pueden planear por separado."
+    ],
+    "route": [
+      "Cruza la explanada por el frente sobre avenida Juárez para ver el edificio entero.",
+      "Entra por el acceso indicado para el museo y recorre primero los niveles de murales.",
+      "Al salir, elige los jardines de la Alameda o cruza Eje Central hacia la calle peatonal de Madero."
+    ],
+    "photoTip": "Desde la explanada, da unos pasos hacia el lado de Eje Central hasta que el frente de mármol y la cúpula se distingan en planos separados.",
+    "lodging": "Una estancia cerca de Bellas Artes o avenida Juárez deja a mano la visita diurna y una función nocturna.",
+    "faq": [
+      [
+        "¿La entrada al museo incluye una función?",
+        "La taquilla del museo y la cartelera del teatro funcionan por separado."
+      ],
+      [
+        "¿Qué día es gratis el museo?",
+        "El INBAL anuncia entrada libre los domingos. Si quieres mirar los murales con más tiempo, considera una mañana entre semana."
+      ],
+      [
+        "¿Hay permiso de fotografía?",
+        "El INBAL indica un permiso de fotografía de $30 MXN para el museo. Pregunta por las reglas de cada sala al entrar."
+      ],
+      [
+        "¿Cómo unir el Palacio con la Alameda?",
+        "Sal hacia avenida Juárez y gira al poniente. El jardín comienza al costado del edificio."
+      ],
+      [
+        "¿Dónde retomar el recorrido hacia el Zócalo?",
+        "Desde la explanada, usa el cruce señalizado de Eje Central para entrar en la peatonal Madero."
+      ]
+    ],
+    "source": "https://inba.gob.mx/recinto/67/museo-del-palacio-de-bellas-artes",
+    "image": "/images/nearby/palacio-de-bellas-artes.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Main_facade_-_Palacio_de_Bellas_Artes_-_Mexico_2024.jpg",
+    "photoCredit": "José Luiz",
+    "rating": {
+      "value": 4.7,
+      "count": 11167,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d153969-Reviews-Palacio_de_Bellas_Artes-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "slug": "museo-franz-mayer",
+    "name": "Museo Franz Mayer",
+    "area": "Centro Histórico",
+    "address": "Av. Hidalgo 45, Centro Histórico, Cuauhtémoc, Ciudad de México",
+    "operator": "Banco de México, Fideicomiso Cultural Franz Mayer",
+    "hours": "Martes a domingo, 10:00 a 17:00. Lunes cerrado.",
+    "price": "Entrada regular $130 MXN. Los martes, exposiciones regulares sin costo. Algunas exposiciones requieren boleto propio.",
+    "transit": "El museo queda sobre avenida Hidalgo, en la Plaza de la Santa Veracruz. Llega por Metro Hidalgo o Bellas Artes, ambos en Línea 2.",
+    "description": "Cruza desde la Alameda a la Plaza de la Santa Veracruz y entra al antiguo hospital que hoy alberga el Franz Mayer. Aquí las piezas de plata, cerámica, textiles y mobiliario se entienden mejor al mirar de cerca cómo fueron hechas y para qué se usaban. El patio del edificio sirve para hacer una pausa entre salas.",
+    "highlights": [
+      "La colección permite comparar acabados y materiales en objetos de uso doméstico y ceremonial.",
+      "El inmueble sirvió durante siglos como hospital y se abrió como museo en 1986.",
+      "Las exposiciones de diseño se complementan con una tienda-librería especializada."
+    ],
+    "route": [
+      "Identifica la entrada de avenida Hidalgo desde la plaza.",
+      "Empieza en la colección y elige después una exposición temporal según el tiempo y el boleto.",
+      "Reserva unos minutos para el patio antes de salir hacia la Alameda."
+    ],
+    "photoTip": "En el patio, busca una esquina desde la que se vean dos lados del corredor y consulta las indicaciones del personal antes de fotografiar salas.",
+    "lodging": "Hidalgo y avenida Juárez funcionan bien si el Franz Mayer es parte de un recorrido con la Alameda y Bellas Artes.",
+    "faq": [
+      [
+        "¿Qué incluye el martes gratuito?",
+        "El acceso sin costo anunciado se aplica a exposiciones regulares. Revisa si tu muestra requiere boleto adicional."
+      ],
+      [
+        "¿Dónde está el estacionamiento del museo?",
+        "El estacionamiento se accede por Valerio Trujano, junto al museo."
+      ],
+      [
+        "¿Hay elevador?",
+        "El museo informa que dispone de elevadores y rampas para la mayoría de sus espacios públicos, además de baños accesibles."
+      ],
+      [
+        "¿Se ofrecen visitas guiadas?",
+        "El museo organiza recorridos abiertos y de grupo. Revisa los horarios y condiciones antes de elegir una modalidad."
+      ],
+      [
+        "¿Qué ver si el tiempo es corto?",
+        "Prioriza la colección de artes decorativas y el patio. Añade una temporal solo si el horario alcanza."
+      ]
+    ],
+    "source": "https://franzmayer.org.mx/informacion-general/",
+    "image": "/images/nearby/museo-franz-mayer.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:EntranceFranzMayerDF.jpg",
+    "photoCredit": "AlejandroLinaresGarcia",
+    "rating": {
+      "value": 4.5,
+      "count": 459,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152634-Reviews-Franz_Mayer_Museum_Museo_Franz_Mayer-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "slug": "museo-de-arte-popular",
+    "name": "Museo de Arte Popular",
+    "area": "Centro Histórico",
+    "address": "Revillagigedo 11, esq. Independencia, Centro, Cuauhtémoc, 06050 Ciudad de México",
+    "operator": "Fideicomiso Museo de Arte Popular Mexicano",
+    "hours": "Martes a domingo, 10:00 a 18:00.",
+    "price": "Entrada general $60 MXN según el Sistema de Información Cultural. Entrada libre los domingos.",
+    "transit": "Desde Metro Juárez, camina hacia avenida Independencia para llegar a Revillagigedo. Desde la Alameda, cruza avenida Juárez por el paso señalado.",
+    "description": "En la esquina de Independencia, la entrada art déco anuncia un edificio de 1928. Por dentro, el hilo del recorrido pasa por la vida cotidiana, las fiestas y la imaginación de talleres de todo México. Más que buscar una sola pieza, vale la pena seguir un material entre vitrinas para ver cómo cambia de una región a otra.",
+    "highlights": [
+      "Compara las técnicas de cerámica, papel, cestería, metales y textiles a través de las salas permanentes.",
+      "Las salas temáticas enlazan objetos de uso diario y piezas de carácter ritual o fantástico.",
+      "El patio bajo el domo permite apreciar las líneas de un edificio adaptado a un uso actual."
+    ],
+    "route": [
+      "Entra por Revillagigedo y consulta el plano de las salas en recepción.",
+      "Escoge dos materiales que quieras seguir por las salas permanentes y deja una pausa en el patio.",
+      "Termina en la tienda y continúa a pie por avenida Independencia hacia el entorno de la Alameda."
+    ],
+    "photoTip": "En la esquina exterior, da un paso atrás para incluir el acceso y sus relieves art déco en el mismo encuadre.",
+    "lodging": "La zona de avenida Juárez y Bucareli deja a pie tanto el museo como el acceso occidental a la Alameda.",
+    "faq": [
+      [
+        "¿Cuál es el acceso más fácil de ubicar?",
+        "La entrada está en Revillagigedo 11, esquina con Independencia."
+      ],
+      [
+        "¿Es gratis el domingo?",
+        "El Sistema de Información Cultural indica entrada libre los domingos."
+      ],
+      [
+        "¿Qué edades entran sin costo con la tarifa regular?",
+        "La ficha del museo incluye a menores de 18 años entre las exenciones."
+      ],
+      [
+        "¿Qué salas interesan con poco tiempo?",
+        "Combina Vida cotidiana y Arte Popular y lo Fantástico para comparar usos y formas en una visita corta."
+      ],
+      [
+        "¿Hay tienda?",
+        "Sí. La tienda está especializada en arte popular y reúne piezas de distintas tradiciones y materiales."
+      ]
+    ],
+    "source": "https://sic.cultura.gob.mx/ficha.php?estado_id=9&table=museo&table_id=1092",
+    "image": "/images/nearby/museo-de-arte-popular.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:EntranceAreaMAPDF.jpg",
+    "photoCredit": "Thelmadatter",
+    "rating": {
+      "value": 4.7,
+      "count": 1167,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d1150578-Reviews-Museo_de_Arte_Popular-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+    "slug": "museo-memoria-y-tolerancia",
+    "name": "Museo Memoria y Tolerancia",
+    "area": "Centro Histórico",
+    "address": "Plaza Juárez, Centro Histórico, Cuauhtémoc, Ciudad de México",
+    "operator": "Museo Memoria y Tolerancia",
+    "hours": "Martes a viernes de 9:00 a 18:00 y fines de semana de 10:00 a 19:00. La taquilla cierra una hora antes.",
+    "price": "Exposición permanente $160 MXN. Descuentos en taquilla para estudiantes, docentes e INAPAM con credencial vigente.",
+    "transit": "Desde Metro Hidalgo o Bellas Artes, toma la salida hacia la Alameda y cruza avenida Juárez frente al Hemiciclo. Desde Metro Juárez, busca Plaza Juárez junto a Relaciones Exteriores.",
+    "description": "La entrada se abre en Plaza Juárez, frente al Hemiciclo de la Alameda. El recorrido permanente aborda genocidios y otras expresiones de violencia histórica antes de pasar a la tolerancia, la discriminación y los derechos humanos. Conviene darle tiempo a esta visita y reservar el paseo por el parque para después.",
+    "highlights": [
+      "El bloque de Memoria contextualiza las consecuencias de la violencia con materiales históricos.",
+      "Las salas de Tolerancia trasladan la reflexión al trato cotidiano y los derechos humanos.",
+      "El Centro Educativo programa actividades propias, separadas del recorrido de salas."
+    ],
+    "route": [
+      "Localiza en la taquilla la entrada para la exposición permanente o la temporal.",
+      "Sigue la secuencia de Memoria y Tolerancia y deja pausas para los materiales más densos.",
+      "Sal hacia la Alameda por el cruce de avenida Juárez, o vuelve hacia Metro Juárez sin cruzar el parque."
+    ],
+    "photoTip": "Desde el borde de Plaza Juárez, encuadra la fachada de vidrio con la explanada, dejando libre la entrada de visitantes.",
+    "lodging": "Alojarse cerca de avenida Juárez facilita programar este museo a primera hora y dejar el resto de la tarde para la Alameda.",
+    "faq": [
+      [
+        "¿A qué edad está dirigida la exhibición permanente?",
+        "El museo señala acceso a partir de los 15 años para la exhibición permanente."
+      ],
+      [
+        "¿Cuál es la última hora de taquilla?",
+        "17:00 de martes a viernes y 18:00 los fines de semana."
+      ],
+      [
+        "¿El museo tiene facilidades de acceso?",
+        "Sí, cuenta con elevadores, rampas, baños accesibles, préstamo de silla de ruedas y cédulas en braille."
+      ],
+      [
+        "¿Qué referencia encuentro al salir del Metro?",
+        "Busca el Hemiciclo a Juárez y cruza hacia la plaza del lado de Relaciones Exteriores."
+      ],
+      [
+        "¿La temporal está incluida en la entrada sencilla?",
+        "El museo ofrece opciones separadas para las muestras y publica también una modalidad de acceso total."
+      ]
+    ],
+    "source": "https://myt.org.mx/myt",
+    "image": "/images/nearby/museo-memoria-y-tolerancia.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Museo_Memoria_y_Tolerancia.jpg",
+    "photoCredit": "Museo Memoria y Tolerancia",
+    "rating": {
+      "value": 4.7,
+      "count": 1648,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d1951130-Reviews-Museo_Memoria_y_Tolerancia-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "slug": "monumento-a-la-revolucion",
+    "name": "Monumento a la Revolución",
+    "area": "Tabacalera",
+    "address": "Plaza de la República s/n, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+    "operator": "Operadora de Espacios Extraordinarios de México (recorrido y mirador)",
+    "hours": "Mirador: lunes a jueves, 12:00 a 20:00; viernes y sábado, 12:00 a 22:00; domingo, 10:00 a 20:00. Último acceso 30 minutos antes del cierre.",
+    "price": "La explanada es de acceso libre. El acceso general al recorrido del monumento cuesta $170 MXN según el operador.",
+    "transit": "Desde Metro Revolución, busca el acceso a Plaza de la República por avenida de la República. Desde Reforma, sigue la avenida de la República hacia la cúpula.",
+    "description": "El espacio abierto de Plaza de la República deja ver cómo cuatro pilares sostienen la cúpula. El monumento reutilizó parte del proyecto de Palacio Legislativo y transformó su estructura en un mausoleo. El recorrido de pago cambia la perspectiva al subir desde el nivel de la plaza hacia el mirador.",
+    "highlights": [
+      "En los arranques de los arcos se distingue la escala de la antigua estructura legislativa.",
+      "El paseo vertical recorre la cimentación y el mirador del monumento.",
+      "Desde el mirador, reconoce el eje de avenida de la República antes de orientar la siguiente parada."
+    ],
+    "route": [
+      "Acércate desde avenida de la República para ver los pilares de frente.",
+      "Revisa las condiciones del recorrido en la taquilla y sube al mirador si forma parte de tu plan.",
+      "Completa una vuelta por la explanada antes de seguir hacia San Carlos o regresar a Reforma."
+    ],
+    "photoTip": "Para una toma simétrica, alinea la cúpula con el paseo central desde el extremo de la plaza más cercano a Reforma.",
+    "lodging": "Tabacalera permite combinar una subida al mirador con una tarde en San Carlos. El tramo de Reforma cercano a avenida de la República da continuidad hacia Cibeles.",
+    "faq": [
+      [
+        "¿Hace falta pagar para ver el exterior?",
+        "La explanada es pública. Compra boleto para el recorrido interior y el mirador."
+      ],
+      [
+        "¿Hasta cuándo puedo entrar?",
+        "El operador anuncia el último acceso 30 minutos antes de la hora de cierre."
+      ],
+      [
+        "¿Se puede completar el recorrido interior con movilidad reducida?",
+        "El portal de boletos indica que la experiencia completa tiene limitaciones de accesibilidad. Consulta al operador o disfruta la vista desde la explanada."
+      ],
+      [
+        "¿Cuánto dura la subida y el recorrido?",
+        "El portal de boletos estima aproximadamente una hora. Deja tiempo adicional para rodear la plaza."
+      ],
+      [
+        "¿Qué edificio puedo combinar con la visita?",
+        "El Museo Nacional de San Carlos está en Tabacalera, sobre avenida México-Tenochtitlán."
+      ]
+    ],
+    "source": "https://www.mrm.mx/prepare-su-visita",
+    "image": "/images/nearby/monumento-a-la-revolucion.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Monumento_a_la_Revoluci%C3%B3n_Mexico.jpg",
+    "photoCredit": "ismael villafranco",
+    "rating": {
+      "value": 4.4,
+      "count": 1379,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d558912-Reviews-Monumento_y_Museo_de_la_Revolucion-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "slug": "biblioteca-vasconcelos",
+    "name": "Biblioteca Vasconcelos",
+    "area": "Buenavista",
+    "address": "Eje 1 Norte Mosqueta s/n, esq. Aldama, Buenavista, Cuauhtémoc, 06350 Ciudad de México",
+    "operator": "Secretaría de Cultura federal",
+    "hours": "Lunes a domingo, 8:30 a 19:30.",
+    "price": "Entrada, servicios y actividades de la biblioteca sin costo. Las visitas guiadas de grupo requieren solicitud previa.",
+    "transit": "Llega por Metro o Metrobús Buenavista y toma el acceso hacia Mosqueta y Aldama. Desde el Tren Suburbano, sal a la calle antes de buscar la entrada.",
+    "description": "En Buenavista, la Biblioteca Vasconcelos reúne estanterías suspendidas, puentes interiores y salas de lectura dentro de una larga nave de acero y vidrio. En el centro cuelga Matrix Móvil, la estructura ósea de ballena gris intervenida por Gabriel Orozco. La sala también se disfruta como biblioteca de consulta, con tiempo para sentarse a leer.",
+    "highlights": [
+      "Los pasillos a distintos niveles cambian la perspectiva de las estanterías suspendidas.",
+      "El esqueleto de ballena ofrece una referencia visual para ubicarse dentro de la nave.",
+      "La colección reúne fondos generales, infantiles, multimedia, musicales y en braille."
+    ],
+    "route": [
+      "Entra por el lado de Mosqueta y ubica el módulo de atención.",
+      "Mira la nave desde el nivel de entrada y continúa por las zonas de circulación permitidas.",
+      "Si vas a usar una colección concreta, consulta el catálogo y pide orientación antes de subir."
+    ],
+    "photoTip": "Desde el eje central, inclina ligeramente el encuadre hacia arriba para incluir los puentes y Matrix Móvil. Usa el móvil sin flash y evita retratar a lectores.",
+    "lodging": "Buenavista es práctico si llegas en tren o quieres enlazar con Santa María la Ribera. Para un itinerario centrado en Cibeles, conserva tu base en Roma y llega por Metrobús.",
+    "faq": [
+      [
+        "¿La entrada tiene costo?",
+        "El acceso y los servicios organizados por la biblioteca son gratuitos."
+      ],
+      [
+        "¿Cómo se pide una visita guiada?",
+        "El recinto recibe solicitudes para grupos de 15 a 30 personas con al menos 10 días de anticipación."
+      ],
+      [
+        "¿Puedo tomar fotos con el móvil?",
+        "La biblioteca autoriza el móvil sin flash en sus indicaciones de visita, con restricciones en Sala Infantil y para proteger la privacidad de los usuarios."
+      ],
+      [
+        "¿Es la misma que la Biblioteca de México?",
+        "Esta sede es la de Buenavista, junto a Mosqueta y Aldama. Para llegar, busca Biblioteca Vasconcelos, Buenavista, en el mapa."
+      ],
+      [
+        "¿Qué hago si vengo a consultar un libro?",
+        "Usa el catálogo del recinto y acude al módulo de atención para ubicar la signatura y la sala correspondiente."
+      ]
+    ],
+    "source": "https://dgb.cultura.gob.mx/directorio/ficha.php?idbiblio=7468",
+    "image": "/images/nearby/biblioteca-vasconcelos.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Pasillo_de_la_Biblioteca_Vasconcelos.jpg",
+    "photoCredit": "Jorge Mendoza",
+    "rating": {
+      "value": 4.6,
+      "count": 295,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d2040195-Reviews-Biblioteca_Vasconcelos-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "slug": "museo-nacional-de-san-carlos",
+    "name": "Museo Nacional de San Carlos",
+    "area": "Tabacalera",
+    "address": "Av. México-Tenochtitlán 50, Tabacalera, Cuauhtémoc, 06030 Ciudad de México",
+    "operator": "Secretaría de Cultura e Instituto Nacional de Bellas Artes y Literatura (INBAL)",
+    "hours": "Martes a domingo, 10:00 a 18:00.",
+    "price": "Entrada general $70 MXN. Domingos de entrada libre, según el Sistema de Información Cultural.",
+    "transit": "Desde Metro Revolución, continúa a pie por avenida México-Tenochtitlán hacia el número 50. Desde Plaza de la República, cruza Tabacalera hacia esa avenida.",
+    "description": "El antiguo palacio del Conde de Buenavista alberga una colección de arte europeo en pleno barrio de Tabacalera. Comienza por los volúmenes neoclásicos del edificio y pasa de ahí a las salas para ver de cerca el contraste de estilos entre siglos, desde obras religiosas hasta retratos y escenas de género.",
+    "highlights": [
+      "El edificio histórico se atribuye al arquitecto Manuel Tolsá y pasó por usos residenciales, industriales y educativos.",
+      "La colección reúne pintura, escultura y obra gráfica de distintas escuelas europeas.",
+      "El patio oval permite reconocer la geometría del inmueble antes de subir a las galerías."
+    ],
+    "route": [
+      "Busca el número 50 de avenida México-Tenochtitlán y observa la fachada desde la acera.",
+      "Comienza por el patio y pide el plano de las exposiciones abiertas en la entrada.",
+      "Sigue hacia Plaza de la República si quieres continuar con arquitectura de otra época."
+    ],
+    "photoTip": "Desde el acceso al patio, encuadra una parte de la curva y la repetición de las columnas. Atiende las indicaciones de fotografía al pasar a las salas.",
+    "lodging": "Tabacalera permite visitar este museo y el monumento en la misma salida. Cerca de Hidalgo quedas entre San Carlos y las galerías de la Alameda.",
+    "faq": [
+      [
+        "¿Cuál es la estación de Metro más cómoda?",
+        "Revolución es la referencia para llegar por avenida México-Tenochtitlán."
+      ],
+      [
+        "¿La entrada es libre el domingo?",
+        "Sí, el Sistema de Información Cultural indica entrada libre los domingos."
+      ],
+      [
+        "¿Qué contiene la colección?",
+        "Incluye pintura, escultura y obra gráfica europeas de distintas épocas. Consulta la programación para ver qué salas están abiertas."
+      ],
+      [
+        "¿Qué parte del edificio destaca?",
+        "Mira el patio oval y los corredores antes de entrar a las galerías. Ayudan a leer la forma del antiguo palacio."
+      ],
+      [
+        "¿Con qué otro lugar se combina a pie?",
+        "Plaza de la República queda en el mismo barrio. Puedes cerrar el paseo mirando el Monumento a la Revolución desde la explanada."
+      ]
+    ],
+    "source": "https://sic.cultura.gob.mx/ficha.php?table=museo&table_id=804",
+    "image": "/images/nearby/museo-nacional-de-san-carlos.webp",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:San_carlos_fachada.jpg",
+    "photoCredit": "YoelResidente",
+    "rating": {
+      "value": 4.6,
+      "count": 79,
+      "date": "2026-12-08",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d152635-Reviews-Museo_Nacional_de_San_Carlos-Mexico_City_Central_Mexico_and_Gulf_Coast.html"
+    },
+    "photoLicense": "https://creativecommons.org/licenses/by-sa/4.0/"
+  }
+]

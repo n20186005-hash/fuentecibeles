@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { nearbyGroups, nearbyPath, type NearbyPlace } from '../../data/nearby';
+export const prerender = true;
+export function getStaticPaths() {
+  return nearbyGroups.flatMap(group => group.places.map(place => ({
+    params: { slug: place.slug },
+    props: { place, nearby: group.places.filter(other => other.slug !== place.slug).slice(0, 3) },
+  })));
+}
+interface Props {
+  place: NearbyPlace;
+  nearby: NearbyPlace[];
+}
+const { place, nearby } = Astro.props;
+const title = `${place.name} en CDMX: qué ver y cómo llegar`;
+const imageAlt = place.imageAlt ?? `${place.name} en Ciudad de México`;
+const mapUrl = place.mapUrl ?? 'https://www.google.com/maps/search/?api=1&query=' +
+  encodeURIComponent(`${place.name}, ${place.address}${place.address.includes('Ciudad de México') ? '' : ', Ciudad de México'}`);
+const rating = place.rating;
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: place.name,
+  description: place.description,
+  url: new URL(Astro.url.pathname, Astro.site).href,
+  image: new URL(place.image, Astro.site).href,
+  hasMap: mapUrl,
+  address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Ciudad de México', addressCountry: 'MX' },
+};
+---
+<BaseLayout title={title} description={place.description} schema={schema} ogImage={place.image} ogImageAlt={imageAlt}>
+  <article>
+    <header class="guide-hero">
+      <div class="shell">
+        <p class="eyebrow light">{place.area} · Ciudad de México</p>
+        <h1>{place.name}</h1>
+        <p class="guide-lede">{place.description}</p>
+        <p>{place.hours}</p>
+        {rating && <p>{rating.value} / 5 · {rating.count.toLocaleString('es-MX')} opiniones</p>}
+        <a class="button button--light" href={mapUrl}>Abrir en Google Maps</a>
+      </div>
+    </header>
+    <div class="shell guide-body">
+      <nav aria-label="Ruta de navegación"><a href="/">Fuente de Cibeles</a> / <a href="/cerca/">Lugares cercanos</a> / {place.name}</nav>
+      <section>
+        <h2>Sobre {place.name}</h2>
+        <p><strong>Administración:</strong> {place.operator} · <a href={place.source}>Información de visita</a></p>
+        <figure>
+          <img src={place.image} alt={imageAlt} loading="lazy" decoding="async" />
+          <figcaption><a href={place.photoSource}>{place.photoAuthor ?? place.photoCredit ?? 'Datos de la fotografía y autoría'}</a>{place.photoLicense && ` · ${place.photoLicense}`}</figcaption>
+        </figure>
+      </section>
+      <section>
+        <h2>Datos para la visita</h2>
+        <dl>
+          <dt>Dirección</dt><dd>{place.address}</dd>
+          <dt>Horario</dt><dd>{place.hours}</dd>
+          <dt>Entrada</dt><dd>{place.price}</dd>
+          <dt>Transporte</dt><dd>{place.transit}</dd>
+        </dl>
+      </section>
+      <section>
+        <h2>Qué ver</h2>
+        <ul>{place.highlights.map(item => <li>{item}</li>)}</ul>
+        <h3>Cómo organizar el recorrido</h3>
+        <ol>{place.route.map(step => <li>{step}</li>)}</ol>
+      </section>
+      <section>
+        <h2>Desde dónde fotografiar</h2>
+        <p>{place.photoTip}</p>
+        <h3>Dónde alojarse</h3>
+        <p>{place.lodging}</p>
+      </section>
+      <section>
+        <h2>Opiniones de visitantes</h2>
+        {rating && <p>{rating.value} de 5 · {rating.count.toLocaleString('es-MX')} opiniones · <a href={rating.url}>{rating.platform ?? 'Google Maps'}</a> · {rating.date}</p>}
+        <p><a href={mapUrl}>Ver la ficha del lugar y las opiniones en Google Maps</a></p>
+      </section>
+      <section>
+        <h2>Preguntas frecuentes</h2>
+        {place.faq.map(([question, answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}
+      </section>
+      <section>
+        <h2>Cómo llegar a {place.name}</h2>
+        <address>{place.address}</address>
+        <p><a href={mapUrl}>Ver este lugar en el mapa de Ciudad de México</a></p>
+      </section>
+      <section>
+        <h2>Más lugares cercanos</h2>
+        <ul>{nearby.map(other => <li><a href={nearbyPath(other)}>{other.name}</a></li>)}</ul>
+        <p><a href="/cerca/">Ver todos los lugares cerca de la Fuente de Cibeles</a></p>
+      </section>
+    </div>
+  </article>
+</BaseLayout>
+<style>
+  .guide-hero { background: var(--green); color: white; padding: 154px 0 54px; }
+  h1 { font: 400 clamp(2.65rem, 7vw, 5rem)/1.06 var(--serif); }
+  .guide-hero p { margin-bottom: 1rem; }
+  .guide-lede { max-width: 50rem; font-size: 1.16rem; margin-top: 1rem; }
+  .guide-body { max-width: 850px; padding-top: 32px; padding-bottom: 70px; }
+  section { padding: 26px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: clamp(1.8rem, 4vw, 2.65rem); margin-bottom: 1rem; }
+  h3 { margin-top: 1rem; }
+  figure { max-width: 700px; margin: 1.5rem 0 0; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption { font-size: .85rem; margin-top: .6rem; overflow-wrap: anywhere; }
+  dt { font-weight: 700; }
+  dd { margin: 0 0 .75rem; }
+  li, details { padding: .35rem 0; }
+  summary { cursor: pointer; }
+  a { text-underline-offset: 3px; }
+</style>

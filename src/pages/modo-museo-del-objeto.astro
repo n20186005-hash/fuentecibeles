@@ -8,26 +8,36 @@ const schema = {
   '@context': 'https://schema.org', '@type': 'WebPage',
   '@id': 'https://fuentecibeles.com/modo-museo-del-objeto/#webpage',
   url: 'https://fuentecibeles.com/modo-museo-del-objeto/', name: title, description,
-  inLanguage: 'es-MX', dateModified: '2026-12-01',
+  inLanguage: 'es-MX', dateModified: '2026-12-08',
   author: {'@type':'Organization', name:'Guía de la Fuente de Cibeles'},
   about: {'@type':'Museum', name:'Museo del Objeto del Objeto (MODO)',
     address: {'@type':'PostalAddress', streetAddress:'Colima 145, Roma Norte', addressLocality:'Cuauhtémoc, Ciudad de México', postalCode:'06700', addressCountry:'MX'},
     hasMap: mapUrl, sameAs: ['https://elmodo.mx/', 'https://artsandculture.google.com/partner/museo-del-objeto-del-objeto']}
 };
 ---
-<BaseLayout title={title} description={description} schema={schema}>
+<BaseLayout title={title} description={description} schema={schema} ogImage="/images/modo-fachada-2016.jpg" ogImageAlt="Fachada del MODO en Roma Norte">
   <article class="modo">
     <header class="modo-hero">
       <div class="shell">
         <p class="eyebrow light">Roma Norte · Diseño y cultura cotidiana</p>
         <h1>MODO: llegar a Colima 145</h1>
         <p class="modo-lede">El Museo del Objeto del Objeto es una parada para mirar la historia de México a través de las cosas que usamos. Su destino es una puerta en la calle Colima, distinta de la glorieta de Cibeles.</p>
+        <p>Martes a domingo, 10:00–18:00 · 4.1 / 5 en Tripadvisor (58 opiniones)</p>
         <a class="button button--light" href={mapUrl} target="_blank" rel="noopener noreferrer">Localizar el museo en el mapa</a>
       </div>
     </header>
     <div class="shell modo-body">
-      <p><a href="/">Fuente de Cibeles</a> / MODO</p>
-      <p class="muted">Edición: Guía de la Fuente de Cibeles · Fuentes revisadas el 30 de noviembre de 2026.</p>
+      <p><a href="/">Fuente de Cibeles</a> / <a href="/cerca/">Lugares cercanos</a> / MODO</p>
+      <section aria-labelledby="datos">
+        <h2 id="datos">Datos para la visita</h2>
+        <dl>
+          <dt>Administración</dt><dd>Museo del Objeto del Objeto (MODO)</dd>
+          <dt>Dirección</dt><dd>Colima 145, Roma Norte, Cuauhtémoc, 06700 Ciudad de México</dd>
+          <dt>Horario</dt><dd>Martes a domingo, 10:00–18:00, según la página de visita del museo.</dd>
+          <dt>Entrada</dt><dd>General: 80 MXN. Estudiantes, maestros, INAPAM y vecinos de la Roma con INE: 40 MXN. Menores de 12 años: entrada gratuita.</dd>
+          <dt>Transporte</dt><dd>Metro Insurgentes (Línea 1) o Metrobús Durango y Álvaro Obregón (Línea 1).</dd>
+        </dl>
+      </section>
       <figure class="modo-photo">
         <img src="/images/modo-fachada-2016.jpg" width="1000" height="1500" loading="lazy" decoding="async" alt="Fachada del MODO en Roma Norte, con una bandera morada del museo, fotografiada en 2016" />
         <figcaption>Fotografía de archivo del 26 de septiembre de 2016: no documenta la exposición ni las condiciones de acceso actuales. Foto: <a href="https://commons.wikimedia.org/wiki/File:Bandera_colgada_de_la_fachada_del_Museo_del_Objeto_del_Objeto.jpg">Cristofor Ferrandis / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Orientación EXIF corregida, imagen reducida y recomprimida; sin recorte.</figcaption>
@@ -46,12 +56,25 @@ const schema = {
         <p>Si sales de Cibeles, fija primero Plaza Villa de Madrid como origen y Colima 145 como destino en el mapa. Revisa el itinerario peatonal y los cruces que te propone. Decide si haces primero la plaza o el museo según la exposición y el acceso confirmado; no hay un tiempo de caminata garantizado.</p>
       </section>
       <section aria-labelledby="condiciones"><h2 id="condiciones">Antes de entrar</h2>
-        <p>Consulta la <a href="https://elmodo.mx/ubicacion/">página oficial de visita</a> para confirmar apertura, tarifa aplicable y condiciones de la exposición. Las fuentes consultadas difieren sobre la apertura del martes; confirma con el museo si planeas ir ese día. Esta guía no fija un precio ni garantiza que las salas estén abiertas.</p>
+        <p>Consulta la <a href="https://elmodo.mx/ubicacion/">página oficial de visita</a> para confirmar apertura, tarifa aplicable y condiciones de la exposición. Consulta también la exposición en cartelera para elegir la fecha de tu visita.</p>
         <p>El museo informa que no dispone de estacionamiento propio ni de elevador para el acceso en silla de ruedas. Si necesitas apoyo para desplazarte por el inmueble, consulta directamente qué espacios puedes recorrer antes de organizar el traslado.</p>
       </section>
       <section aria-labelledby="plan"><h2 id="plan">Un plan sencillo desde Cibeles</h2>
         <ol><li>Revisa la exposición y las condiciones publicadas por el MODO.</li><li>Compara el traslado desde tu punto de salida hasta Colima 145.</li><li>Al llegar, verifica en la puerta las condiciones para entrar a las salas.</li><li>Si combinas ambas paradas, vuelve a la <a href="/#visita">guía de visita de la Fuente de Cibeles</a> para planear la parte de la plaza.</li></ol>
         <p>Para explorar el tema antes del viaje, la ficha del MODO en Google Arts &amp; Culture permite consultar piezas y relatos digitales. Esa consulta ayuda a elegir según tus intereses; no confirma qué objetos estarán en exhibición física.</p>
+      </section>
+      <section aria-labelledby="opiniones">
+        <h2 id="opiniones">Opiniones de visitantes</h2>
+        <p>4.1 de 5 · 58 opiniones en <a href="https://www.tripadvisor.com.mx/Attraction_Review-g150800-d3929678-Reviews-MODO_Museo_del_Objeto_del_Objeto-Mexico_City_Central_Mexico_and_Gulf_Coast.html">Tripadvisor</a> · consulta del 8 de diciembre de 2026.</p>
+        <p><a href={mapUrl}>Ver la ficha del MODO en Google Maps</a>.</p>
+      </section>
+      <section aria-labelledby="preguntas">
+        <h2 id="preguntas">Preguntas frecuentes</h2>
+        <details><summary>¿Hay una colección permanente en sala?</summary><p>El museo selecciona piezas de su acervo para exposiciones temporales. Revisa el tema en cartelera antes de ir.</p></details>
+        <details><summary>¿Qué estación de Metrobús me deja en la Roma?</summary><p>Durango y Álvaro Obregón, ambas en la Línea 1, sirven como puntos de llegada. Escribe Colima 145 como destino del tramo a pie.</p></details>
+        <details><summary>¿El museo tiene elevador?</summary><p>El edificio histórico carece de elevador para sillas de ruedas. Pregunta al museo por las salas a las que puedes acceder.</p></details>
+        <details><summary>¿Los niños pagan boleto?</summary><p>La página del museo anuncia entrada gratuita a menores de 12 años.</p></details>
+        <details><summary>¿Dónde puedo mirar piezas desde casa?</summary><p>La ficha del museo en Google Arts &amp; Culture reúne objetos y recorridos digitales.</p></details>
       </section>
     </div>
   </article>
@@ -66,6 +89,10 @@ const schema = {
   .modo-photo { max-width: 580px; margin: 2rem auto; }
   .modo-photo img { width: 100%; height: auto; object-fit: contain; }
   .modo-photo figcaption { margin-top: .8rem; font-size: .82rem; line-height: 1.6; overflow-wrap: anywhere; }
+  dt { font-weight: 700; }
+  dd { margin: 0 0 .7rem; }
+  details { padding: .35rem 0; }
+  summary { cursor: pointer; }
   li { padding: .4rem 0; }
   a { text-underline-offset: 3px; }
   @media(max-width: 640px) { .modo-hero { padding-top: 140px; } }

@@ -1,0 +1,423 @@
+[
+  {
+    "slug": "parque-mexico",
+    "name": "Parque México",
+    "area": "Hipódromo · Condesa",
+    "address": "Av. México s/n, Hipódromo, Cuauhtémoc, 06100 Ciudad de México",
+    "operator": "Alcaldía Cuauhtémoc",
+    "hours": "Parque público al aire libre",
+    "price": "Entrada libre",
+    "transit": "Desde Cibeles toma avenida Oaxaca hacia avenida Sonora y sigue hacia avenida México. Para llegar en Metro, usa Chilpancingo (Línea 9) y entra al parque por el lado sur.",
+    "description": "Entre el anfiteatro art déco y los senderos arbolados del Parque México se entiende cómo se diseñó el Hipódromo como barrio para caminar. Inaugurado en 1927, el parque lleva también el nombre de General San Martín. Reserva unos treinta a cuarenta y cinco minutos para mirar los detalles del foro y dar una vuelta bajo los árboles.",
+    "highlights": [
+      "En el Foro Lindbergh, mira cómo las cinco columnas y sus pérgolas delimitan el espacio escénico abierto.",
+      "La Fuente de los Cántaros, de José María Fernández Urbina, ofrece un contrapunto escultórico a la geometría del foro.",
+      "Los senderos interiores alternan espacios abiertos y sombra. Cruza por el centro si quieres conservar el contraste con el tránsito de avenida México."
+    ],
+    "route": [
+      "Entra desde avenida México y busca la plaza abierta del Foro Lindbergh.",
+      "Recorre la plaza hasta la Fuente de los Cántaros y gira a los senderos arbolados.",
+      "Sal hacia avenida México para continuar a Ámsterdam o al vecino Parque España."
+    ],
+    "photoTip": "Desde el borde de la explanada del Foro Lindbergh puedes incluir las columnas, las pérgolas y parte del suelo en un mismo encuadre.",
+    "lodging": "Hipódromo es la base más directa para volver caminando tras un paseo. Busca una habitación interior si priorizas el silencio cerca de avenidas con restaurantes.",
+    "faq": [
+      [
+        "¿Necesito boleto para pasear por el parque?",
+        "No, los jardines y andadores de uso público tienen entrada libre."
+      ],
+      [
+        "¿El Foro Lindbergh es otro parque?",
+        "Es el conjunto art déco dentro del propio Parque México."
+      ],
+      [
+        "¿Puedo unirlo con Parque España?",
+        "Sí, enlázalos a pie por avenida México y Sonora. Son dos parques distintos."
+      ],
+      [
+        "¿Por dónde conviene llegar con carriola?",
+        "Entra desde un acceso de avenida México y prioriza los senderos pavimentados."
+      ],
+      [
+        "¿Cuánto tiempo reservo?",
+        "Calcula entre treinta y cuarenta y cinco minutos para el foro y una vuelta por el arbolado."
+      ]
+    ],
+    "source": "https://mexicocity.cdmx.gob.mx/venues/parque-mexico/",
+    "photoAuthor": "Gobierno de la Ciudad de México",
+    "imageAlt": "Foro Lindbergh y su explanada art déco en Parque México",
+    "image": "/images/nearby/parque-mexico.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_M%C3%A9xico_-_Foro_Lindbergh.jpg",
+    "rating": {
+      "value": 4.6,
+      "count": 31,
+      "date": "2026-12-08",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d2587949-Reviews-Mexico_Park-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+      "platform": "Tripadvisor"
+    }
+  },
+  {
+    "slug": "parque-espana",
+    "name": "Parque España",
+    "area": "Condesa · Roma Norte",
+    "address": "Parque España, entre avenida Sonora y avenida Nuevo León, Condesa, Cuauhtémoc, 06140 Ciudad de México",
+    "operator": "Alcaldía Cuauhtémoc",
+    "hours": "Parque público al aire libre",
+    "price": "Entrada libre",
+    "transit": "Desde la Fuente de Cibeles sigue Durango hacia el poniente hasta avenida Veracruz. Desde Metro Chapultepec (Línea 1), toma avenida Veracruz en dirección a la Condesa.",
+    "description": "En la frontera entre Roma Norte y Condesa, Parque España funciona como pausa de barrio: bancas bajo árboles, senderos cortos y una vuelta junto al puente del estanque. El parque, diseñado por José Luis Cuevas, se inauguró en 1921 en el lugar que había servido de entrada al antiguo Hipódromo de la Condesa.",
+    "highlights": [
+      "Busca la mano abierta del monumento a Lázaro Cárdenas, que recuerda la acogida mexicana del exilio republicano español.",
+      "Acércate al puente rústico del estanque para ver la vegetación a ambos lados del paso.",
+      "Los accesos de Sonora y Nuevo León marcan dos maneras de continuar: hacia Hipódromo o hacia las calles de la Condesa."
+    ],
+    "route": [
+      "Llega por Durango y cruza hacia el parque por el paso señalizado.",
+      "Recorre el andador hasta el puente y vuelve por el lado del monumento.",
+      "Termina junto a avenida Sonora si vas a combinar la visita con Parque México."
+    ],
+    "photoTip": "Desde un andador lateral, encuadra el puente del estanque con ramas por encima para conservar la escala del jardín.",
+    "lodging": "Condesa es práctica para volver caminando desde ambos parques. Si tu itinerario incluye Cibeles y Reforma, el extremo occidental de Roma Norte también queda bien conectado.",
+    "faq": [
+      [
+        "¿Es el mismo parque que Parque México?",
+        "No. Parque España queda entre Sonora y Nuevo León. Parque México tiene el Foro Lindbergh y se abre sobre avenida México."
+      ],
+      [
+        "¿Qué representa el monumento de la mano?",
+        "La acogida en México de personas exiliadas tras la Guerra Civil española."
+      ],
+      [
+        "¿Es buena parada con niños?",
+        "Sí. La vuelta es corta y permite alternar los senderos con una pausa antes de seguir a Parque México."
+      ],
+      [
+        "¿Puedo enlazarlo con Cibeles?",
+        "Sí. Sigue el eje de Durango y cruza por los pasos de avenida Veracruz."
+      ],
+      [
+        "¿Qué salida tomo hacia Hipódromo?",
+        "El lado de avenida Sonora facilita el enlace hacia avenida México."
+      ]
+    ],
+    "source": "https://mexicocity.cdmx.gob.mx/venues/parque-espana/",
+    "photoAuthor": "LEG95",
+    "imageAlt": "Arbolado y andadores del Parque España, colonia Condesa",
+    "image": "/images/nearby/parque-espana.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:%C3%81rboles_de_Parque_Espa%C3%B1a_en_Colonia_Condesa.jpg",
+    "rating": {
+      "value": 4.0,
+      "count": 38,
+      "date": "2026-12-08",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d7790450-Reviews-Parque_Espana-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+      "platform": "Tripadvisor"
+    }
+  },
+  {
+    "slug": "camellon-alvaro-obregon",
+    "name": "Camellón Álvaro Obregón",
+    "area": "Roma Norte",
+    "address": "Avenida Álvaro Obregón, de avenida Oaxaca a avenida Cuauhtémoc, Roma Norte, Cuauhtémoc, Ciudad de México",
+    "operator": "Alcaldía Cuauhtémoc",
+    "hours": "Andador público al aire libre",
+    "price": "Paseo gratuito",
+    "transit": "Desde Cibeles toma avenida Oaxaca hasta el inicio del camellón. Para entrar a mitad del paseo, desciende del Metrobús Línea 1 en Álvaro Obregón, sobre Insurgentes.",
+    "description": "Álvaro Obregón reúne en su camellón de adoquines las fuentes de cantera y las esculturas que le dan ritmo a la avenida. El tramo entre Oaxaca y Cuauhtémoc se disfruta tanto desde el eje central como desde las banquetas, donde las fachadas de la Roma aparecen encima de terrazas y locales.",
+    "highlights": [
+      "Compara la escala de las fuentes y sus pedestales entre distintas cuadras.",
+      "La hilera de árboles marca una perspectiva continua que se interrumpe en los cruces más anchos.",
+      "Alrededor de Insurgentes se percibe el cambio entre el paseo de barrio y una de las grandes avenidas de la ciudad."
+    ],
+    "route": [
+      "Empieza en la esquina de Oaxaca y Álvaro Obregón y avanza al oriente por el camellón.",
+      "Cruza Insurgentes en el semáforo y retoma el andador en la siguiente cuadra.",
+      "Continúa hasta avenida Cuauhtémoc o regresa alternando camellón y banquetas."
+    ],
+    "photoTip": "Junto al cruce de Insurgentes, fotografía la perspectiva del camellón desde un tramo peatonal y deja que las hileras de árboles guíen el encuadre.",
+    "lodging": "Busca alojamiento en las calles laterales de Roma Norte si quieres salir a comer y caminar sin estar directamente sobre la avenida.",
+    "faq": [
+      [
+        "¿Dónde empieza y dónde termina el tramo de paseo?",
+        "Se extiende entre las avenidas Oaxaca y Cuauhtémoc."
+      ],
+      [
+        "¿Es una calle peatonal?",
+        "La avenida mantiene carriles de tráfico. El paseo se hace por el camellón y las banquetas."
+      ],
+      [
+        "¿Dónde puedo incorporarme desde transporte público?",
+        "La estación Álvaro Obregón del Metrobús Línea 1 queda en el cruce con Insurgentes."
+      ],
+      [
+        "¿Vale la pena aunque no haga el recorrido completo?",
+        "Sí. El tramo entre Oaxaca e Insurgentes permite ver el camellón y conectar con Cibeles."
+      ],
+      [
+        "¿Dónde conviene cruzar Insurgentes?",
+        "En los pasos semaforizados. El tráfico interrumpe el camellón a esa altura."
+      ]
+    ],
+    "source": "https://cuauhtemoc.cdmx.gob.mx/wp-content/uploads/2021/09/Roma-norte_baja.pdf#page=61",
+    "photoAuthor": "ProtoplasmaKid",
+    "imageAlt": "Camellón Álvaro Obregón en el cruce con avenida Insurgentes",
+    "image": "/images/nearby/camellon-alvaro-obregon.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_%C3%81lvaro_Obreg%C3%B3n_e_Insurgentes%2C_colonia_Roma.jpg"
+  },
+  {
+    "slug": "mercado-medellin",
+    "name": "Mercado Medellín",
+    "area": "Roma Sur",
+    "address": "Campeche 101, esquina Medellín, Roma Sur, Cuauhtémoc, 06760 Ciudad de México",
+    "operator": "Alcaldía Cuauhtémoc · locatarios del Mercado Melchor Ocampo",
+    "hours": "Lunes a sábado 8:00–18:00 y domingo 8:00–17:00; cada puesto lleva su horario",
+    "price": "Entrada libre; compras y comidas se pagan por separado",
+    "transit": "Desde Cibeles sigue Medellín hacia el sur hasta Campeche. En transporte público llega por Metro Chilpancingo (Línea 9) o por Metrobús Campeche (Línea 1).",
+    "description": "El Mercado Medellín, oficialmente Mercado Melchor Ocampo, es el punto de Roma Sur para buscar productos de México, el Caribe y Sudamérica en unos cuantos pasillos. Los vendedores latinoamericanos se fueron instalando en el entorno después del sismo de 1985. En una sola visita puedes pasar de las verduras para la comida diaria al café colombiano y los ingredientes para preparar arepas.",
+    "highlights": [
+      "Fíjate en los productos que conectan el mercado con distintas cocinas, desde yuca hasta café y harinas.",
+      "Los comedores permiten transformar una vuelta de compras en pausa para el almuerzo. Revisa la carta y los precios antes de sentarte.",
+      "Pregunta cómo se cocina un ingrediente que te llame la atención: el mostrador es buen lugar para descubrir con qué acompañarlo."
+    ],
+    "route": [
+      "Entra en Campeche, junto al cruce con Medellín, y haz una primera vuelta para orientarte.",
+      "Revisa los puestos de productos secos y frescos antes de elegir qué llevar.",
+      "Para comer, pregunta por el menú del día y deja la compra de perecederos para el final."
+    ],
+    "photoTip": "Pide permiso en el puesto y encuadra de lado las verduras de temporada y las banderas. Mantén libre el eje del pasillo.",
+    "lodging": "Roma Sur facilita una visita por la mañana. Desde Hipódromo puedes combinar el mercado con Parque México en un mismo paseo.",
+    "faq": [
+      [
+        "¿Mercado Melchor Ocampo y Mercado Medellín son el mismo lugar?",
+        "Sí. Melchor Ocampo es su nombre oficial y Medellín es el que toma de la calle."
+      ],
+      [
+        "¿Qué tipo de productos encuentro?",
+        "Yuca, café colombiano e ingredientes para arepas, además de frutas, verduras y abarrotes de proveedores mexicanos."
+      ],
+      [
+        "¿Conviene llevar efectivo?",
+        "Sí, lleva billetes pequeños. Los medios de pago se consultan en cada puesto."
+      ],
+      [
+        "¿Se puede comer en el mercado?",
+        "Sí. Recorre los pasillos y elige entre los comedores y puestos de preparación."
+      ],
+      [
+        "¿Qué estación sirve para llegar?",
+        "El Metrobús Campeche y el Metro Chilpancingo son opciones para continuar a pie."
+      ]
+    ],
+    "source": "https://mexicocity.cdmx.gob.mx/venues/mercado-medellin/",
+    "photoAuthor": "Karinadejesus",
+    "imageAlt": "Puesto de verduras con banderas de México y Colombia en Mercado Medellín",
+    "image": "/images/nearby/mercado-medellin.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Puesto_de_verduras_en_el_Mercado_Medell%C3%ADn.jpg"
+  },
+  {
+    "slug": "casa-gilardi",
+    "name": "Casa Gilardi",
+    "area": "San Miguel Chapultepec",
+    "address": "General Antonio León 82, San Miguel Chapultepec I Sección, Miguel Hidalgo, 11850 Ciudad de México",
+    "operator": "Casa Gilardi · residencia privada",
+    "hours": "Visitas guiadas con reserva. Lunes a sábado a las 10:00, 11:30 y 13:00",
+    "price": "600 MXN por persona, en efectivo, según el recinto",
+    "transit": "Desde Cibeles, llega a Metro Chapultepec por avenida Chapultepec. Continúa hacia San Miguel Chapultepec para buscar la puerta en General Antonio León 82.",
+    "description": "Casa Gilardi fue el último proyecto residencial completo de Luis Barragán. Desde la calle es una vivienda más del barrio. Dentro, un corredor amarillo prepara el paso a la estancia y a la alberca, donde la luz natural cambia la lectura del muro azul y el plano rojo. El recorrido es guiado porque la casa sigue habitada.",
+    "highlights": [
+      "El pasillo amarillo dosifica la luz al pasar de la planta de entrada a la parte más conocida de la casa.",
+      "La alberca forma parte visual de la zona de estar. Observa los reflejos y el encuentro de los planos verticales.",
+      "La visita a escala doméstica permite apreciar decisiones de circulación, color y textura que pasan inadvertidas en fotografías aisladas."
+    ],
+    "route": [
+      "Reserva por el sitio de Casa Gilardi y guarda la confirmación antes de salir.",
+      "Llega unos minutos antes a General Antonio León 82 con el importe exacto en efectivo.",
+      "Durante el recorrido, fíjate primero en cómo cambia la luz entre el corredor y la estancia; después recorre las calles del barrio hasta una galería o un café."
+    ],
+    "photoTip": "Desde la banqueta de General Antonio León, encuadra la fachada junto a los edificios vecinos. Dentro, sigue las indicaciones del guía sobre fotografía.",
+    "lodging": "San Miguel Chapultepec es la base más cercana para visitar arquitectura y galerías. Condesa ofrece más opciones para unir la visita con Parque México y Cibeles.",
+    "faq": [
+      [
+        "¿Puedo entrar sin reservar?",
+        "La casa recibe visitas guiadas exclusivamente con reserva previa en su sitio web."
+      ],
+      [
+        "¿Cuánto dura la visita?",
+        "El recorrido guiado publicado por la casa dura aproximadamente una hora."
+      ],
+      [
+        "¿Cómo se paga?",
+        "La tarifa de visita regular publicada es de 600 pesos mexicanos por persona y se paga en efectivo."
+      ],
+      [
+        "¿Tiene estacionamiento o acceso adaptado?",
+        "La casa informa que no dispone de estacionamiento ni de accesos adaptados."
+      ],
+      [
+        "¿Puedo llevar comida o bebida?",
+        "No se permite entrar con bebidas ni alimentos."
+      ]
+    ],
+    "source": "https://casagilardi.mx/",
+    "photoAuthor": "TSolange",
+    "imageAlt": "Fachada de Casa Gilardi en San Miguel Chapultepec",
+    "image": "/images/nearby/casa-gilardi.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Casa_Gilardi_de_Luis_Barrag%C3%A1n%2C_2024.jpg",
+    "rating": {
+      "value": 4.0,
+      "count": 32,
+      "date": "2026-12-08",
+      "url": "https://www.tripadvisor.com.mx/Attraction_Review-g150800-d12526387-Reviews-Casa_Gilardi-Mexico_City_Central_Mexico_and_Gulf_Coast.html",
+      "platform": "Tripadvisor"
+    }
+  },
+  {
+    "slug": "parque-lira",
+    "name": "Parque Lira",
+    "area": "San Miguel Chapultepec · Tacubaya",
+    "address": "Av. Parque Lira 136, San Miguel Chapultepec I Sección, Miguel Hidalgo, 11850 Ciudad de México",
+    "operator": "Alcaldía Miguel Hidalgo",
+    "hours": "Visita al aire libre; consulta los avisos del acceso para eventos",
+    "price": "Entrada libre al parque",
+    "transit": "Desde Metro Tacubaya sigue hacia el norte por avenida Parque Lira. La estación Parque Lira de Metrobús Línea 2 es otra opción para llegar por el lado de Tacubaya.",
+    "description": "El arco de Parque Lira introduce una escala distinta a la de las avenidas de Tacubaya. El lugar formó parte de una propiedad cuyos jardines tuvieron puentes y fuentes. Su nombre recuerda a la familia de Vicente Lira Mora, propietaria del conjunto antes de la expropiación durante la presidencia de Lázaro Cárdenas.",
+    "highlights": [
+      "El arco neoclásico que da al paseo fue diseñado por Francesco Saverio Cavallari; compáralo de frente y en diagonal.",
+      "La Casa Amarilla pasó a ser sede de la alcaldía Miguel Hidalgo y ayuda a situar la historia de la antigua propiedad.",
+      "La Casa de la Bola, ahora museo, perteneció a la propiedad histórica. Tiene su propia entrada y programa de visitas."
+    ],
+    "route": [
+      "Localiza el arco sobre avenida Parque Lira y mira su relación con el antiguo conjunto.",
+      "Entra al jardín, recorre los andadores y busca el entorno de la Casa Amarilla.",
+      "Si vas a visitar la Casa de la Bola, separa tiempo para su entrada y horario."
+    ],
+    "photoTip": "Fotografía el arco desde el eje del andador para mostrar su proporción con los árboles a los lados.",
+    "lodging": "San Miguel Chapultepec queda bien situado para combinar Parque Lira y Casa Gilardi. Para tener el Metro cerca, compara el acceso exacto desde tu alojamiento.",
+    "faq": [
+      [
+        "¿Por dónde se entra al parque?",
+        "Usa como referencia el arco sobre avenida Parque Lira y el número 136."
+      ],
+      [
+        "¿El parque está dentro del Bosque de Chapultepec?",
+        "Es un parque urbano separado, junto al entorno de Tacubaya."
+      ],
+      [
+        "¿La Casa de la Bola se visita con la misma entrada?",
+        "La Casa de la Bola es un museo aparte con su propio acceso."
+      ],
+      [
+        "¿Cuál es el mejor punto para ver el arco?",
+        "Detente en el eje del acceso y después míralo en diagonal desde el andador."
+      ],
+      [
+        "¿Qué Metro queda cerca?",
+        "Metro Tacubaya queda al sur. Desde allí sube por avenida Parque Lira."
+      ]
+    ],
+    "source": "https://mexicocity.pre.cdmx.gob.mx/venues/parque-lira/",
+    "photoAuthor": "Avecus",
+    "imageAlt": "Acceso histórico de Parque Lira en Ciudad de México",
+    "image": "/images/nearby/parque-lira.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Parque_Lira_en_CDMX_Ciudad_de_M%C3%A9xico_01.jpg"
+  },
+  {
+    "slug": "centro-cultural-bella-epoca",
+    "name": "Centro Cultural Bella Época",
+    "area": "Hipódromo · Condesa",
+    "address": "Av. Tamaulipas 202 esq. Benjamín Hill, Hipódromo de la Condesa, Cuauhtémoc, 06170 Ciudad de México",
+    "operator": "Fondo de Cultura Económica",
+    "hours": "Librería: lunes a sábado 9:00–22:00; domingo 9:00–20:00",
+    "price": "Acceso libre a la librería; consulta costos de funciones y actividades",
+    "transit": "Desde Metro Patriotismo (Línea 9), camina hacia Benjamín Hill y continúa hasta la esquina con avenida Tamaulipas. Desde Parque México cruza por las calles interiores del Hipódromo.",
+    "description": "El antiguo Cine Lido de 1942 acoge hoy la Librería Rosario Castellanos del Fondo de Cultura Económica. La intervención de Teodoro González de León incorporó la librería, una sala de cine y zonas de lectura al edificio de la Condesa. En el interior, el techo luminoso de Jan Hendrix conserva el efecto de entrar en una sala de gran escala.",
+    "highlights": [
+      "La fachada retiene líneas art déco y recuerda el origen cinematográfico del edificio.",
+      "El techo iluminado de Jan Hendrix cambia el carácter de la sala de lectura principal.",
+      "La librería lleva el nombre de la escritora y diplomática Rosario Castellanos y cuenta con sección de lectura infantil."
+    ],
+    "route": [
+      "Detente frente a la entrada y mira el remate y la altura de la fachada.",
+      "Recorre la sala principal y toma la sección infantil o de literatura como segunda parada.",
+      "Consulta la cartelera del cine si vas a quedarte para una función; su programación tiene su propio horario."
+    ],
+    "photoTip": "En la esquina de Tamaulipas y Benjamín Hill, toma una perspectiva que conserve el borde de la marquesina y el perfil del antiguo cine.",
+    "lodging": "Hipódromo y Condesa permiten regresar caminando después de una función. Si llegas desde otro barrio, compara la ruta de vuelta por Metro Patriotismo.",
+    "faq": [
+      [
+        "¿Puedo entrar aunque no compre un libro?",
+        "Sí, puedes recorrer la librería y sus secciones sin comprar."
+      ],
+      [
+        "¿Hasta qué hora abre los domingos?",
+        "La librería abre los domingos de 9:00 a 20:00 según el Fondo de Cultura Económica."
+      ],
+      [
+        "¿Qué edificio había antes?",
+        "Aquí abrió el Cine Lido en 1942, posteriormente llamado Cine Bella Época."
+      ],
+      [
+        "¿El cine comparte el horario de la librería?",
+        "Consulta el programa de cine para elegir una función concreta."
+      ],
+      [
+        "¿Es una buena visita con niños?",
+        "La sección de lectura infantil permite hacer una parada breve bajo techo durante el paseo por Condesa."
+      ]
+    ],
+    "source": "https://www.fondodeculturaeconomica.com/LibreriasEstado/9",
+    "photoAuthor": "Cristofor Ferrandis",
+    "imageAlt": "Fachada del Centro Cultural Bella Época en avenida Tamaulipas",
+    "image": "/images/nearby/centro-cultural-bella-epoca.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fachada_del_Centro_Cultural_Bella_%C3%89poca.jpg"
+  },
+  {
+    "slug": "avenida-amsterdam",
+    "name": "Avenida Ámsterdam",
+    "area": "Hipódromo · Condesa",
+    "address": "Avenida Ámsterdam, Hipódromo, Cuauhtémoc, 06100 Ciudad de México; inicio sugerido en glorieta Popocatépetl",
+    "operator": "Alcaldía Cuauhtémoc",
+    "hours": "Andador público al aire libre",
+    "price": "Paseo gratuito",
+    "transit": "Desde Cibeles sigue el enlace hacia avenida Sonora y entra a Ámsterdam por su arco norte. Desde Metrobús Sonora (Línea 1), camina hacia el poniente para alcanzar el mismo tramo.",
+    "description": "La curva de avenida Ámsterdam conserva en el trazado urbano la memoria de la pista del antiguo hipódromo. Si recorres su camellón puedes leer ese óvalo a través de tres glorietas: Popocatépetl, Iztaccíhuatl y Citlaltépetl. Las fachadas de distintas décadas, las tiendas pequeñas y la arboleda hacen que cada tramo cambie aunque el paseo vuelva al mismo punto.",
+    "highlights": [
+      "La forma elíptica se aprecia mejor siguiendo el camellón en vez de tomar atajos por las calles radiales.",
+      "Las glorietas son referencias útiles para decidir en qué tramo estás y ajustar la caminata.",
+      "Fíjate en los balcones, relieves y remates de esquina. El cambio de perspectiva revela detalles que se pierden desde el coche."
+    ],
+    "route": [
+      "Empieza en la glorieta Popocatépetl y sigue el camellón por el lado oriental del óvalo.",
+      "Camina hasta las glorietas de Iztaccíhuatl y Citlaltépetl, usando los cruces marcados.",
+      "Completa la vuelta por el lado contrario o toma un enlace a avenida México para visitar el parque."
+    ],
+    "photoTip": "Desde una recta corta del camellón, coloca la curva y el arbolado en el mismo cuadro. Evita posar en la zona de giro de las glorietas.",
+    "lodging": "Hipódromo permite volver al circuito por distintas calles. Las habitaciones interiores son una opción si tu alojamiento queda encima de restaurantes.",
+    "faq": [
+      [
+        "¿Dónde se inicia la caminata?",
+        "La glorieta Popocatépetl es un inicio fácil de ubicar desde Sonora."
+      ],
+      [
+        "¿La avenida hace una vuelta completa?",
+        "Sí, el antiguo trazado del hipódromo explica el óvalo que puedes recorrer por el camellón."
+      ],
+      [
+        "¿Es lo mismo que Parque México?",
+        "El parque está sobre avenida México y tiene su propio circuito interior. Ámsterdam es la avenida ovalada del barrio."
+      ],
+      [
+        "¿Puedo hacer sólo medio recorrido?",
+        "Sí. Usa las glorietas como puntos de referencia y enlaza desde una calle radial hacia avenida México."
+      ],
+      [
+        "¿La avenida es exclusivamente peatonal?",
+        "No. Camina por el camellón o las banquetas y usa los pasos señalizados para los cruces."
+      ]
+    ],
+    "source": "https://mexicocity.cdmx.gob.mx/venues/avenida-amsterdam/",
+    "photoAuthor": "Estef93",
+    "imageAlt": "Camellón arbolado de avenida Ámsterdam, Hipódromo",
+    "image": "/images/nearby/avenida-amsterdam.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Avenida_%C3%81msterdam_en_la_Colonia_Condesa_en_la_Ciudad_de_M%C3%A9xico.jpg"
+  }
+]
