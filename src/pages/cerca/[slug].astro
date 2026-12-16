@@ -1,4 +1,5 @@
 ---
+import visits from '../../data/visits.json';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { nearbyGroups, nearbyPath, type NearbyPlace } from '../../data/nearby';
 export const prerender = true;
@@ -13,7 +14,13 @@ interface Props {
   nearby: NearbyPlace[];
 }
 const { place, nearby } = Astro.props;
-const title = place.seoTitle ?? `${place.name} en CDMX: qué ver y cómo llegar`;
+const visit = visits[place.slug as keyof typeof visits];
+const next = nearbyGroups.flatMap(group => group.places).find(p => p.slug === visit.next)!;
+const faq = [...place.faq, ...visit.faq];
+if (faq.length !== 12 || !next || visit.labels.length !== place.highlights.length) throw new Error(place.slug);
+const withArticle = (name:string) => (/^(Alameda|Biblioteca|Casa|Avenida|Torre|Fuente|Estela|Plaza|Parroquia|Catedral)/.test(name) ? 'la ' : 'el ') + name;
+const destination = withArticle(place.name);
+const title = `Qué hacer en ${destination} | Guía de visita en CDMX`;
 const imageAlt = place.imageAlt ?? `${place.name} en Ciudad de México`;
 const mapUrl = place.mapUrl ?? 'https://www.google.com/maps/search/?api=1&query=' +
   encodeURIComponent(`${place.name}, ${place.address}${place.address.includes('Ciudad de México') ? '' : ', Ciudad de México'}`);
@@ -38,13 +45,13 @@ const schema = {
   address: { '@type': 'PostalAddress', streetAddress: place.address, addressLocality: 'Ciudad de México', addressCountry: 'MX' },
 };
 ---
-<BaseLayout title={title} description={place.seoDescription ?? place.description} schema={schema} ogImage={place.image} ogImageAlt={imageAlt}>
+<BaseLayout guide={{name:place.name,address:place.address,mapUrl}} title={title} description={place.seoDescription ?? place.description} schema={schema} ogImage={place.image} ogImageAlt={imageAlt}>
   <article>
     <header class="guide-hero">
       <div class="shell">
         <p class="eyebrow light">{place.area} · Ciudad de México</p>
-        <h1>{place.name}</h1>
-        <p class="guide-lede">{place.tagline ?? place.description}</p>
+        <h1>Qué hacer en {destination}</h1>
+        <p class="guide-lede">{place.tagline ?? visit.labels.join(" · ")}</p>
         <p>{place.hours}</p>
         {place.ticketsUrl && <p>{place.price} <a class="button button--light" href={place.ticketsUrl}>Comprar boletos oficiales</a></p>}
         {rating && <p>{rating.value} / 5 · {rating.count.toLocaleString('es-MX')} opiniones en {rating.platform ?? 'Google Maps'}</p>}
@@ -54,46 +61,47 @@ const schema = {
     <div class="shell guide-body">
       <nav aria-label="Ruta de navegación"><a href="/">Fuente de Cibeles</a> / <a href="/cerca/">Lugares cercanos</a> / {place.name}</nav>
       <section>
-        <h2>Explora {place.name}</h2>
+        <h2>Por qué visitar este lugar</h2>
         <p>{place.description}</p>
-        {Boolean(place.tips?.length) && <><h3>Consejos para la visita</h3>
-          <ul>{place.tips?.map(tip => <li>{tip}</li>)}</ul></>}
-        <h3>Lo que distingue al lugar</h3>
-        <ul>{place.highlights.map(item => <li>{item}</li>)}</ul>
-      </section>
-      <section>
-        <h2>Sobre {place.name}</h2>
         <p><strong>Administración:</strong> {place.operator} · <a href={place.source}>Información de visita</a></p>
         <figure>
           <img src={place.image} alt={imageAlt} loading="lazy" decoding="async" />
           <figcaption><a href={place.photoSource}>{place.photoAuthor ?? place.photoCredit ?? 'Datos de la fotografía y autoría'}</a>{place.photoLicense && ` · ${place.photoLicense}`}</figcaption>
         </figure>
       </section>
+      <section id="imperdibles">
+        <h2>Qué ver en {destination}</h2>
+        {place.highlights.map((item,i) => <><h3>{i+1}. {visit.labels[i]}</h3><p>{item}</p></>)}
+      </section>
       <section>
-        <h2>Datos para la visita</h2>
+        <h2>Historia y vida local</h2>
+        {place.about?.map(paragraph => <p>{paragraph}</p>)}
+        <h3>Otra forma de explorar el lugar</h3><p>{visit.local}</p>
+      </section>
+      <section id="plan">
+        <h2>Itinerario recomendado</h2>
+        <ol>{place.route.map(step => <li>{step}</li>)}</ol>
+        <h3>Para seguir hacia {withArticle(next.name)}</h3>
+        <p>{visit.link}</p><p><a href={nearbyPath(next)}>Ver la siguiente guía →</a></p>
+      </section>
+      <section>
+        <h2>Cuándo ir</h2><p>{visit.when}</p>
+        <h3>Cómo llegar y moverse</h3><p>{place.transit}</p>
+        <p><a href={mapUrl}>{place.address}</a></p>
+      </section>
+      <section>
+        <h2>Datos y consejos para la visita</h2>
         <table>
           <tbody>
             <tr><th scope="row">Dirección</th><td>{place.address}</td></tr>
             <tr><th scope="row">Zona</th><td>{place.area}</td></tr>
             <tr><th scope="row">Horario</th><td>{place.hours}</td></tr>
             <tr><th scope="row">Entrada</th><td>{place.price}</td></tr>
-            {place.visitTime && <tr><th scope="row">Tiempo de visita estimado</th><td>{place.visitTime}</td></tr>}
+
           </tbody>
         </table>
-        <h3>Horario de apertura</h3>
-        <p>{place.hours}</p>
-        <h3>Boletos y precios</h3>
-        <p>{place.price} {place.ticketsUrl && <a href={place.ticketsUrl}>Comprar boletos oficiales</a>}</p>
-        <h3>Transporte</h3>
-        <p>{place.transit}</p>
-      </section>
-      {Boolean(place.about?.length) && <section>
-        <h2>Historia, arquitectura y experiencia</h2>
-        {place.about?.map(paragraph => <p>{paragraph}</p>)}
-      </section>}
-      <section>
-        <h2>Cómo organizar el recorrido</h2>
-        <ol>{place.route.map(step => <li>{step}</li>)}</ol>
+        {place.ticketsUrl && <p><a href={place.ticketsUrl}>Comprar boletos oficiales</a></p>}
+        <ul>{place.tips?.map(tip => <li>{tip}</li>)}</ul>
         {Boolean(place.visitorNotes?.length) && <><h3>Antes de ir</h3>
           <ul>{place.visitorNotes?.map(note => <li>{note}</li>)}</ul></>}
       </section>
@@ -109,11 +117,15 @@ const schema = {
         <p><a href={mapUrl}>Ver la ficha del lugar y las opiniones en Google Maps</a></p>
       </section>
       <section>
-        <h2>Preguntas frecuentes</h2>
-        {place.faq.map(([question, answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}
+        <h2>¿Cuánto tiempo dedicarle?</h2><p>{place.visitTime}</p>
+        <h3>¿Vale la pena la visita?</h3><p>{visit.value}</p>
+      </section>
+      <section id="preguntas">
+        <h2>Preguntas frecuentes sobre {destination}</h2>
+        {faq.map(([question, answer]) => <details><summary>{question}</summary><p>{answer}</p></details>)}
       </section>
       <section>
-        <h2>Cómo llegar a {place.name}</h2>
+        <h2 id="llegada">Ubicación y mapa</h2>
         <address>{place.address}</address>
         <p><a href={mapUrl}>Ver este lugar en el mapa de Ciudad de México</a></p>
       </section>
@@ -146,6 +158,6 @@ const schema = {
   ol { list-style: decimal; padding-left: 1.5rem; }
   section ul { list-style: disc; padding-left: 1.5rem; }
   li, details { padding: .35rem 0; }
-  summary { cursor: pointer; }
+  summary { cursor:pointer; font-weight:600; padding:.55rem 0 } details {border-bottom:1px solid var(--line)} details p {padding-bottom:1rem} h3 {margin-bottom:.5rem} h1 {text-wrap:balance;overflow-wrap:anywhere}
   a { text-underline-offset: 3px; }
 </style>

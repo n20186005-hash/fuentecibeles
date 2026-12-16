@@ -1,0 +1,1288 @@
+{
+  "alameda-central": {
+    "labels": [
+      "Senderos y claros",
+      "Hemiciclo a Juárez",
+      "Fuentes mitológicas"
+    ],
+    "local": "Párate donde se cruzan dos diagonales y mira hacia las copas. Desde allí se entiende por qué una fuente que parecía cerrar el camino reaparece a un lado al cambiar de sendero. Repite la prueba desde el borde de avenida Juárez.",
+    "when": "Por la mañana las sombras dibujan el trazado. Al mediodía cruza bajo los árboles y deja los claros para pausas breves.",
+    "value": "Si vienes por el paisaje urbano, recorre el jardín completo. Para dedicar la mañana a los murales basta la mitad oriental.",
+    "next": "palacio-de-bellas-artes",
+    "link": "Termina frente a la fachada de mármol. Antes de entrar al museo, compara el perfil de la cúpula entre las ramas y desde la explanada.",
+    "faq": [
+      [
+        "¿Por dónde se ve el parque desde arriba?",
+        "Desde el mirador de la Torre Latinoamericana se distingue la trama de senderos. Cuenta con entrada aparte."
+      ],
+      [
+        "¿Qué borde elijo para ver arquitectura?",
+        "El sur permite mirar hacia los edificios de avenida Juárez sin salir del jardín."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Entra desde Bellas Artes y gira en la primera fuente para conservar la vista del palacio a la vuelta."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Busquen una figura de agua y adivinen en qué cruce volverá a aparecer."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Citarse junto a «la fuente». Hay varias, así que acuerden el Hemiciclo por el lado del jardín."
+      ]
+    ]
+  },
+  "palacio-de-bellas-artes": {
+    "labels": [
+      "Dos estilos bajo una cúpula",
+      "Murales a gran escala",
+      "Una noche de teatro"
+    ],
+    "local": "En la explanada mira cómo el mármol blanco enmarca las figuras de la portada. Dentro, sigue los contornos geométricos de puertas y lámparas. El cambio de vocabulario entre ambos espacios se reconoce incluso antes de leer las fechas de construcción.",
+    "when": "Para ver pintura elige una franja de apertura del museo. Si vas a una función, reserva un rato antes de la hora impresa para localizar tu acceso.",
+    "value": "Elige las salas para leer historias en imágenes. Si buscas escuchar la acústica del teatro, organiza la salida alrededor de una función.",
+    "next": "alameda-central",
+    "link": "Sal hacia el jardín y camina hasta que puedas ver entera la cubierta de colores. Desde el primer cruce de caminos se aprecia cuánto sobresale sobre los árboles.",
+    "faq": [
+      [
+        "¿Qué llevo para seguir un mural complejo?",
+        "Una reproducción en el teléfono ayuda a ubicar escenas pequeñas sin acercarse demasiado al muro."
+      ],
+      [
+        "¿Cómo separo dos visitas el mismo día?",
+        "Haz los murales primero y deja el paseo por la Alameda entre el museo y la función."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Desde el frente identifica los grupos escultóricos y rodea una esquina para ver el volumen de la sala."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan un personaje del mural y sigan la dirección de sus manos para encontrar la escena siguiente."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Dar por hecho que la hora de la función coincide con el cierre de las salas de exposición."
+      ]
+    ]
+  },
+  "museo-franz-mayer": {
+    "labels": [
+      "Materiales y acabados",
+      "El antiguo hospital",
+      "Diseño en diálogo"
+    ],
+    "local": "Busca un objeto de uso doméstico y fíjate en las zonas de contacto. Un asa, una bisagra o el borde de una taza explican tanto del oficio como la ornamentación. Al volver al claustro, compara el tamaño de la pieza con el de una habitación.",
+    "when": "Empieza por la exposición que tenga acceso por horario y deja el patio como pausa entre colecciones.",
+    "value": "Para ver cómo se vivía con estos objetos, dedica más tiempo al mobiliario. Si te interesa la gráfica, decide según la muestra temporal.",
+    "next": "alameda-central",
+    "link": "Cruza avenida Hidalgo por el paso marcado y sigue una diagonal del jardín. La transición del patio cerrado a las avenidas abiertas se aprecia en pocos minutos.",
+    "faq": [
+      [
+        "¿Cómo distingo técnica y material?",
+        "Busca ambos términos en la ficha. La madera es el soporte y la talla describe cómo se trabajó."
+      ],
+      [
+        "¿Qué mirar en una pieza pequeña?",
+        "Acércate al costado de la vitrina para buscar uniones, cierres o relieves con luz lateral."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Elige una sala de artes decorativas y regresa por el corredor del patio."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Cada quien puede elegir un objeto que aún tendría en casa y explicar qué cambiaría de su diseño."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Dedicar toda la visita a la primera vitrina. Localiza antes la sección que más te interesa."
+      ]
+    ]
+  },
+  "museo-de-arte-popular": {
+    "labels": [
+      "Oficios y fibras",
+      "Usos y celebraciones",
+      "El patio cubierto"
+    ],
+    "local": "Elige una figura animal y sigue la silueta de una pata o un ala. En el barro el volumen puede ser continuo, mientras que en la fibra se distinguen los cruces que le dan rigidez. Busca cómo resuelve otro artesano la misma forma.",
+    "when": "Si tienes taller, localiza primero el punto de reunión. Deja las salas para después si la actividad empieza pronto.",
+    "value": "Para una primera visita en familia funciona mejor seguir animales y colores. Si practicas un oficio, concentra el tiempo en las técnicas de una región.",
+    "next": "alameda-central",
+    "link": "Por Revillagigedo vuelve a avenida Juárez y cruza hacia los jardines. Aprovecha una banca para comparar los dibujos o notas de la visita.",
+    "faq": [
+      [
+        "¿Cómo sé de qué estado viene una pieza?",
+        "Busca la localidad en la cédula y sepárala del lugar donde se organizó la exposición."
+      ],
+      [
+        "¿Qué observar en una máscara?",
+        "Mira los orificios de los ojos y las dimensiones para imaginar cómo se usa durante una danza."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Ve desde el patio a una sola sala temática y elige dos materiales para comparar."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Intenten reconocer una técnica antes de leer la ficha y comprueben juntos la respuesta."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Suponer que una pieza de tienda tiene la misma procedencia que otra parecida en sala. Pregunta por el taller."
+      ]
+    ]
+  },
+  "museo-memoria-y-tolerancia": {
+    "labels": [
+      "Memoria histórica",
+      "Tolerancia hoy",
+      "Programa educativo"
+    ],
+    "local": "En las primeras salas elige un testimonio y anota qué decisión cotidiana cambió la vida de esa persona. En la segunda parte vuelve a esa pregunta desde el presente. Deja un intervalo de silencio entre ambas para procesar lo visto.",
+    "when": "Conviene entrar con la mañana despejada y sin una cita inmediata a la salida. La parte final pide tanta atención como la primera.",
+    "value": "Es una visita para conversar con calma. Si alguien del grupo prefiere evitar imágenes difíciles, revisen juntos el contenido antes de comprar.",
+    "next": "alameda-central",
+    "link": "Sal a Plaza Juárez y cruza hacia el Hemiciclo. Una pausa al aire libre permite decidir con calma si seguir hacia Bellas Artes.",
+    "faq": [
+      [
+        "¿Cómo preparo una visita con adolescentes?",
+        "Acuerden antes qué hacer si alguien necesita parar y dónde volver a reunirse al salir."
+      ],
+      [
+        "¿Qué puedo consultar después?",
+        "Anota el nombre del testimonio o del tema y busca actividades relacionadas en la agenda educativa."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Si solo dispones de unos minutos, consulta la programación en recepción y reserva la muestra permanente para una visita más larga."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Al terminar, compartan una pregunta que les haya quedado abierta sin exigir que todos cuenten su reacción."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Encadenar dos exposiciones de contenido intenso sin un descanso entre ellas."
+      ]
+    ]
+  },
+  "monumento-a-la-revolucion": {
+    "labels": [
+      "Los grandes arcos",
+      "Ascenso interior",
+      "Reforma desde arriba"
+    ],
+    "local": "Desde la plaza alinea las dos patas de un arco y avanza unos pasos a un lado. La abertura que parecía una ventana plana revela el grosor de los pilares. Al subir, busca el mismo eje sobre la avenida para reconstruir el recorrido.",
+    "when": "Con cielo despejado prioriza la subida. Si la vista está velada, espera en la explanada antes de decidir si pagas por el panorama.",
+    "value": "La plaza basta para apreciar la escala del proyecto. El recorrido vertical aporta la perspectiva de quien quiere entender la estructura por dentro.",
+    "next": "museo-nacional-de-san-carlos",
+    "link": "Continúa hacia Puente de Alvarado, hoy México-Tenochtitlan. Cambia los grandes vanos del monumento por la curva del patio del antiguo palacio.",
+    "faq": [
+      [
+        "¿Cómo ubico el eje hacia Reforma?",
+        "Busca la avenida de la República desde el borde de la plaza y sigue su línea con la vista."
+      ],
+      [
+        "¿Qué hago si me incomodan las alturas?",
+        "Recorre los cuatro frentes desde el suelo y pregunta por las opciones a nivel de plaza."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Escoge un arco y compara su interior con la silueta de la cúpula desde el extremo opuesto."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Acuerden una esquina de la plaza junto a una calle con nombre para reunirse tras la subida."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Contar el tiempo del elevador como duración de toda la experiencia. Hay desplazamientos y esperas."
+      ]
+    ]
+  },
+  "biblioteca-vasconcelos": {
+    "labels": [
+      "Pasarelas suspendidas",
+      "La ballena entre libros",
+      "Fondos para explorar"
+    ],
+    "local": "Busca desde el nivel inferior dónde acaba cada estantería y dónde empieza la siguiente. Al cambiar de nivel los pasillos que parecían colgar en el vacío se conectan entre sí. La escultura de la ballena sirve como punto fijo para leer esa profundidad.",
+    "when": "Elige una hora en la que también puedas sentarte a leer. Si hay actividad cultural, separa el tiempo del evento del recorrido por la nave.",
+    "value": "Merece el desplazamiento por la arquitectura si disfrutas viendo cómo se usa un edificio. Para una sesión fotográfica consulta primero las condiciones.",
+    "next": "monumento-a-la-revolucion",
+    "link": "Vuelve hacia Buenavista y planea el traslado a Plaza de la República. Los dos edificios permiten comparar una estructura que se ve desde dentro con otra que domina la calle.",
+    "faq": [
+      [
+        "¿Cómo localizo un libro concreto?",
+        "Consulta el catálogo y anota la clasificación antes de subir a buscar el estante."
+      ],
+      [
+        "¿Puedo disfrutar la nave desde abajo?",
+        "Sí. Desde el eje central se distinguen los voladizos y la superposición de pasillos."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Avanza por la nave hasta que la ballena quede de perfil y vuelve por un costado."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan un título en el catálogo y sigan su clasificación en silencio hasta el estante."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Detenerse en mitad de las pasarelas para encuadrar una foto mientras otros circulan."
+      ]
+    ]
+  },
+  "museo-nacional-de-san-carlos": {
+    "labels": [
+      "La residencia histórica",
+      "Pintura europea",
+      "Curvas del patio"
+    ],
+    "local": "Desde un extremo del óvalo mira la sucesión de columnas. Acércate luego al eje corto y compara la distancia aparente entre ellas. En las pinturas, busca cómo una puerta o un suelo en perspectiva crean una ilusión parecida.",
+    "when": "Si hay una temporal con horario específico, úsala como punto de partida y reserva la vuelta al patio para el final.",
+    "value": "Es una buena elección para detenerse ante pocas obras. Para un panorama amplio de muralismo mexicano conviene dirigir la visita a Bellas Artes.",
+    "next": "monumento-a-la-revolucion",
+    "link": "Busca la salida hacia Plaza de la República. Deja la vista de la cúpula para el final y compara sus arcos con los que acabas de rodear.",
+    "faq": [
+      [
+        "¿Qué miro primero en un retrato?",
+        "Busca la fuente de luz en el rostro y sigue los reflejos en las telas y joyas."
+      ],
+      [
+        "¿Cómo reconozco el eje largo del patio?",
+        "Prueba dos puntos separados por un cuarto de vuelta y compara la distancia al lado opuesto."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Haz media vuelta al patio y elige una pintura donde también aparezca arquitectura."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan un detalle del fondo de un cuadro y den pistas para que el resto lo encuentre."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Preparar una lista cerrada de cuadros sin comprobar cuáles están expuestos ese día."
+      ]
+    ]
+  },
+  "parque-mexico": {
+    "labels": [
+      "Foro Lindbergh",
+      "Fuente de los Cántaros",
+      "Senderos interiores"
+    ],
+    "local": "En el foro recorre el borde antes de pisar el espacio abierto. Desde los extremos se ve cómo las líneas del escenario conducen la mirada hacia el centro. En los senderos, en cambio, el follaje va descubriendo pequeñas escenas una por una.",
+    "when": "Llega temprano para ver el foro con luz oblicua. Deja la zona arbolada para cuando suba el sol.",
+    "value": "Quédate dentro para descansar entre árboles. Sal al óvalo de Ámsterdam si te interesan los edificios de la colonia.",
+    "next": "avenida-amsterdam",
+    "link": "Cruza avenida México por un paso peatonal y sigue una calle radial hasta el camellón. Anota la esquina para reconocer la vuelta completa.",
+    "faq": [
+      [
+        "¿Qué referencia uso para volver al foro?",
+        "Guarda el nombre Lindbergh en el mapa. Buscar solo el parque te puede llevar al otro extremo."
+      ],
+      [
+        "¿Cómo evito dar una vuelta completa?",
+        "Usa los senderos interiores para regresar directamente a tu puerta de entrada."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Mira el escenario desde dos extremos de la explanada y vuelve por un sendero lateral."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Busquen formas repetidas en las columnas y luego en las fachadas de avenida México."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Confundir el perímetro de avenida México con la pista ovalada de Ámsterdam."
+      ]
+    ]
+  },
+  "parque-espana": {
+    "labels": [
+      "La mano abierta",
+      "Puente rústico",
+      "Salidas hacia la colonia"
+    ],
+    "local": "Cambia de orilla frente al puente y observa cómo se recorta su barandal entre los troncos. Después busca el monumento desde un sendero lateral. La mano se reconoce mejor al tener el cielo de fondo.",
+    "when": "A media mañana alterna el puente bajo los árboles con los claros. Tras la lluvia evita las superficies húmedas.",
+    "value": "Elige este parque para una pausa corta entre Roma y Condesa. Si buscas un gran escenario al aire libre, sigue hasta el Foro Lindbergh.",
+    "next": "parque-mexico",
+    "link": "Oriéntate hacia avenida Sonora y avanza hasta el parque vecino. Compara el trazo irregular de los caminos con la explanada del foro.",
+    "faq": [
+      [
+        "¿Qué hago si el puente está ocupado?",
+        "Rodéalo por los senderos y míralo desde fuera para ver su perfil completo."
+      ],
+      [
+        "¿Dónde espero a alguien que viene de Roma?",
+        "Acuerden una esquina en Sonora y compartan el punto, ya que hay varias entradas."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Ve directamente a la mano y vuelve por el borde más próximo a tu salida."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Busquen una vista donde la vegetación enmarque el puente sin tapar el paso."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Poner solo «España» como destino. Añade el nombre del parque y la colonia."
+      ]
+    ]
+  },
+  "camellon-alvaro-obregon": {
+    "labels": [
+      "Fuentes a escala peatonal",
+      "La línea de árboles",
+      "Cruces con Insurgentes"
+    ],
+    "local": "Mira una fuente desde la cabecera del tramo y vuelve a observarla de costado. Al caminar por la banqueta aparecen balcones y cornisas que el follaje oculta desde el centro. Alternar los dos recorridos cambia la lectura de la avenida.",
+    "when": "Con sol lateral se distinguen los relieves. Si llueve, acorta la caminata a una cuadra con salida hacia una galería.",
+    "value": "Conviene para quien disfruta viendo la ciudad a paso lento. Si necesitas llegar puntual, calcula las esperas en cada cruce.",
+    "next": "casa-lamm",
+    "link": "Toma como referencia la esquina con Orizaba. Sal del camellón en el cruce y busca la casa desde la banqueta opuesta antes de acercarte.",
+    "faq": [
+      [
+        "¿Cómo veo las fachadas completas?",
+        "Mira hacia la acera contraria desde un claro entre los árboles."
+      ],
+      [
+        "¿Qué lado recorro de vuelta?",
+        "Elige la banqueta de los edificios que te llamaron la atención durante la ida."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Haz el tramo alrededor de Orizaba para combinar fuentes y una casa histórica."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan cada uno un balcón y busquen la fuente más cercana para recordar su posición."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Seguir el eje verde sin atender a los cruces. El tránsito atraviesa el paseo."
+      ]
+    ]
+  },
+  "mercado-medellin": {
+    "labels": [
+      "Productos latinoamericanos",
+      "Comedores",
+      "Una receta para llevar"
+    ],
+    "local": "Pregunta cómo se prepara una fruta que no conoces y busca en los comedores si la sirven en agua, jugo o postre. Esa segunda parada convierte una compra en una pequeña ruta por los sabores del mercado.",
+    "when": "Llega con margen antes de la comida para comparar precios y preguntar qué se sirve ese día.",
+    "value": "Para comprar ingredientes y hablar de recetas, elige Medellín. Para reunir pedidos de varios locales en una salida informal considera Mercado Roma.",
+    "next": "mercado-roma",
+    "link": "Termina las compras delicadas y decide si conviene dejarlas antes de seguir a Querétaro. Allí cambia el recorrido por puestos por una pausa a la mesa.",
+    "faq": [
+      [
+        "¿Qué pregunto antes de pedir fruta?",
+        "Confirma si el precio es por pieza, kilo o porción preparada."
+      ],
+      [
+        "¿Cómo pido un jugo a mi gusto?",
+        "Pregunta si lleva agua, leche o azúcar antes de que empiecen a prepararlo."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Elige una fruta de temporada y pregunta por dos formas de servirla."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Cada persona puede proponer un ingrediente y buscar un platillo que lo incluya."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Guardar fruta blanda en el fondo de la bolsa. Compra lo más pesado primero."
+      ]
+    ]
+  },
+  "casa-gilardi": {
+    "labels": [
+      "Pasillo amarillo",
+      "La alberca interior",
+      "Escala doméstica"
+    ],
+    "local": "En el paso amarillo deja que la vista se adapte antes de avanzar. Al llegar al agua distingue dónde termina el plano de color y empieza el reflejo. Un pequeño cambio de posición transforma la proporción de ambos en el campo visual.",
+    "when": "Organiza el día desde la hora confirmada por la casa. La dirección de la luz cambia durante la visita y conviene observarla al entrar y al salir.",
+    "value": "Vale la pena reservar por la relación entre luz y espacio. Sin acceso confirmado, planea una caminata por San Miguel Chapultepec.",
+    "next": "parque-lira",
+    "link": "Continúa hacia Tacubaya con el arco de Parque Lira como destino. Incluye el traslado y deja la visita al parque como parte flexible de la tarde.",
+    "faq": [
+      [
+        "¿Qué pregunto al guía sobre la luz?",
+        "Pide que te señale qué superficies reciben luz directa y cuáles se iluminan por reflejo."
+      ],
+      [
+        "¿Cómo recuerdo las combinaciones de color?",
+        "Al salir dibuja tres rectángulos con los tonos que viste juntos y anota dónde estabas."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Si vas justo de tiempo, conserva íntegra la visita reservada y recorta el paseo posterior."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Comparen al salir qué color parecía cambiar más al pasar del corredor al comedor."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Tratar la alberca como instalación recreativa. Forma parte del espacio arquitectónico de la vivienda."
+      ]
+    ]
+  },
+  "parque-lira": {
+    "labels": [
+      "Arco de acceso",
+      "Casa Amarilla",
+      "Casa de la Bola"
+    ],
+    "local": "Mira el arco desde la acera antes de pasar bajo él. Al entrar, sigue con la vista los cambios de nivel del terreno y busca dónde vuelven a verse los edificios entre árboles. La topografía explica por qué dos puntos cercanos requieren rodeos.",
+    "when": "Prefiere las horas de luz y suelo seco para explorar los desniveles. Reserva el interior de los museos según su calendario propio.",
+    "value": "Funciona como paseo de jardines históricos. Si buscas ver interiores amueblados, organiza primero la visita de la Casa de la Bola.",
+    "next": "casa-gilardi",
+    "link": "Haz el traslado hacia la calle General Antonio León solo con hora confirmada. Si la cita es temprano, invierte el orden y deja el parque para después.",
+    "faq": [
+      [
+        "¿Cómo preparo el paseo con alguien que evita escaleras?",
+        "Pregunta en el acceso por el tramo más llano y vuelve antes del primer desnivel difícil."
+      ],
+      [
+        "¿Qué destino uso para ver el jardín?",
+        "Marca el arco del parque sobre avenida Parque Lira para distinguirlo de las casas vecinas."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Cruza el arco y explora el primer tramo de jardín antes de decidir si sigues."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Busquen en qué punto desaparece la avenida detrás de la vegetación."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Medir la caminata en línea recta sin contar pendientes y cambios de sendero."
+      ]
+    ]
+  },
+  "centro-cultural-bella-epoca": {
+    "labels": [
+      "Fachada de cine",
+      "Techo de luz",
+      "Librería Rosario Castellanos"
+    ],
+    "local": "Antes de entrar mira el ancho que ocupa la fachada sobre la calle. Ya entre libros, levanta la vista hacia el techo y busca las líneas que atraviesan varias estanterías. Es una forma de imaginar la escala de la antigua sala.",
+    "when": "Con una función prevista, llega antes para explorar los libros y localiza la entrada al cine antes de pasar a caja.",
+    "value": "Elige esta parada para descansar bajo techo con una lectura. Para ver una película comprueba título, sala y hora por separado.",
+    "next": "avenida-amsterdam",
+    "link": "Al salir hacia Tamaulipas busca el tramo occidental de Ámsterdam. Sigue la curva hasta una glorieta y decide allí si completas el circuito.",
+    "faq": [
+      [
+        "¿Qué puedo buscar sobre la colonia?",
+        "Pregunta por libros de fotografía de la Condesa y compara las fachadas antiguas con las de la calle."
+      ],
+      [
+        "¿Qué hago si queda poco para la función?",
+        "Localiza primero la sala y deja las compras para después si el horario lo permite."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Recorre el eje central mirando el techo y elige una sola sección de libros."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Cada quien puede buscar una portada que dialogue con los colores del techo."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Calcular la salida de una película sin comprobar si la librería seguirá abierta."
+      ]
+    ]
+  },
+  "avenida-amsterdam": {
+    "labels": [
+      "La antigua pista",
+      "Glorietas de referencia",
+      "Balcones en curva"
+    ],
+    "local": "Camina hasta que el punto de partida quede oculto por la curva. Desde la banqueta opuesta observa cómo los balcones siguen el trazo de la calle. Esa continuidad permite imaginar el antiguo recorrido de los caballos sin ver el óvalo entero.",
+    "when": "La primera parte del día favorece una vuelta larga. Con calor haz un arco corto y entra al parque a descansar.",
+    "value": "Es el paseo indicado para ver arquitectura residencial. Para sentarte junto a una fuente resulta más directo ir al parque interior.",
+    "next": "parque-mexico",
+    "link": "En una glorieta elige la calle que se dirige hacia avenida México. Al llegar al borde del parque localiza el foro y termina allí el paseo.",
+    "faq": [
+      [
+        "¿Cómo sé si cambié de dirección?",
+        "Comprueba el nombre de la siguiente calle transversal en el mapa y compara con la anterior."
+      ],
+      [
+        "¿Dónde mirar los remates de esquina?",
+        "Desde el otro lado de una glorieta se ven dos caras del mismo edificio."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Elige dos glorietas y recorre solo el arco que las une."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Busquen balcones redondos y rectos en la misma curva y comparen cómo aprovechan la esquina."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Seguir una calle radial al salir de una glorieta sin comprobar que sigues en Ámsterdam."
+      ]
+    ]
+  },
+  "torre-latinoamericana": {
+    "labels": [
+      "Un hito de 1956",
+      "Museo de sitio",
+      "Terraza panorámica",
+      "Ingeniería desde la calle"
+    ],
+    "local": "Busca la Alameda desde la terraza y sigue el borde hasta la cúpula de Bellas Artes. Después localiza Madero por el hueco que deja entre las azoteas. Al bajar, camina la primera cuadra para comparar la anchura real con la línea que viste desde arriba.",
+    "when": "Decide al ver el cielo. Con buena visibilidad sube antes de recorrer el Centro. Al atardecer calcula la espera de los ascensores antes de elegir hora.",
+    "value": "El mirador orienta muy bien al comienzo de un viaje. Si las nubes ocultan los edificios próximos, dedica ese rato a las fachadas de Madero.",
+    "next": "casa-de-los-azulejos",
+    "link": "Al bajar sigue Madero hacia el Zócalo y detente frente a los azulejos. Desde la esquina se ven juntos el vidrio de la torre y la cerámica del palacio.",
+    "faq": [
+      [
+        "¿Cómo reconozco Bellas Artes desde arriba?",
+        "Ubica la Alameda y busca la cubierta de tonos cálidos en su extremo oriental."
+      ],
+      [
+        "¿Qué hago si me da vértigo?",
+        "Empieza por una vista interior lejos del cristal y decide allí si quieres acercarte a la terraza."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Si tienes un compromiso cercano, mira las placas del vestíbulo y vuelve a subir con margen."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan una calle desde arriba y comprueben su dirección a pie al bajar."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Medir la espera solo al subir. También hay que contar el regreso en elevador."
+      ]
+    ]
+  },
+  "casa-de-los-azulejos": {
+    "labels": [
+      "Azulejos poblanos",
+      "Patio del palacio",
+      "Mural de la escalera",
+      "Luz de la vidriera"
+    ],
+    "local": "Desde Madero el azul parece formar una superficie continua. En el callejón busca la junta donde se encuentran cuatro piezas y sigue la figura que aparece entre ellas. Luego mira el marco de piedra de una ventana para ver cómo se recorta ese patrón.",
+    "when": "Aprovecha la claridad de la mañana para leer la fachada. Si también vas a comer, separa la espera del restaurante del tiempo de observación.",
+    "value": "El exterior basta para disfrutar la cerámica. El patio añade la escala de la antigua residencia para quienes dispongan de más tiempo.",
+    "next": "palacio-de-iturbide",
+    "link": "Sigue Madero hacia el oriente. En el siguiente palacio compara la profundidad de la talla en piedra con el dibujo plano que acabas de ver.",
+    "faq": [
+      [
+        "¿Cómo encuadro un patrón entero?",
+        "Incluye varias juntas y centra la figura que se repite en vez de aislar un solo azulejo."
+      ],
+      [
+        "¿Por dónde veo la esquina sin detener el paso?",
+        "Aléjate por la banqueta opuesta y utiliza el acercamiento de la cámara."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Recorre la esquina de Madero y el primer tramo del callejón para ver dos escalas del revestimiento."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan un motivo azul y busquen una segunda versión cerca de una ventana."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Bloquear la entrada del restaurante esperando una toma sin gente."
+      ]
+    ]
+  },
+  "palacio-de-iturbide": {
+    "labels": [
+      "Cantera de la portada",
+      "La estancia de Iturbide",
+      "Exposiciones temporales",
+      "El perfil sobre Madero"
+    ],
+    "local": "Empieza al otro lado de la calle y sigue una línea desde el balcón central hasta la puerta. Al cruzar el umbral, cambia el eje vertical por la repetición horizontal de las arcadas. El patio explica cómo se organizaba la vida tras la fachada pública.",
+    "when": "Comprueba el calendario antes de salir si te interesa una muestra. Para ver el relieve exterior busca luz lateral sobre la cantera.",
+    "value": "Haz una parada breve si vienes por arquitectura virreinal. Para ver la exposición reserva el tramo más tranquilo del paseo por Madero.",
+    "next": "zocalo",
+    "link": "Continúa al este sin abandonar el corredor peatonal. El final de la calle abre de golpe la vista hacia la plaza y el Palacio Nacional.",
+    "faq": [
+      [
+        "¿Cómo observo los balcones altos?",
+        "Retrocede hasta el borde opuesto del corredor y mira por encima de los letreros comerciales."
+      ],
+      [
+        "¿Qué anoto para buscar el programa cultural?",
+        "Usa también el nombre Palacio de Cultura Citibanamex y verifica la dirección en Madero."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Dedica unos minutos al eje de la puerta y mira el patio si está abierto."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Intenten identificar el mismo motivo ornamental en dos alturas de la fachada."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Cruzar el umbral sin mirar hacia atrás. El marco de la puerta recorta una vista de la calle."
+      ]
+    ]
+  },
+  "angel-de-la-independencia": {
+    "labels": [
+      "La columna de Rivas Mercado",
+      "Victoria alada",
+      "Alegorías de la base"
+    ],
+    "local": "Desde la acera de Reforma localiza primero el brillo de las alas. Después reduce el campo de visión hasta la base y busca las figuras sentadas. El contraste entre ambas escalas explica cómo el monumento comunica a distancia y a pie.",
+    "when": "Por la mañana busca detalle en la piedra. Al caer la tarde muévete por la banqueta hasta separar el perfil dorado de los edificios.",
+    "value": "Para una primera mirada a Reforma es un buen punto de orientación. Si quieres recorrer salas históricas, reserva otro bloque para Chapultepec.",
+    "next": "diana-cazadora",
+    "link": "Sigue Reforma hacia el bosque por la acera. La silueta de la arquera anuncia la siguiente glorieta antes de que se vea el agua.",
+    "faq": [
+      [
+        "¿Cómo distingo la corona de la figura?",
+        "Usa el zoom desde la acera y busca el brazo levantado contra el cielo."
+      ],
+      [
+        "¿Dónde ubico mi regreso si llegué por una calle lateral?",
+        "Guarda la intersección exacta antes de cambiar de lado en Reforma."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Quédate en un solo costado y alterna una vista completa con una ampliación del pedestal."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Busquen qué figura se reconoce desde más lejos y cuál exige detenerse."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Intentar alcanzar el centro de la glorieta entre coches. Las vistas desde la acera permiten seguir todo el paseo."
+      ]
+    ]
+  },
+  "diana-cazadora": {
+    "labels": [
+      "Los autores de la fuente",
+      "La arquera sobre el agua",
+      "El eje hacia el bosque"
+    ],
+    "local": "Alinea el brazo extendido con un fondo despejado y avanza por la misma banqueta hasta que aparezca el perfil del arco. La estatua cambia mucho con el ángulo, sobre todo cuando los chorros recortan el pedestal.",
+    "when": "Si hay viento elige el lado desde donde el agua no tape la figura. Al atardecer busca una silueta contra el cielo.",
+    "value": "Es una buena escala dentro de un paseo continuo por Reforma. Si solo quieres una foto de conjunto, evita rodear toda la glorieta.",
+    "next": "estela-de-luz",
+    "link": "Camina hacia Chapultepec y busca el rectángulo claro de la Estela. La explanada permite detenerse fuera del flujo de la avenida.",
+    "faq": [
+      [
+        "¿Cómo consigo una foto con el agua definida?",
+        "Usa una toma rápida con luz de día y enfoca el borde de los chorros."
+      ],
+      [
+        "¿Qué hago si la fuente está apagada?",
+        "Fíjate en la postura de las piernas y en la tensión de los brazos desde distintos puntos."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Busca el perfil de la arquera en dirección al bosque y continúa por esa misma acera."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Comparen la postura de la Diana con las alas abiertas de la Victoria de Reforma."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Pararse en la ciclovía para alinear la cámara. Haz el encuadre desde la zona peatonal."
+      ]
+    ]
+  },
+  "estela-de-luz": {
+    "labels": [
+      "La torre de luz",
+      "Programa digital",
+      "Explanada urbana"
+    ],
+    "local": "Mira el monumento de frente y camina hacia un lateral hasta que el ancho se reduzca a una franja. El cambio de escala prepara la bajada al espacio cultural, donde la atención pasa de la avenida a pantallas, sonidos y proyectos digitales.",
+    "when": "Con luz de día se leen las juntas de los paneles. Para una actividad bajo la plaza manda la hora del programa publicado.",
+    "value": "Inclúyela si pasas de Reforma al bosque. Si el motivo principal es el arte digital, elige primero una actividad concreta.",
+    "next": "museo-de-arte-moderno",
+    "link": "Localiza en el mapa la entrada del museo junto a Reforma y Gandhi. Cruza por los pasos señalados antes de seguir hacia los jardines.",
+    "faq": [
+      [
+        "¿Cómo diferencio el punto de reunión de la entrada cultural?",
+        "Indica si vas a esperar al pie de la torre o en el acceso al centro."
+      ],
+      [
+        "¿Qué reviso si voy a un taller?",
+        "Busca edad, registro previo y materiales en la convocatoria de esa sesión."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Rodea solo una esquina de la torre para ver cómo cambia su grosor aparente."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Una persona se coloca de frente y otra de lado. Comparen las proporciones en ambas fotos."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Llegar a la hora de inicio sin contar el tiempo para localizar la sala bajo la explanada."
+      ]
+    ]
+  },
+  "museo-de-arte-moderno": {
+    "labels": [
+      "Arte mexicano del siglo XX",
+      "Salas curvas",
+      "Jardín escultórico"
+    ],
+    "local": "Elige una obra con figuras y mira dónde corta el marco los cuerpos. En el jardín rodea una escultura y prueba a encuadrarla con los árboles. El paso de una imagen fija a una forma que cambia al andar da continuidad a dos visitas muy distintas.",
+    "when": "Con previsión de lluvia empieza por el jardín mientras esté abierto y seco. Deja las salas para la parte más calurosa del día.",
+    "value": "Es una buena entrada al arte mexicano moderno. Para explorar instalaciones internacionales revisa también el programa del Tamayo.",
+    "next": "museo-tamayo",
+    "link": "Sal hacia el corredor de Reforma y comprueba la entrada del Tamayo. Deja un descanso entre las dos colecciones para apreciar el cambio de arquitectura.",
+    "faq": [
+      [
+        "¿Cómo preparo una visita centrada en una artista?",
+        "Consulta el listado de la exposición vigente y pregunta en recepción en qué sala comenzar."
+      ],
+      [
+        "¿Qué puedo observar en los reflejos del edificio?",
+        "Busca dónde se superponen las ramas del jardín con las curvas del interior."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Elige una sala abierta y una escultura próxima al recorrido de salida."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Comparen cómo cambia el fondo de una escultura desde dos puntos sin tocarla."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Repartir el tiempo según el tamaño de las salas sin reservar un rato al jardín."
+      ]
+    ]
+  },
+  "museo-tamayo": {
+    "labels": [
+      "Colección internacional",
+      "Concreto y taludes",
+      "Instalaciones temporales"
+    ],
+    "local": "Antes de entrar sigue el encuentro de los muros inclinados con el césped. Dentro busca el punto por donde cae la luz sobre el concreto. La transición entre exterior y sala es parte del interés de este edificio incluso si cambia toda la exposición.",
+    "when": "Con poco tiempo consulta primero la duración de videos o piezas sonoras. Programa el resto de la visita en torno a la que quieras ver completa.",
+    "value": "Interesa especialmente a quienes disfrutan del arte contemporáneo y la arquitectura. Para una visita monográfica sobre Tamayo consulta qué obra suya se exhibe.",
+    "next": "museo-nacional-de-antropologia",
+    "link": "Sigue el paseo arbolado hacia Antropología. Si ya recorriste una muestra amplia, elige una sola cultura para la segunda visita.",
+    "faq": [
+      [
+        "¿Qué hago si encuentro un video empezado?",
+        "Consulta su duración y observa el punto de inicio para completar el ciclo sin repetirlo entero."
+      ],
+      [
+        "¿Puedo interactuar con una instalación?",
+        "Hazlo únicamente cuando las instrucciones de la pieza o el personal lo indiquen."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Mira el perfil del edificio y escoge una instalación cuya duración encaje en tu plan."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Describan por separado un sonido o una sombra antes de leer el texto de sala."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Suponer que toda exposición lleva el nombre del artista que da nombre al museo."
+      ]
+    ]
+  },
+  "castillo-de-chapultepec": {
+    "labels": [
+      "Antiguo Colegio Militar",
+      "Estancias del Alcázar",
+      "Terrazas sobre la ciudad"
+    ],
+    "local": "Al llegar arriba busca primero la avenida recta que corta la trama urbana. En las habitaciones observa qué ventanas recuperan esa misma vista. El paisaje ayuda a entender por qué el cerro fue un lugar privilegiado para mirar y representar el poder.",
+    "when": "Sube durante la primera parte de la mañana para hacer la pendiente con menos calor. Conserva agua para el tramo permitido y tiempo para bajar.",
+    "value": "Elige el Alcázar si te interesa la vida doméstica y las salas históricas para seguir los cambios políticos. Con movilidad limitada consulta el acceso antes de subir.",
+    "next": "museo-de-arte-moderno",
+    "link": "Regresa al pie del cerro y revisa la hora antes de continuar al museo. Si las piernas piden descanso, deja la segunda entrada para otro día.",
+    "faq": [
+      [
+        "¿Qué busco en los salones amueblados?",
+        "Compara la disposición de las sillas en espacios de recepción con la de las habitaciones privadas."
+      ],
+      [
+        "¿Dónde entiendo mejor el trazado de Reforma?",
+        "Desde una terraza abierta hacia la ciudad busca el eje largo que sale del bosque."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Con menos de una hora disponible evita comprometer la subida y el descenso. Planea la visita con una mañana libre."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Cada persona puede elegir una habitación y explicar qué objeto delata su función."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Tomar la llegada a la entrada del bosque como la llegada a las salas del castillo."
+      ]
+    ]
+  },
+  "museo-nacional-de-antropologia": {
+    "labels": [
+      "La Piedra del Sol",
+      "Patio para orientarse",
+      "Arquitectura del museo"
+    ],
+    "local": "Busca en el plano la posición de la sala Mexica y vuelve al patio tras recorrerla. Antes de entrar a otra sala, escoge un tema concreto como el maíz o el juego de pelota. Ver cómo cambia un mismo motivo entre culturas hace manejable la escala del museo.",
+    "when": "Llega al inicio de la jornada si quieres varias salas. A mitad del recorrido sal al patio para ajustar la segunda parte según la energía del grupo.",
+    "value": "Para una primera vez funciona una selección por culturas. Si ya conoces los grandes monolitos, dedica una visita a las colecciones etnográficas.",
+    "next": "museo-tamayo",
+    "link": "Sal al paseo de Reforma y continúa hacia el Tamayo si aún tienes tiempo para una muestra breve. El contraste empieza en los volúmenes de los dos edificios.",
+    "faq": [
+      [
+        "¿Qué diferencia hay entre arqueología y etnografía?",
+        "Las salas arqueológicas presentan sociedades del pasado. Las etnográficas ayudan a conocer la vida y las tradiciones de pueblos indígenas."
+      ],
+      [
+        "¿Cómo reconozco la escala de un monolito?",
+        "Míralo primero desde el extremo de la sala y acércate después a leer los símbolos."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Usa el plano para llegar a la sala Mexica y regresa al patio antes de elegir otra."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan un animal y busquen su representación en dos culturas distintas."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Intentar leer todas las cédulas de la primera sala antes de alcanzar la colección que motivó el viaje."
+      ]
+    ]
+  },
+  "carcamo-de-dolores": {
+    "labels": [
+      "Ingeniería del agua",
+      "Tláloc al aire libre",
+      "El mural de Rivera"
+    ],
+    "local": "Desde el borde de la fuente identifica la cabeza y sigue con la mirada la dirección de los brazos. En el interior busca cómo las formas diminutas del mural van dando paso a cuerpos reconocibles. Las dos escalas cuentan historias diferentes sobre el agua.",
+    "when": "Reserva las horas de apertura para la cámara pintada y deja margen de luz para mirar la fuente desde varios lados.",
+    "value": "Es una salida especialmente interesante para entender la infraestructura de la ciudad. Si viajas por los murales, comprueba el acceso interior antes de desplazarte.",
+    "next": "castillo-de-chapultepec",
+    "link": "Para continuar con historia urbana, organiza por separado el traslado a la Primera Sección y la subida al castillo. Reserva otra mañana si ya es tarde.",
+    "faq": [
+      [
+        "¿Por qué cuesta ver toda la figura de Tláloc?",
+        "La composición se extiende sobre el plano horizontal. Recorre el perímetro permitido para reconstruirla por partes."
+      ],
+      [
+        "¿Qué relación hay entre la obra y el edificio?",
+        "La pintura ocupa el espacio por el que circulaba el agua del sistema hidráulico."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Concéntrate en la fuente exterior si no dispones del tiempo necesario para el interior."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Dibujen el contorno de la figura desde dos lados y unan las dos vistas."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Marcar solo Bosque de Chapultepec en el mapa. El acceso a la Segunda Sección cambia el traslado."
+      ]
+    ]
+  },
+  "plaza-rio-de-janeiro": {
+    "labels": [
+      "El David sobre el agua",
+      "Esquina de Durango",
+      "Origen de la plaza"
+    ],
+    "local": "Desde el borde de la fuente usa el hombro del David como referencia y cambia de banco. El fondo pasa de las copas a las fachadas de la esquina. Ese movimiento pequeño permite reunir en una sola vista la escultura y la historia residencial de la Roma.",
+    "when": "La luz lateral ayuda a separar el bronce del follaje. Si llegas al mediodía busca una banca a la sombra para observar las fachadas.",
+    "value": "Ideal para una pausa entre visitas de interior. Para ver libros y exposiciones continúa hacia la esquina de Puebla.",
+    "next": "casa-universitaria-del-libro",
+    "link": "Sigue Orizaba hacia Puebla y busca el arco lobulado de la casa universitaria. El trayecto permite comparar las esquinas de la plaza con una antigua residencia.",
+    "faq": [
+      [
+        "¿Cómo ubico la fachada apodada Casa de las Brujas?",
+        "Mira hacia Durango y busca el remate en punta sobre la esquina."
+      ],
+      [
+        "¿Qué encuadre incluye la fuente completa?",
+        "Retrocede hacia los senderos del borde para incluir el vaso y la figura sin cortar la cabeza."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Elige la diagonal entre el David y Durango para ver dos referencias a la vez."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Busquen formas de caras en los remates y ventanas de los edificios."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Confundir esta plaza con Luis Cabrera al acordar una cita. Especifica la del David."
+      ]
+    ]
+  },
+  "casa-lamm": {
+    "labels": [
+      "Una residencia de la Roma",
+      "Galería en movimiento",
+      "Vida académica"
+    ],
+    "local": "Desde la esquina sigue la línea que separa el jardín de la banqueta. Al entrar a la galería fíjate en la proporción de los vanos y en la altura de las piezas. La escala de una casa cambia la manera de acercarse a la obra.",
+    "when": "Da prioridad al horario de la galería. Si llegas antes, usa ese margen para recorrer una cuadra de Álvaro Obregón.",
+    "value": "Funciona para una parada cultural breve en la Roma. Para hablar con artistas o asistir a una presentación elige una fecha de la agenda.",
+    "next": "camellon-alvaro-obregon",
+    "link": "Cruza hacia el camellón por el paso de Orizaba y avanza en dirección a Insurgentes. Vuelve la vista hacia la casa para recuperar la perspectiva de esquina.",
+    "faq": [
+      [
+        "¿Qué diferencia hay entre visitar y estudiar aquí?",
+        "La galería tiene acceso de visita. Las actividades académicas siguen sus propios procesos de inscripción."
+      ],
+      [
+        "¿Cómo identifico las áreas públicas?",
+        "Pregunta en recepción por la muestra y sigue las señales de galería sin entrar en aulas."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Observa el frente desde Orizaba y consulta el tema de la muestra en la entrada."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan una pieza y comenten cómo cambiaría al verla en una sala mucho mayor."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Usar los horarios de una clase como referencia para entrar a la galería."
+      ]
+    ]
+  },
+  "casa-universitaria-del-libro": {
+    "labels": [
+      "Arco de cinco pétalos",
+      "Ediciones universitarias",
+      "Charlas y exposiciones"
+    ],
+    "local": "Desde Puebla observa cómo la portada concentra la decoración en torno al arco. Después elige una publicación universitaria sobre arquitectura y busca si menciona la Roma. Salir con una referencia concreta da otro sentido al paseo por Orizaba.",
+    "when": "Si asistes a una charla, llega con tiempo para ubicar el salón y hojear las publicaciones antes de empezar.",
+    "value": "Elige la casa para unir lectura y arquitectura. Si solo dispones de un rato entre citas, aprovecha el exterior y sigue hacia la parroquia.",
+    "next": "parroquia-sagrada-familia",
+    "link": "Continúa por Puebla en dirección a Jalapa. Busca la vertical del templo y compara sus arcos con el acceso de la casa.",
+    "faq": [
+      [
+        "¿Qué datos llevo para localizar un libro?",
+        "Anota título, autor y editorial universitaria. El ISBN ayuda a distinguir ediciones."
+      ],
+      [
+        "¿Cómo sé si la charla es presencial?",
+        "Comprueba que la ficha mencione una sala de la sede de Orizaba y no solo una transmisión."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Mira la portada desde ambas calles y revisa la agenda de la entrada."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Cada quien puede elegir un libro que explique algo visto durante el paseo por la Roma."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Confundir la sede de la actividad con otra librería de la UNAM. Comprueba la dirección de la convocatoria."
+      ]
+    ]
+  },
+  "parroquia-sagrada-familia": {
+    "labels": [
+      "Perfil del templo",
+      "Arcos de la nave",
+      "Memoria de Miguel Agustín Pro"
+    ],
+    "local": "Busca el punto donde la torre aparece por encima de las casas de Puebla. Dentro, si hay acceso para visitantes, deja que los ojos se adapten y sigue el ritmo de los arcos desde el fondo. La diferencia de luz entre la calle y la nave ayuda a apreciar su altura.",
+    "when": "Escoge un intervalo entre celebraciones para observar la nave. Si empieza un oficio, deja los comentarios para la calle.",
+    "value": "Interesa por su arquitectura religiosa y por la historia de la comunidad. Quien busque una visita explicada puede consultar antes a la parroquia.",
+    "next": "casa-universitaria-del-libro",
+    "link": "Vuelve por Puebla a la esquina de Orizaba. Allí cambia el perfil alto del templo por la portada de la casa universitaria.",
+    "faq": [
+      [
+        "¿Dónde espero si el grupo llega por separado?",
+        "Acuerden un punto sobre Puebla a un lado de la puerta para mantener libre el acceso."
+      ],
+      [
+        "¿Cómo preparo una visita sobre Miguel Agustín Pro?",
+        "Lee la reseña histórica en el sitio parroquial y pregunta qué espacios dedicados a su memoria están abiertos el día de tu visita."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Observa el remate desde la acera opuesta y deja el interior para un intervalo sin culto."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan en silencio un detalle de la luz y coméntenlo después de salir."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Usar los pasillos como lugar de reunión durante una celebración."
+      ]
+    ]
+  },
+  "mercado-roma": {
+    "labels": [
+      "Puestos para compartir",
+      "Patio y terraza",
+      "Pausa en la Roma"
+    ],
+    "local": "Haz una primera vuelta sin pedir. Busca qué se prepara al momento y qué puede compartirse en el centro de la mesa. Si los tiempos de cocina son distintos, empieza por el plato más lento y deja bebidas y postres para el final.",
+    "when": "Para comer en grupo llega antes del pico de comida. Si buscas la terraza confirma su hora de apertura independientemente de la planta baja.",
+    "value": "Funciona para reunir gustos distintos en una sola comida. Para comprar fruta y productos de despensa sigue hacia Medellín.",
+    "next": "mercado-medellin",
+    "link": "Desde Querétaro orienta el paseo hacia la calle de Medellín y busca el mercado público. Allí conviene dedicar el tiempo a los ingredientes después de comer.",
+    "faq": [
+      [
+        "¿Cómo organizamos la cuenta?",
+        "Pregunten en cada puesto cómo se cobra y guarden los comprobantes hasta recibir todos los pedidos."
+      ],
+      [
+        "¿Qué pregunto si tengo una alergia?",
+        "Habla directamente con la cocina sobre ingredientes y superficies compartidas antes de ordenar."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Escoge un puesto que pueda decirte el tiempo de preparación antes de pagar."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Acuerden una mesa o punto de encuentro y compartan la ubicación antes de separarse."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Pedir en varios locales sin averiguar cómo avisan que el plato está listo."
+      ]
+    ]
+  },
+  "plaza-luis-cabrera": {
+    "labels": [
+      "Historia del trazado",
+      "Jardineras y fuente",
+      "Arte en la plaza"
+    ],
+    "local": "Camina primero por el borde y observa en qué punto la fuente queda oculta tras las plantas. Luego entra por un sendero y mira hacia las casas. El contraste entre vistas cortas y largas da a la plaza su carácter de jardín de barrio.",
+    "when": "Funciona bien como pausa a media tarde. Después de lluvia busca una banca seca bajo los árboles antes de instalarte.",
+    "value": "Elígela para leer o descansar cerca de Orizaba. Para ver una escultura monumental continúa hacia Río de Janeiro.",
+    "next": "casa-lamm",
+    "link": "Sigue Orizaba hacia Álvaro Obregón hasta encontrar Casa Lamm. En el camino observa cómo se pasa de una plaza recogida a una avenida con camellón.",
+    "faq": [
+      [
+        "¿Qué hago si no hay exposición exterior?",
+        "Recorre las jardineras y mira las distintas alturas de los edificios del perímetro."
+      ],
+      [
+        "¿Qué lugar elijo para dibujar?",
+        "Una banca lateral permite incluir una curva de la jardinera y parte de la fuente."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Cruza por el centro y sal hacia Orizaba para continuar el paseo."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Elijan una fachada desde la fuente e intenten encontrarla al salir por otra esquina."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Dar por permanente una instalación vista en una fotografía antigua."
+      ]
+    ]
+  },
+  "museo-del-chocolate": {
+    "labels": [
+      "Del grano al chocolate",
+      "Historia del MUCHO",
+      "Chocolatería"
+    ],
+    "local": "Sigue el cacao por sus transformaciones y busca en qué momento cambia de textura. Al terminar pregunta por una preparación donde destaque el sabor del grano. Probarla después de mirar las herramientas ayuda a relacionar el proceso con el resultado.",
+    "when": "Si reservas taller, organiza las salas alrededor de su inicio. Deja la compra de chocolate para el final, sobre todo en días cálidos.",
+    "value": "Es una buena elección para explorar la cultura alimentaria con varios sentidos. Para elaborar algo con tus manos revisa la oferta de talleres.",
+    "next": "museo-de-cera",
+    "link": "Continúa por la colonia Juárez hasta Londres 6. Si llevas chocolate guárdalo lejos del sol y evita dejarlo en un vehículo caliente.",
+    "faq": [
+      [
+        "¿Cómo comparo dos chocolates?",
+        "Pregunta el porcentaje de cacao y el origen antes de probarlos. Empieza por una porción pequeña."
+      ],
+      [
+        "¿Qué conviene preguntar sobre los alérgenos?",
+        "Consulta si la preparación contiene leche o nueces y si se comparte equipo con otros productos."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Sigue del fruto a la molienda y deja las compras para la salida."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Intenten ordenar las etapas de preparación a partir de los utensilios vistos."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Contar con una degustación específica sin comprobar qué incluye la actividad elegida."
+      ]
+    ]
+  },
+  "museo-de-cera": {
+    "labels": [
+      "Vestuario e historia",
+      "La casona de Londres",
+      "Sala de terror"
+    ],
+    "local": "Elige una figura conocida y mira primero las manos, la dirección de la mirada y la caída de la ropa. Después observa la cara. Esos detalles permiten descubrir cómo se construye una pose reconocible antes de leer el nombre del personaje.",
+    "when": "Si tienes otra actividad con horario fijo, visita primero las salas que interesen a todos y deja las sesiones de fotos largas para el final.",
+    "value": "Funciona para una salida en grupo con gustos diversos. Si hay sensibilidad al ruido, acuerden antes una alternativa a los efectos de terror.",
+    "next": "museo-del-chocolate",
+    "link": "Sigue hacia la calle de Milán para cambiar de tema y explorar el cacao. Revisa la hora de última entrada antes de añadir un segundo museo.",
+    "faq": [
+      [
+        "¿Cómo evito reflejos en un retrato?",
+        "Si se permite fotografiar, cambia ligeramente el ángulo y aprovecha la luz de sala sin flash."
+      ],
+      [
+        "¿Qué hago si mi personaje favorito es el motivo del viaje?",
+        "Confirma con el museo que la figura esté expuesta en la fecha elegida."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Pregunta dónde está la sección preferida del grupo y evita dedicar todo el tiempo a la primera escena."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Intenten reconocer un personaje por su vestuario antes de leer la placa."
+      ],
+      [
+        "¿Qué error conviene evitar?",
+        "Apoyarse en las figuras para imitar la pose. Mantén la distancia señalada."
+      ]
+    ]
+  },
+  "zocalo": {
+    "labels": [
+      "Catedral al norte",
+      "Palacios de gobierno",
+      "Plaza de reunión",
+      "Portales al poniente"
+    ],
+    "local": "Desde la desembocadura de Madero detente un momento bajo el último tramo de sombra. Mira primero la línea continua de fachadas y después el vacío central. Al recorrer un costado verás cómo cada esquina cambia la proporción de la bandera, las torres y el Palacio Nacional.",
+    "when": "La luz temprana favorece una vuelta al perímetro. Si hay montaje de un evento elige primero el costado que conduce a tu siguiente visita.",
+    "value": "Para orientarte en el Centro basta ver dos frentes. Si quieres entrar en los edificios, dedica la mañana a una sola visita interior y usa la plaza como enlace.",
+    "next": "catedral-metropolitana",
+    "link": "Sigue hacia el norte por el borde de la plaza y localiza la portada principal. Desde el atrio vuelve la mirada hacia los edificios del gobierno local.",
+    "faq": [
+      [
+        "¿Qué hago si el centro está vallado?",
+        "Avanza por los tramos abiertos del perímetro y consulta al personal antes de intentar cruzar a otro costado."
+      ],
+      [
+        "¿Qué esquina conecta con las ruinas?",
+        "Busca el extremo noreste junto a la Catedral y sigue las indicaciones de acceso al Templo Mayor."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Desde Madero identifica la Catedral y el Palacio Nacional antes de seguir por un solo lado."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Acuerden una calle y una fachada concretas. El asta se ve desde lejos pero el acceso puede variar."
+      ]
+    ]
+  },
+  "catedral-metropolitana": {
+    "labels": [
+      "Siglos de construcción",
+      "Altares y capillas",
+      "Órganos del coro",
+      "Altar de los Reyes"
+    ],
+    "local": "Desde el atrio compara la anchura de las portadas con la altura de las torres. Dentro, sigue un lateral para ver cómo las capillas abren pequeñas perspectivas distintas. Al volver hacia la puerta recupera la escala completa de la nave.",
+    "when": "Entre oficios hay más margen para detenerse ante los detalles. Para una visita guiada adapta el paseo por la plaza a la hora de encuentro.",
+    "value": "Si te interesa la talla, dedica el tiempo a un retablo. Para entender la evolución del conjunto conviene un recorrido interpretado.",
+    "next": "templo-mayor",
+    "link": "Sal hacia el costado oriental y sigue la señalización hacia el museo. Desde la zona arqueológica podrás reconocer las torres que acabas de dejar atrás.",
+    "faq": [
+      [
+        "¿Cómo distingo el Sagrario desde la plaza?",
+        "Busca la fachada de ornamentación densa adosada al lado oriental del conjunto."
+      ],
+      [
+        "¿Qué detalle ayuda a leer un retablo?",
+        "Sigue las columnas desde la base y mira cómo separan grupos de figuras en distintos niveles."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Elige una portada y observa el eje de la nave desde una zona permitida."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Reúnanse en el atrio después de la visita para comentar los detalles sin interrumpir el culto."
+      ]
+    ]
+  },
+  "templo-mayor": {
+    "labels": [
+      "Los dos santuarios",
+      "Etapas superpuestas",
+      "Monolitos del museo",
+      "La ciudad sobre las ruinas"
+    ],
+    "local": "Elige una esquina donde se distingan varios muros paralelos. Sigue cada uno hasta que desaparezca bajo otra estructura y contrasta tu lectura con el plano del andador. En el museo busca la procedencia de una ofrenda para situarla otra vez en ese espacio.",
+    "when": "Recorre los andadores antes de las horas de mayor calor y deja las piezas interiores para la segunda parte. Calcula la entrada con tiempo para ambas.",
+    "value": "Es una visita clave para relacionar las piezas con su excavación. Si buscas comparar culturas de distintas regiones, reserva otro día para Antropología.",
+    "next": "zocalo",
+    "link": "Regresa hacia el Zócalo por el costado de la Catedral. Mira la diferencia de nivel entre los vestigios y la calle antes de entrar en la plaza.",
+    "faq": [
+      [
+        "¿Cómo identifico una ampliación del templo?",
+        "Busca líneas de muros encajadas unas dentro de otras y consulta el esquema de etapas del recorrido."
+      ],
+      [
+        "¿Qué dato busco en la ficha de una ofrenda?",
+        "Anota dónde apareció y a qué etapa corresponde para relacionarla con los muros que viste fuera."
+      ],
+      [
+        "¿Qué priorizo si voy con prisa?",
+        "Si no alcanza el tiempo para el circuito, observa el conjunto desde los puntos públicos habilitados y vuelve con margen."
+      ],
+      [
+        "¿Qué podemos hacer en grupo?",
+        "Dibujen dos contornos de las etapas constructivas y comprueben su posición en la maqueta o plano."
+      ]
+    ]
+  }
+}

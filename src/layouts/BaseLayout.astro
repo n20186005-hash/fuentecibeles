@@ -4,6 +4,7 @@ import { attraction, SITE_NAME } from '../data/site';
 import '../styles/global.css';
 
 interface Props {
+  guide?: {name:string; address:string; mapUrl:string};
   title: string;
   description: string;
   schema?: Record<string, unknown> | Record<string, unknown>[];
@@ -11,7 +12,7 @@ interface Props {
   ogImageAlt?: string;
 }
 
-const { title, description, schema, ogImage, ogImageAlt } = Astro.props;
+const { guide, title, description, schema, ogImage, ogImageAlt } = Astro.props;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).toString() : undefined;
 const socialCard = Astro.site ? new URL('/social-card.svg', Astro.site).toString() : '/social-card.svg';
 const defaultOgAlt = `${attraction.name} — Plaza Villa de Madrid, Roma Norte, Ciudad de México`;
@@ -32,7 +33,7 @@ const year = new Date().getFullYear();
 
     <!-- Open Graph / social -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:site_name" content={guide?.name ?? SITE_NAME} />
     <meta property="og:locale" content="es_MX" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -61,7 +62,7 @@ const year = new Date().getFullYear();
     <link rel="manifest" href="/manifest.webmanifest" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-title" content="Fuente de Cibeles" />
+    <meta name="apple-mobile-web-app-title" content={guide?.name ?? "Fuente de Cibeles"} />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 
     {schema && <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>}
@@ -86,6 +87,13 @@ const year = new Date().getFullYear();
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <header class="site-header">
       <div class="shell header-inner">
+        {guide ? <>
+          <a class="logo-link guide-name" href="#contenido">{guide.name}</a>
+          <nav aria-label="Guía de visita">
+            <a href="#imperdibles">Qué ver</a><a href="#plan">Recorrido</a>
+            <a href="#preguntas">FAQ</a><a href="#llegada">Mapa</a>
+          </nav>
+        </> : <>
         <a class="logo-link" href="/#inicio" aria-label="Ir al inicio"><Logo /></a>
         <nav aria-label="Navegación principal">
           <a href="/#historia">Historia</a>
@@ -94,11 +102,27 @@ const year = new Date().getFullYear();
           <a href="/#fotos">Fotos</a>
           <a href="/#faq">FAQ</a>
         </nav>
+        </>}
       </div>
     </header>
     <main id="contenido"><slot /></main>
     <footer class="site-footer">
       <div class="shell">
+        {guide ? <>
+          <div class="footer-top">
+            <div class="footer-brand"><strong class="guide-name">{guide.name}</strong>
+              <p class="footer-tag">Guía de visita · Ciudad de México</p>
+            </div>
+            <nav class="footer-nav" aria-label="Enlaces de la guía">
+              <a href="#contenido">Volver arriba</a><a href="#plan">Itinerario</a>
+              <a href="#preguntas">Preguntas frecuentes</a><a href="/cerca/">Más lugares</a><a href="/">Inicio</a>
+            </nav>
+            <address class="footer-nap"><span>{guide.address}</span>
+              <a class="text-link text-link--light" href={guide.mapUrl}>Abrir en Google Maps →</a>
+            </address>
+          </div>
+          <div class="footer-bottom"><p>© {year} · {guide.name}</p></div>
+        </> : <>
         <div class="footer-top">
           <div class="footer-brand">
             <Logo compact={true} />
@@ -131,6 +155,7 @@ const year = new Date().getFullYear();
             Cuatro fotografías históricas de Wikimedia Commons, CC BY-SA 4.0, con autores, fechas y enlaces de licencia junto a las imágenes. Se han reescalado y recomprimido; el diseño puede recortarlas visualmente.
           </p>
         </div>
+        </>}
       </div>
       <section id="privacidad" class="shell privacy-note" aria-labelledby="privacy-title">
         <h2 id="privacy-title">Privacidad y recursos externos</h2>
@@ -141,3 +166,8 @@ const year = new Date().getFullYear();
     </footer>
   </body>
 </html>
+
+<style>
+  .guide-name {font: 500 clamp(1.12rem, 2.1vw, 1.65rem)/1.15 var(--serif); text-wrap:balance; overflow-wrap:anywhere}
+  .guide-name + nav {flex-shrink:0}
+</style>

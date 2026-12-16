@@ -1,26 +1,26 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 export const prerender = true;
-const title = 'MODO en Roma Norte: entrada en Colima 145 y cómo llegar';
+const title = 'Qué hacer en el MODO | Museo del Objeto del Objeto, CDMX';
 const description = 'Localiza el MODO, Museo del Objeto del Objeto, en Colima 145: exposiciones temporales, horario, boletos y cómo llegar desde el Metro o la Fuente de Cibeles.';
 const mapUrl = 'https://www.google.com/maps?cid=1479671835342595690';
 const schema = {
   '@context': 'https://schema.org', '@type': 'WebPage',
   '@id': 'https://fuentecibeles.com/modo-museo-del-objeto/#webpage',
   url: 'https://fuentecibeles.com/modo-museo-del-objeto/', name: title, description,
-  inLanguage: 'es-MX', dateModified: '2026-12-08',
+  inLanguage: 'es-MX', dateModified: '2026-12-16',
   author: {'@type':'Organization', name:'Guía de la Fuente de Cibeles'},
   about: {'@type':'Museum', name:'Museo del Objeto del Objeto (MODO)',
     address: {'@type':'PostalAddress', streetAddress:'Colima 145, Roma Norte', addressLocality:'Cuauhtémoc, Ciudad de México', postalCode:'06700', addressCountry:'MX'},
     hasMap: mapUrl, sameAs: ['https://elmodo.mx/', 'https://artsandculture.google.com/partner/museo-del-objeto-del-objeto']}
 };
 ---
-<BaseLayout title={title} description={description} schema={schema} ogImage="/images/modo-fachada-2016.jpg" ogImageAlt="Fachada del MODO en Roma Norte">
+<BaseLayout guide={{name:"Museo del Objeto del Objeto (MODO)",address:"Colima 145, Roma Norte, Ciudad de México",mapUrl}} title={title} description={description} schema={schema} ogImage="/images/modo-fachada-2016.jpg" ogImageAlt="Fachada del MODO en Roma Norte">
   <article class="modo">
     <header class="modo-hero">
       <div class="shell">
         <p class="eyebrow light">Roma Norte · Diseño y cultura cotidiana</p>
-        <h1>MODO: llegar a Colima 145</h1>
+        <h1>Qué hacer en el Museo del Objeto del Objeto (MODO)</h1>
         <p class="modo-lede">El Museo del Objeto del Objeto es una parada para mirar la historia de México a través de las cosas que usamos. Su destino es una puerta en la calle Colima, distinta de la glorieta de Cibeles.</p>
         <p>Martes a domingo, 10:00–18:00 · 4.1 / 5 en Tripadvisor (58 opiniones)</p>
         <a class="button button--light" href={mapUrl} target="_blank" rel="noopener noreferrer">Localizar el museo en el mapa</a>
@@ -29,8 +29,13 @@ const schema = {
     <div class="shell modo-body">
       <p><a href="/">Fuente de Cibeles</a> / <a href="/cerca/">Lugares cercanos</a> / MODO</p>
       <section aria-labelledby="explora">
-        <h2 id="explora">Explora el MODO</h2>
+        <h2 id="explora">Por qué visitar el MODO</h2>
         <p>Entra por Colima 145 y dedica la primera vuelta a descubrir cómo la exposición reúne objetos de distintas épocas. Compara un empaque, un anuncio o un utensilio con algo que uses hoy para ver cómo han cambiado los hábitos y el diseño.</p>
+        <h2 id="imperdibles">Qué ver en el MODO</h2>
+        <h3>1. La casa de Colima</h3><p>Mira el contorno de las ventanas y la decoración que las conecta. Desde el interior, intenta localizar el vano que acabas de ver desde la calle para entender las dimensiones de la antigua residencia.</p>
+        <h3>2. El diseño de lo cotidiano</h3><p>Escoge un objeto de la muestra y busca una pista de quién lo usaba. El tamaño de una empuñadura, la tipografía de una etiqueta o las instrucciones impresas pueden revelar a qué público se dirigía.</p>
+        <h3>3. Una cronología personal</h3><p>Localiza dos piezas con la misma función y distintas fechas. Compara qué se conserva del diseño anterior y qué cambió al aparecer otro material o una nueva costumbre.</p>
+        <h3>Una experiencia en la Roma</h3><p>Al salir por Colima compara los letreros de los comercios con las letras y los colores que viste en sala. Sigue hacia Orizaba para cerrar la caminata junto al David.</p>
         <h3>Consejos para la visita</h3>
         <ul><li>Elige la fecha según la exposición que aparece en cartelera y reserva alrededor de una hora para las salas.</li><li>Antes de entrar, observa la casa Art Nouveau desde la banqueta de Colima. Contrasta la fachada de 1906 con los objetos cotidianos que verás dentro.</li></ul>
       </section>
@@ -86,8 +91,16 @@ const schema = {
         <p>4.1 de 5 · 58 opiniones en <a href="https://www.tripadvisor.com.mx/Attraction_Review-g150800-d3929678-Reviews-MODO_Museo_del_Objeto_del_Objeto-Mexico_City_Central_Mexico_and_Gulf_Coast.html">Tripadvisor</a> · consulta del 8 de diciembre de 2026.</p>
         <p><a href={mapUrl}>Ver la ficha del MODO en Google Maps</a>.</p>
       </section>
+      <section><h2>Cuándo ir y cuánto tiempo reservar</h2>
+        <p>Deja una hora para la exposición y media hora más para caminar a Plaza Río de Janeiro y descansar junto a la fuente. Si viajas entre dos muestras, confirma la fecha de inauguración antes de elegir el día.</p>
+        <h3>¿Vale la pena la visita?</h3><p>Es una buena escala si disfrutas del diseño gráfico o quieres conversar en familia sobre objetos que han cambiado entre generaciones. Para conocer la arquitectura del barrio sin entrar, combina la fachada con la Casa Universitaria del Libro.</p></section>
       <section aria-labelledby="preguntas">
         <h2 id="preguntas">Preguntas frecuentes</h2>
+        <details><summary>¿Qué dirección doy al conductor?</summary><p>Indica Colima 145, Roma Norte, en la alcaldía Cuauhtémoc. La glorieta de Cibeles queda en otra plaza.</p></details>
+        <details><summary>¿Cómo preparo una visita con niños?</summary><p>Elijan una tarea cotidiana, como guardar comida, y busquen un objeto que permita imaginar cómo se resolvía antes.</p></details>
+        <details><summary>¿Qué hago si encuentro el museo en cambio de exposición?</summary><p>Sigue por Orizaba hacia Puebla y consulta las actividades de la <a href="/cerca/casa-universitaria-del-libro/">Casa Universitaria del Libro</a>.</p></details>
+        <details><summary>¿Qué llevo para solicitar tarifa de vecino?</summary><p>La tarifa de la Roma requiere presentar la credencial del INE con domicilio en la colonia.</p></details>
+        <details><summary>¿Cómo vuelvo a encontrar una pieza después?</summary><p>Anota el título de la muestra, el nombre del objeto y la fecha que aparece en la ficha. Con esos datos puedes consultar al museo.</p></details>
         <details><summary>¿Hay una colección permanente en sala?</summary><p>El museo selecciona piezas de su acervo para exposiciones temporales. Revisa el tema en cartelera antes de ir.</p></details>
         <details><summary>¿Qué estación de Metrobús me deja en la Roma?</summary><p>Durango y Álvaro Obregón, ambas en la Línea 1, sirven como puntos de llegada. Escribe Colima 145 como destino del tramo a pie.</p></details>
         <details><summary>¿El museo tiene elevador?</summary><p>El edificio histórico carece de elevador para sillas de ruedas. Pregunta al museo por las salas a las que puedes acceder.</p></details>
