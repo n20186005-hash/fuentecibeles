@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="380" viewBox="0 0 300 380" role="img" aria-labelledby="t d">
+<title id="t">Cinco rutas por Ciudad de México</title>
+<desc id="d">Esquema sin escala. Al oeste queda Chapultepec, al centro Roma y Condesa, al noreste Juárez y al sureste Xochimilco.</desc>
+<rect width="300" height="380" rx="18" fill="#f5edd9"/>
+<path d="M0 63Q98 76 100 146T0 201M81 166Q133 122 170 228L103 245ZM154 284Q232 258 300 319V380H170Z" fill="#d4e2bf"/>
+<path d="M17 161Q30 137 67 147T58 173Q21 184 17 161M169 334L258 302L300 312L300 325L254 316L174 348Z" fill="#9acdd6"/>
+<g fill="none" stroke="#fffdf5" stroke-width="6"><path d="M0 36L258 244M11 230L202 24M124 0L175 246L275 380M0 245L300 161M111 95L300 112M157 367L285 287"/></g>
+<g font-family="Georgia,serif" font-size="19" fill="#223d36">
+<path d="M26 44V15L18 31L26 26L34 31L26 15" stroke="#223d36" fill="#223d36"/>
+<text x="40" y="32">N</text><text x="13" y="91">Chapultepec</text><text x="201" y="34">Juárez</text><text x="229" y="160">Roma</text><text x="24" y="231">Condesa</text><text x="151" y="273">Xochimilco</text><text x="16" y="362">Sin escala</text><text x="100" y="119">Cibeles</text><circle cx="166" cy="126" r="5"/>
+</g>
+<g fill="#983a2a"><path d="M201,121 L212,149 L212,179" stroke="#983a2a" stroke-width="4" stroke-dasharray="5 4" fill="none"/><circle cx="201" cy="121" r="14" stroke="white" stroke-width="2"/><circle cx="212" cy="149" r="5" stroke="white" stroke-width="2"/><circle cx="212" cy="179" r="5" stroke="white" stroke-width="2"/><text x="201" y="127" fill="white" font-size="19" font-family="sans-serif" text-anchor="middle">1</text></g>
+<g fill="#206448"><path d="M116,178 L125,209 L154,216" stroke="#206448" stroke-width="4" stroke-dasharray="5 4" fill="none"/><circle cx="116" cy="178" r="14" stroke="white" stroke-width="2"/><circle cx="125" cy="209" r="5" stroke="white" stroke-width="2"/><circle cx="154" cy="216" r="5" stroke="white" stroke-width="2"/><text x="116" y="184" fill="white" font-size="19" font-family="sans-serif" text-anchor="middle">2</text></g>
+<g fill="#15568d"><path d="M70,149 L44,141 L31,113" stroke="#15568d" stroke-width="4" stroke-dasharray="5 4" fill="none"/><circle cx="70" cy="149" r="14" stroke="white" stroke-width="2"/><circle cx="44" cy="141" r="5" stroke="white" stroke-width="2"/><circle cx="31" cy="113" r="5" stroke="white" stroke-width="2"/><text x="70" y="155" fill="white" font-size="19" font-family="sans-serif" text-anchor="middle">3</text></g>
+<g fill="#704099"><path d="M250,58 L230,78 L253,90" stroke="#704099" stroke-width="4" stroke-dasharray="5 4" fill="none"/><circle cx="250" cy="58" r="14" stroke="white" stroke-width="2"/><circle cx="230" cy="78" r="5" stroke="white" stroke-width="2"/><circle cx="253" cy="90" r="5" stroke="white" stroke-width="2"/><text x="250" y="64" fill="white" font-size="19" font-family="sans-serif" text-anchor="middle">4</text></g>
+<g fill="#884907"><path d="M193,298 L218,314 L224,347" stroke="#884907" stroke-width="4" stroke-dasharray="5 4" fill="none"/><circle cx="193" cy="298" r="14" stroke="white" stroke-width="2"/><circle cx="218" cy="314" r="5" stroke="white" stroke-width="2"/><circle cx="224" cy="347" r="5" stroke="white" stroke-width="2"/><text x="193" y="304" fill="white" font-size="19" font-family="sans-serif" text-anchor="middle">5</text></g>
+</svg>

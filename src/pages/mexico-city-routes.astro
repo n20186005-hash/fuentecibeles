@@ -1,0 +1,149 @@
+---
+export const prerender = true;
+const title = 'Mapa de CDMX con 5 rutas por Ciudad de México';
+const description = 'Elige entre cinco rutas por CDMX con 15 paradas, tiempos de traslado y consejos para reservar, desde la Roma hasta los canales de Xochimilco.';
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={new URL('/mexico-city-routes.svg', canonical).href} />
+<link rel="icon" href="/icons/favicon.svg" />
+</head>
+<body>
+<header><a href="/">Fuente de Cibeles</a> · <a href="/cerca/">Guías cercanas</a></header>
+<main>
+<h1>Mapa de CDMX con 5 rutas por Ciudad de México</h1>
+<p>¿Tienes dos horas junto a Cibeles o todo el día para ir al sur? Elige una zona y evita cruzar la ciudad entre visitas. Camina por la Roma o la Condesa, sigue el agua en Chapultepec, entra a los museos de la Juárez o descubre el campo en Xochimilco.</p>
+<div id="mapa">
+<figure><img src="/mexico-city-routes.svg" alt="Chapultepec al oeste de Cibeles, Juárez al noreste, Roma al este, Condesa al suroeste y Xochimilco al sureste." width="300" height="380" /><figcaption>El número marca el inicio de cada paseo. Las líneas muestran el orden de visita, sin escala.</figcaption></figure>
+<nav aria-label="Índice de las cinco rutas">
+<a href="#ruta-1" style="--ink:#983a2a"><strong>1 · Cultura</strong> · Roma Norte · 2–3 h<br/>Casa Universitaria del Libro → Plaza Río de Janeiro → Casa Lamm</a>
+<a href="#ruta-2" style="--ink:#206448"><strong>2 · Naturaleza</strong> · Condesa e Hipódromo · 2–3 h<br/>Parque España → Parque México → Avenida Ámsterdam</a>
+<a href="#ruta-3" style="--ink:#15568d"><strong>3 · Agua</strong> · Chapultepec, Segunda Sección · 3–4 h<br/>Lago Mayor → Fuente de Tláloc → Cárcamo de Dolores</a>
+<a href="#ruta-4" style="--ink:#704099"><strong>4 · En familia</strong> · Juárez · 4–5 h<br/>Museo del Chocolate → Museo de Cera → Museo de Ripley</a>
+<a href="#ruta-5" style="--ink:#884907"><strong>5 · Campo</strong> · Cuemanco, Xochimilco · 6–8 h con regreso<br/>Mercado de Flores y Plantas de Cuemanco → Parque Ecológico de Xochimilco → Embarcadero de Cuemanco</a>
+</nav>
+</div>
+<p>Los tiempos son estimaciones para organizar el día desde la Fuente de Cibeles, con pausas breves. Solo el plan de Cuemanco incluye el regreso. Revisa el tránsito y los accesos antes de salir.</p>
+<article id="ruta-1" style="--ink:#983a2a">
+<strong>1 · Cultura · Roma Norte · 2–3 h</strong>
+<h2>De los libros a las galerías</h2>
+<p>Si te gustan las casonas, sigue Orizaba hacia el sur. Compara cómo cambia la entrada de una residencia cuando se convierte en librería o galería.</p>
+<ol>
+<li><h3><a href="/cerca/casa-universitaria-del-libro/">Casa Universitaria del Libro</a></h3>Desde Cibeles camina 15–20 min hacia Puebla y Orizaba. Dedica 20–30 min por la mañana a la fachada y la librería. Consulta el registro de cada actividad de la UNAM antes de elegir fecha.</li>
+<li><h3><a href="/cerca/plaza-rio-de-janeiro/">Plaza Río de Janeiro</a></h3>Baja por Orizaba 3–6 min. A media mañana, reserva 20–30 min para rodear la fuente y buscar el edificio de ladrillo conocido como la Casa de las Brujas. Acceso libre.</li>
+<li><h3><a href="/cerca/casa-lamm/">Casa Lamm</a></h3>Sigue por Orizaba hasta Álvaro Obregón, unos 5–10 min. Calcula 30–45 min antes de comer. Ver la fachada es gratis. Revisa si la muestra requiere boleto antes de entrar.</li>
+</ol>
+<p>Elige un día entre semana si quieres ver interiores. Con las salas cerradas, sigue por el camellón de Álvaro Obregón y busca las esculturas entre los árboles.</p>
+<p><a href="https://casul.unam.mx/contacto/ubicacion/">Ubicación y contacto de la UNAM</a> · <a href="https://sic.gob.mx/ficha.php?table=galeria&table_id=144">Galería de Casa Lamm</a></p>
+<aside aria-labelledby="privado">
+<h3 id="privado">¿Prefieres caminar con un guía privado?</h3>
+<p>Ver la Fuente de Cibeles y recorrer las calles y plazas por tu cuenta es gratis. Si quieres combinar la Roma y la Condesa a tu ritmo, puedes contratar un paseo privado a pie y pedir que lo adapten a tus intereses.</p>
+<p>El encuentro es en la fuente de Plaza Villa de Madrid, Roma Norte. Puedes consultar si es posible que el guía pase por tu hotel a pie. No incluye vehículo. Confirma con el operador las paradas, el precio y la disponibilidad antes de reservar. El recorrido puede diferir de las tres paradas de esta guía.</p>
+<p id="comision"><strong>Enlace de afiliado.</strong> Si reservas mediante este enlace, esta guía puede recibir una comisión. Al abrirlo, Viator recibe los códigos de afiliación y campaña, tu dirección IP y datos del navegador. Puede usar cookies para atribuir la reserva. Consulta la <a href="https://www.viator.com/es-MX/support/privacyPolicy" rel="noreferrer">política de privacidad y cookies de Viator</a>.</p>
+<a class="tour" aria-describedby="comision" href={'https://www.viator.com/tours/Mexico-City/Private-Roma-and-Condesa-walking-experience-Mexico-Citys-coolest-neighborhoods/d628-30791P793?pid=P00339361&mcid=42383&medium=link&campaign=fuentecibeles-com'} rel="sponsored nofollow noopener noreferrer">Consultar el paseo privado por Roma y Condesa en Viator ↗</a>
+</aside>
+<a href="#mapa">Volver al mapa ↑</a>
+</article>
+<article id="ruta-2" style="--ink:#206448">
+<strong>2 · Naturaleza · Condesa e Hipódromo · 2–3 h</strong>
+<h2>Tres maneras de mirar la copa de un árbol</h2>
+<p>Para observar aves y caminar a la sombra, empieza en el parque más cercano a la Roma y termina en el andador ovalado. Todo el paseo es libre y sin reserva.</p>
+<ol>
+<li><h3><a href="/cerca/parque-espana/">Parque España</a></h3>Camina desde Cibeles por Durango al poniente y toma avenida Veracruz hacia la Condesa, unos 12–20 min. Temprano, dedica 20–30 min a escuchar las aves desde una banca.</li>
+<li><h3><a href="/cerca/parque-mexico/">Parque México</a></h3>Sal hacia avenida Sonora y busca el acceso por avenida México, a 5–10 min a pie. A media mañana usa 35–50 min para comparar la vegetación junto al estanque con la del Foro Lindbergh.</li>
+<li><h3><a href="/cerca/avenida-amsterdam/">Avenida Ámsterdam</a></h3>Desde el costado oriental del parque sal hacia la glorieta Popocatépetl en 5–10 min. Antes del mediodía sigue la curva arbolada 25–40 min. Basta un arco del óvalo.</li>
+</ol>
+<p>En primavera busca jacarandas en flor. Tras un aguacero recorta el último tramo si se encharcan los cruces. Para una visita por tu cuenta no hace falta contratar guía.</p>
+<p><a href="https://www.turismo.cdmx.gob.mx/storage/app/media/2026/guias_jacarandas/GACETA%20EDICION%20JACARANDA.pdf#page=8">Paseos de primavera de Turismo CDMX</a></p>
+<a href="#mapa">Volver al mapa ↑</a>
+</article>
+<article id="ruta-3" style="--ink:#15568d">
+<strong>3 · Agua · Chapultepec, Segunda Sección · 3–4 h</strong>
+<h2>Del lago al mural de Diego Rivera</h2>
+<p>La capital está tierra adentro. Aquí puedes seguir el agua desde un paisaje de reflejos hasta una antigua instalación hidráulica. Lleva una cámara si te interesa la arquitectura.</p>
+<ol>
+<li><h3><a href="https://www.chapultepec.org.mx/espacio/lago-mayor-2a-seccion/">Lago Mayor</a></h3>Pide un taxi desde la Roma hasta un acceso de la Segunda Sección por Paseo de los Compositores. Deja 25–50 min con la caminata final. Por la mañana dedica 35–50 min a la orilla, de acceso libre.</li>
+<li><h3><a href="https://www.chapultepec.org.mx/espacio/museo-jardin-del-agua-carcamo-de-dolores/">Fuente de Tláloc</a></h3>Sigue los senderos hacia el Jardín del Agua, unos 15–25 min a pie. A media mañana busca el perfil de la figura desde el borde, sin pisar el mosaico. Deja 15–20 min para el exterior, sin cita.</li>
+<li><h3><a href="/cerca/carcamo-de-dolores/">Cárcamo de Dolores</a></h3>La puerta queda a 1–3 min de la fuente. Reserva 35–50 min al final de la mañana para ver cómo el mural envuelve el antiguo depósito. Considera el boleto del recinto.</li>
+</ol>
+<p>Consulta la apertura del Cárcamo antes de salir, especialmente si vas en lunes. Si no hay acceso al interior, dedica ese tiempo al Lago Menor. No necesitas reservar una lancha para ver los reflejos.</p>
+<p><a href="https://www.chapultepec.org.mx/espacio/lago-menor-2a-seccion/">Lago Menor</a> · <a href="https://mexicocity.cdmx.gob.mx/venues/carcamo-museum/">Museo del Cárcamo</a></p>
+<a href="#mapa">Volver al mapa ↑</a>
+</article>
+<article id="ruta-4" style="--ink:#704099">
+<strong>4 · En familia · Juárez · 4–5 h</strong>
+<h2>Del cacao a las figuras de cera</h2>
+<p>Un plan bajo techo para familias con niñas y niños en edad escolar. Deja una pausa para comer antes de Londres 6 y decide ahí si todavía hay energía para dos museos.</p>
+<ol>
+<li><h3><a href="/cerca/museo-del-chocolate/">Museo del Chocolate</a></h3>Desde Cibeles calcula 15–30 min en taxi a Milán 45. Ve a las 11 y deja 60–75 min para explorar el cacao. Entrada de pago. Los grupos deben reservar la visita guiada.</li>
+<li><h3><a href="/cerca/museo-de-cera/">Museo de Cera</a></h3>Camina de Milán a Londres 6 en 5–10 min. Después de comer, dedica 45–60 min a reconocer juntos los personajes. Compra el acceso individual si prefieres decidir el resto sobre la marcha.</li>
+<li><h3><a href="https://museodecera.com.mx/boletos/cdmx/londres-6/museo-de-ripley/">Museo de Ripley</a></h3>En la misma dirección, calcula 2–5 min entre accesos, más la fila. Deja 40–60 min por la tarde para las curiosidades. Verifica que tu boleto incluya Ripley o compra la entrada por separado.</li>
+</ol>
+<p>Si van a probar chocolate, pregunta primero por ingredientes y alérgenos. Compara el precio del paquete con dos entradas individuales solo si todos quieren visitar ambos museos de Londres.</p>
+<p><a href="https://www.mucho.org.mx/horarios-y-costos.html">Horarios y grupos en MUCHO</a> · <a href="https://museodecera.com.mx/tienda-boletos/cdmx/londres-6/museo-de-cera/museo-de-cera-cdmx/">Boletos de Cera</a></p>
+<a href="#mapa">Volver al mapa ↑</a>
+</article>
+<article id="ruta-5" style="--ink:#884907">
+<strong>5 · Campo · Cuemanco, Xochimilco · 6–8 h con regreso</strong>
+<h2>De los viveros a las chinampas</h2>
+<p>Dedica un día a conocer el paisaje agrícola del sur. Empieza con las plantas que se venden en los viveros y termina mirando desde el canal las parcelas cultivadas entre el agua.</p>
+<ol>
+<li><h3><a href="https://mexicocity.cdmx.gob.mx/venues/cuemanco-plants-and-flowers-market/">Mercado de Flores y Plantas de Cuemanco</a></h3>Sal de la Roma con 45–90 min de margen en taxi. Por la mañana recorre los puestos de aromáticas durante 30–45 min. Sin reserva, cada compra se paga al vendedor.</li>
+<li><h3><a href="https://www.proyectos.sedema.cdmx.gob.mx/anp/assets/pages/sitios/ejidosX.php">Parque Ecológico de Xochimilco</a></h3>Está frente al mercado. Prevé 15–30 min para llegar al acceso habilitado por un cruce peatonal o en taxi. Nunca atravieses los carriles de Periférico. A media mañana deja 45–75 min para los senderos de acceso gratuito.</li>
+<li><h3><a href="https://www.xochimilco.cdmx.gob.mx/como-llegar/">Embarcadero de Cuemanco</a></h3>Calcula 10–25 min en taxi desde la salida del parque. Hacia el mediodía deja 15–30 min para acordar en el embarcadero el precio total, la duración y el regreso de un paseo de 60–90 min en trajinera.</li>
+</ol>
+<p>Si quieres bajar a una chinampa, acuerda la visita con el productor antes de viajar. Una vuelta por los canales no da acceso a parcelas privadas. Deja una hora para comer y 60–90 min de vuelta a la Roma. Si hay tormenta, omite la navegación.</p>
+<p><a href="https://www.xochimilco.cdmx.gob.mx/como-llegar/">Embarcaderos y canales de la alcaldía</a></p>
+<a href="#mapa">Volver al mapa ↑</a>
+</article>
+<section>
+<h2>Antes de salir</h2>
+<p>Durante la <a href="https://www.data.sedema.cdmx.gob.mx/cambioclimaticocdmx/images/biblioteca_cc/Plan-de-Accion-Climatica-de-la-CDMX.pdf#page=11">temporada de lluvias de junio a octubre</a> conviene dejar los senderos para la mañana y tener un museo como alternativa si se pronostica lluvia. En los meses secos lleva agua y una capa ligera para las primeras horas.</p>
+<p>Para los tramos urbanos consulta la <a href="https://www.metro.cdmx.gob.mx/">red del Metro</a> y revisa el saldo de tu tarjeta de Movilidad Integrada. Lleva pesos en billetes chicos para los puestos y pregunta si aceptan tarjeta antes de contratar un paseo.</p>
+<p>Si viajas desde otro país, confirma los requisitos de entrada para tu pasaporte. Guarda sin conexión una copia de tus documentos, seguro, boletos y ubicación de regreso. Comprueba la cobertura de tu plan de datos y si tu cargador admite los <a href="https://www.electricalsafetyfirst.org.uk/safety-advice/travel-advice/mexico/">enchufes tipo A o B</a> antes de viajar.</p>
+<p>En los vagones llenos lleva la bolsa cerrada al frente. Pide permiso antes de fotografiar a comerciantes o productores. Para emergencias en México llama al <a href="https://www.gob.mx/911/articulos/que-es-el-911emergencias?idiom=es">911</a>.</p>
+</section>
+<section>
+<h2>Preguntas frecuentes</h2>
+<details><summary>¿Qué puedo ver en dos horas desde Cibeles?</summary><p>Elige Orizaba y la Plaza Río de Janeiro. Si necesitas volver a la fuente dentro de esas dos horas, deja Casa Lamm para otro paseo.</p></details>
+<details><summary>¿Se pueden hacer dos rutas sin coche?</summary><p>Sí. Tras Casa Lamm continúa a pie hacia el poniente por Álvaro Obregón rumbo al Parque España. Añade 25–40 min de enlace y una pausa para comer.</p></details>
+<details><summary>¿Qué conviene reservar con niños?</summary><p>Si viajan en grupo, contacten primero a MUCHO para la visita guiada. En Londres 6 pueden acortar la tarde eligiendo un solo museo.</p></details>
+<details><summary>¿Necesito una trajinera para conocer Cuemanco?</summary><p>No. El mercado y los senderos del parque se disfrutan por tierra. Si buscan una experiencia agrícola, confirmen con el anfitrión el muelle exacto y si incluye traslado.</p></details>
+</section>
+<footer><p>Este mapa se sirve desde el propio sitio, sin insertar Google Maps, Google Analytics ni scripts de Viator. El alojamiento en Cloudflare puede medir el rendimiento. Si ya visitaste otras páginas de la guía, el navegador puede guardar una copia local para uso sin conexión. Consulta la <a href="/#privacidad">privacidad de las demás páginas</a>.</p>Para otro día · <a href="/rutas/alameda-madero-zocalo/">De Alameda Central al Zócalo por Madero</a></footer>
+</main>
+</body>
+</html>
+<style>
+aside{padding:1rem;background:#f8ebdd;margin:1.5rem 0}
+.tour{box-sizing:border-box;display:flex;width:100%;min-height:64px;justify-content:center;align-items:center;text-align:center;background:#8e311e;color:#fff;padding:1rem;border-radius:.5rem;font-weight:700;line-height:1.4}
+.tour:hover{background:#65200f}
+body{font:1.125rem/1.6 system-ui,sans-serif;color:#213831;background:#fffcf6;margin:auto;width:min(92%,60rem);overflow-wrap:anywhere}
+header,footer{padding:1.5rem 0}
+h1,h2{font:normal clamp(2rem,5vw,3.2rem)/1.12 Georgia,serif;margin:.5em 0}
+h1{font-size:clamp(2.5rem,7vw,5rem);max-width:18ch}
+h3{font-size:1.16rem;margin:1rem 0 .2rem}
+a,h2,strong{color:var(--ink,#175649);text-underline-offset:.18em}
+a:focus-visible,summary:focus-visible{outline:3px solid #933007;outline-offset:3px}
+article,section{max-width:43rem;margin:2rem auto;border-top:4px solid var(--ink,#175649);padding:2rem 0 0}
+#mapa{display:grid;gap:1.6rem;align-items:center}
+figure{margin:auto;width:min(100%,24rem)}
+img{width:100%;height:auto}
+figcaption,nav{font-size:max(16px,1rem)}
+nav a{display:block;border-left:5px solid var(--ink);padding:.65rem 1rem;margin:.55rem 0;background:#f5f1e7;text-decoration:none}
+nav a:hover strong{text-decoration:underline}
+summary{cursor:pointer;padding:.8rem 0;font-weight:bold}
+details{border-bottom:1px solid #bbcabb}
+ol{padding-left:1.5rem}
+@media(min-width:48rem){#mapa{grid-template-columns:2fr 3fr}}
+</style>

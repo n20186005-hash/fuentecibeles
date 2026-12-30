@@ -135,6 +135,7 @@ const schema = {
         {followingStop && <p>Siguiente parada a pie: <a href={nearbyPath(followingStop)}>{followingStop.name}</a></p>}
         <ul>{nearby.map(other => <li><a href={nearbyPath(other)}>{other.name}</a></li>)}</ul>
         <p><a href="/cerca/">Ver todos los lugares cerca de la Fuente de Cibeles</a></p>
+        {["casa-universitaria-del-libro","plaza-rio-de-janeiro","casa-lamm","parque-espana","parque-mexico","avenida-amsterdam","carcamo-de-dolores","museo-del-chocolate","museo-de-cera"].includes(place.slug) && <p><a href="/mexico-city-routes/">Ubica esta parada en el mapa de CDMX →</a></p>}
       </section>
     </div>
   </article>
